@@ -820,11 +820,13 @@ function fmtAmt(pid,v){
   const r=v>=1000?(Math.round(v/100)/10).toLocaleString("uk-UA")+(u==="ml"?" л":" кг"):Math.round(v/10)*10+(u==="ml"?" мл":" г");
   return r;
 }
+const PFORMS={"головка":["головка","головки","головок"],"качан":["качан","качани","качанів"],"пучок":["пучок","пучки","пучків"]};
+function plur(n,[one,few,many]){ const a=n%10,b=n%100; return a===1&&b!==11?one:a>=2&&a<=4&&(b<12||b>14)?few:many; }
 function fmtBuy(l){
   const pk=PACK[l.pid];
   if(!pk) return fmtAmt(l.pid,l.buy);
   const nm=PACKNAME[l.pid];
-  if(nm) return `${l.packs} ${nm}`+(l.pid==="eggs"?` (${l.buy} шт)`:"");
+  if(nm) return `${l.packs} ${plur(l.packs,PFORMS[nm]||[nm,nm,nm])}`+(l.pid==="eggs"?` (${l.buy} шт)`:"");
   return `${l.packs} × ${fmtAmt(l.pid,pk)}`;
 }
 function fmtLeft(l){ if(!PACK[l.pid]||l.left<(unitOf(l.pid)==="pcs"?1:10)) return ""; return `залишок ≈ ${fmtAmt(l.pid,l.left)}`; }
