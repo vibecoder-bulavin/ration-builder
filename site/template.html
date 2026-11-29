@@ -6,6 +6,12 @@
 <meta name="theme-color" content="#1e6b47">
 <meta name="description" content="Раціон на тиждень під ваш бюджет за реальними цінами супермаркетів.">
 <title>Раціон під бюджет</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Раціон під бюджет">
+<meta property="og:description" content="Меню на тиждень і список покупок під вашу суму за реальними цінами Сільпо, Фори, Novus, Varus та інших. Безкоштовно, без реєстрації.">
+<meta property="og:image" content="https://ration-builder.vercel.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap">
 <style>
@@ -121,6 +127,15 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip input:focus-
 .meal .name{font-weight:600}
 .meal .meta{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;flex-wrap:wrap}
 .meal .swap{font:inherit;font-size:12.5px;border:0;background:none;color:var(--accent);cursor:pointer;padding:2px 0;font-weight:600}
+.meal .acts{display:flex;gap:14px}
+.rec{margin-top:4px;padding:10px 12px;border-radius:10px;background:var(--accent-soft);font-size:13.5px;line-height:1.45}
+.rec h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.rec ul{margin:0 0 10px;padding-left:18px;columns:2;column-gap:18px}
+.rec ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
+.rec .blur{filter:blur(4.5px);user-select:none;pointer-events:none}
+.rec .unl{margin-top:10px;padding:10px;border-radius:9px;background:var(--panel);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.rec .unl p{margin:0}
+.rec .unl small{color:var(--muted)}
 .alts{display:flex;flex-direction:column;gap:4px;margin-top:4px;padding:8px;border-radius:10px;background:var(--accent-soft)}
 .alts button{font:inherit;font-size:13px;text-align:left;display:flex;justify-content:space-between;gap:8px;border:0;background:var(--panel);color:var(--ink);border-radius:8px;padding:7px 9px;cursor:pointer}
 .alts button:hover{outline:1px solid var(--accent)}
@@ -334,7 +349,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip input:focus-
     <div class="panel summary" id="summary"></div>
     <div class="panel shop" id="shop" hidden></div>
     <div class="days" id="days"></div>
-    <p class="foot">Порції масштабуються під калорійність вашої родини: «≈ 2,5 порції» означає, що страву готуємо на 2,5 дорослої порції. Список покупок рахує вагу за рецептами; упаковки в магазині можуть бути трохи більшими.</p>
+    <p class="foot">Порції масштабуються під калорійність вашої родини: «≈ 2,5 порції» означає, що страву готуємо на 2,5 дорослої порції. Список покупок рахує вагу за рецептами; упаковки в магазині можуть бути трохи більшими. <a href="/privacy.html">Конфіденційність</a></p>
   </section>
 </div>
 <div class="fb" id="fb" hidden role="dialog" aria-modal="true" aria-labelledby="fbt">
@@ -395,7 +410,7 @@ window.track = function(ev, props){ try{ if(window.posthog && posthog.__loaded) 
 if (AN.posthogKey) {
   const s=document.createElement("script"); s.async=true; s.crossOrigin="anonymous";
   s.src="https://cdn.jsdelivr.net/npm/posthog-js@1.446.0/dist/array.full.js";
-  s.onload=()=>{ posthog.init(AN.posthogKey,{ api_host:AN.posthogHost, person_profiles:"identified_only", autocapture:true, capture_pageview:true, capture_pageleave:true, enable_heatmaps:true, session_recording:{ maskAllInputs:false, maskInputOptions:{password:true,email:true} } }); };
+  s.onload=()=>{ posthog.init(AN.posthogKey,{ api_host:AN.posthogHost, respect_dnt:true, person_profiles:"identified_only", autocapture:true, capture_pageview:true, capture_pageleave:true, enable_heatmaps:true, session_recording:{ maskAllInputs:false, maskInputOptions:{password:true,email:true} } }); };
   document.head.appendChild(s);
 }
 </script>
@@ -930,12 +945,27 @@ function renderMain(){
         return `<div class="meal"><div class="t"><span>${label}</span><span>${fmt(x.serv*(x.k||1)*x.r.kcal)} ккал</span></div>
           <div class="name">${DATA.names[x.r.id]}${x.r.removed?` <small class="wo">без ${[...new Set(x.r.removed.map(k=>SOFTN[k]))].join(", ")}</small>`:""}</div>
           <div class="meta"><span>≈ ${(Math.round(x.serv*(x.k||1)*2)/2).toLocaleString("uk-UA")} порц. · ${fmt(x.cost*(x.k||1))} грн · <span class="tm${re?" re":""}" title="${re?"Приготовлено вчора на 2 дні: лише розігріти":"Час приготування"}">${re?"розігріти":"⏱ "+fmtTime(x.r.t)}</span>${Math.abs((x.k||1)-1)>0.02?` · <span title="Порцію змінено, щоб купувати цілі упаковки без залишків">${x.k>1?"+":"−"}${Math.round(Math.abs(x.k-1)*100)}% під упаковку</span>`:""}</span>
-          <button type="button" class="swap" data-alt="${key}" aria-expanded="${openAlt===key}">${openAlt===key?"Сховати":"Замінити"}</button></div>${alts}</div>`;
+          <span class="acts">${(DATA.steps||{})[x.r.id]?`<button type="button" class="swap" data-rec="${key}" aria-expanded="${openRec===key}">${openRec===key?"Згорнути":"Рецепт"}</button>`:""}<button type="button" class="swap" data-alt="${key}" aria-expanded="${openAlt===key}">${openAlt===key?"Сховати":"Замінити"}</button></span></div>${openRec===key?recipeBox(x):""}${alts}</div>`;
       }).join("")+`</article>`;
   }).join("");
 }
 
+// Рецепти: інгредієнти видно завжди, кроки після першого відкриваються, коли людина поділилася раціоном.
+let openRec=null, recUnlocked=!!DATA.geo; try{ recUnlocked=recUnlocked||!!localStorage.getItem("ration-rec"); }catch(e){}
+function unlockRecipes(from,method){ if(recUnlocked) return; recUnlocked=true; try{ localStorage.setItem("ration-rec","1"); }catch(e){} track("recipes_unlocked",{from,method}); }
+function recAmt(pid,v){ if(unitOf(pid)==="pcs"){ const h=Math.round(v*2)/2; return (h||0.5).toLocaleString("uk-UA")+" шт"; }
+  const u=unitOf(pid)==="ml"?" мл":" г"; return (v<20?Math.max(1,Math.round(v)):v<100?Math.round(v/5)*5:Math.round(v/10)*10)+u; }
+function recipeBox(x){ const n=x.serv*(x.k||1), st=(DATA.steps||{})[x.r.id]||[];
+  const ing=Object.entries(x.r.ing).map(([pid,q])=>`<li>${DATA.products[pid].name}${pid==="salt"?" за смаком":" · "+recAmt(pid,q*n)}</li>`).join("");
+  const li=t=>`<li>${t}</li>`, lock=!recUnlocked&&st.length>1;
+  return `<div class="rec"><h4>Продукти на ${(Math.round(n*2)/2).toLocaleString("uk-UA")} порц.</h4><ul>${ing}</ul><h4>Як готувати</h4>`+
+    (lock?`<ol>${li(st[0])}</ol><ol start="2" class="blur" aria-hidden="true">${st.slice(1).map(li).join("")}</ol>
+      <div class="unl"><p><b>Ще ${st.length-1} ${st.length-1===1?"крок":st.length-1<5?"кроки":"кроків"}.</b> Поділіться своїм раціоном з другом, і відкриються рецепти всіх страв.</p>
+      <button type="button" class="btn" data-share id="unlockbtn">Поділитися з другом</button><small id="unlockmsg"></small></div>`
+    :`<ol>${st.map(li).join("")}</ol>`)+`</div>`; }
+
 document.addEventListener("click",e=>{
+  const rb=e.target.closest("[data-rec]"); if(rb){ const opening=openRec!==rb.dataset.rec; openRec=opening?rb.dataset.rec:null; if(opening){ const [di,m]=rb.dataset.rec.split("|"); track("recipe_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id,locked:!recUnlocked}); } render(); return; }
   const a=e.target.closest("[data-alt]"); if(a){ const opening=openAlt!==a.dataset.alt; openAlt = opening?a.dataset.alt:null; if(opening){ const [di,m]=a.dataset.alt.split("|"); track("dish_alternatives_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id}); } render(); return; }
   const p=e.target.closest("[data-pick]"); if(p){ const [di,m,id]=p.dataset.pick.split("|"); const old=plans[variant][+di][m], nw=ctx.cand[m].find(c=>c.r.id===id); plans[variant][+di][m]=nw; openAlt=null; track("dish_replaced",{variant,day:+di,meal:m,from:old.r.id,to:id,from_name:DATA.names[old.r.id],to_name:DATA.names[id],delta_uah:Math.round(nw.cost-old.cost)}); render(); return; }
   if(e.target.closest("#shopbtn")){ shopOpen=!shopOpen; track(shopOpen?"shopping_list_opened":"shopping_list_closed",{variant,mode:shopMode}); render(); if(shopOpen) $("#shop").scrollIntoView({behavior:"smooth",block:"start"}); return; }
@@ -994,10 +1024,11 @@ async function planLink(){ const st=planState(); delete st.moved; if(Object.keys
   return location.origin+location.pathname+"#p="+tok; }
 async function readLink(tok){ const raw=b64u.dec(tok.slice(1)); const bytes=tok[0]==="z"?await zip(raw,false):raw; return JSON.parse(new TextDecoder().decode(bytes)); }
 document.addEventListener("click",async e=>{ const sb=e.target.closest("[data-share]"); if(!sb) return; const url=await planLink();
-  const msg=sb.id==="sharebtn"?$("#sharemsg"):$("#copied");
-  track("plan_link_shared",{variant,len:url.length,native:!!navigator.share,from:sb.id==="sharebtn"?"top":"shop"});
-  if(navigator.share){ try{ await navigator.share({title:"Мій раціон",text:"Раціон і список покупок",url}); msg.textContent=""; return; }catch(e){ if(e&&e.name==="AbortError") return; } }
-  try{ await navigator.clipboard.writeText(url); msg.textContent="Посилання скопійовано: збережіть його або надішліть собі"; }catch(e){ prompt("Скопіюйте посилання на раціон:",url); } });
+  const from=sb.id==="sharebtn"?"top":sb.id==="unlockbtn"?"recipe":"shop", msg=from==="top"?$("#sharemsg"):from==="recipe"?$("#unlockmsg"):$("#copied");
+  track("plan_link_shared",{variant,len:url.length,native:!!navigator.share,from});
+  const done=(method,text)=>{ const was=recUnlocked; unlockRecipes(from,method); if(!was&&from==="recipe"){ render(); const b=document.querySelector(".rec"); if(b&&text) b.insertAdjacentHTML("afterbegin",`<p class="hint" style="margin:0 0 8px">${text}. Рецепти відкрито.</p>`); } else if(msg) msg.textContent=text; };
+  if(navigator.share){ try{ await navigator.share({title:"Мій раціон",text:"Склав раціон на тиждень під бюджет, глянь:",url}); done("native",""); return; }catch(e){ if(e&&e.name==="AbortError") return; } }
+  try{ await navigator.clipboard.writeText(url); done("copy","Посилання скопійовано: надішліть його другу або собі"); }catch(e){ prompt("Скопіюйте посилання на раціон:",url); done("prompt",""); } });
 
 // Перший раз: рахуємо план у фоні, а поки показуємо коротку анкету (один раз на людину).
 let fbDone=!!DATA.geo; try{ fbDone=fbDone||!!localStorage.getItem("ration-fb"); }catch(e){}

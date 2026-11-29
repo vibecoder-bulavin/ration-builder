@@ -28,6 +28,7 @@ const data = {
     return { id: r.id, meal: r.meal, ing: r.ing, kcal: Math.round(kcal), p: +prot.toFixed(1), t: r.time || 30, b: !!r.batch };
   }),
   names: Object.fromEntries(recipes.map((r) => [r.id, r.name_ua])),
+  steps: read('steps.json'),
 };
 let analytics = {};
 try { analytics = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'analytics.json'), 'utf8')); } catch {}
@@ -35,6 +36,7 @@ if (process.env.POSTHOG_KEY) analytics.posthogKey = process.env.POSTHOG_KEY;
 const html = fs.readFileSync(path.join(ROOT, 'site', 'template.html'), 'utf8').replace('__DATA__', () => JSON.stringify(data)).replace('__ANALYTICS__', () => JSON.stringify(analytics));
 fs.mkdirSync(path.join(ROOT, 'public'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'public', 'index.html'), html);
+for (const f of ['privacy.html', 'og.png']) if (fs.existsSync(path.join(ROOT, 'site', f))) fs.copyFileSync(path.join(ROOT, 'site', f), path.join(ROOT, 'public', f));
 console.log(`public/index.html: ${html.length} байт, ${products.length} продуктів, ${recipes.length} рецептів, ціни на ${pb.date}`);
 
 // ===== Болгарія: /bg (ціни з відкритих даних КЗП, kolkostruva.bg) =====
