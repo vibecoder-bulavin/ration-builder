@@ -1830,5 +1830,880 @@
   "source": "швидка розкладка з напівфабрикатів",
   "time": 2,
   "batch": false
+ },
+ {
+  "id": "shakshuka",
+  "name": "Яичница с перцем и помидорами",
+  "name_ua": "Яєчня з перцем і помідорами",
+  "meal": "завтрак",
+  "ing": {
+   "eggs": 3,
+   "tomato": 150,
+   "pepper": 80,
+   "onion": 30,
+   "sunflower_oil": 8,
+   "bread": 50,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 20,
+  "batch": false
+ },
+ {
+  "id": "oat_omelette",
+  "name": "Овсяный блин с сыром",
+  "name_ua": "Вівсяний млинець з сиром",
+  "meal": "завтрак",
+  "ing": {
+   "oats": 50,
+   "eggs": 2,
+   "milk": 50,
+   "cheese": 25,
+   "sunflower_oil": 5,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 15,
+  "batch": false
+ },
+ {
+  "id": "french_toast",
+  "name": "Сладкие гренки",
+  "name_ua": "Солодкі грінки",
+  "meal": "завтрак",
+  "ing": {
+   "bread": 100,
+   "eggs": 1.5,
+   "milk": 80,
+   "sugar": 10,
+   "butter": 8,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 15,
+  "batch": false
+ },
+ {
+  "id": "overnight_oats",
+  "name": "Ленивая овсянка с ягодами",
+  "name_ua": "Лінива вівсянка з ягодами",
+  "meal": "завтрак",
+  "ing": {
+   "oats": 50,
+   "yogurt": 150,
+   "milk": 50,
+   "frozen_berries": 60,
+   "honey": 10
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "muesli_kefir",
+  "name": "Овсянка с кефиром и яблоком",
+  "name_ua": "Вівсянка з кефіром і яблуком",
+  "meal": "завтрак",
+  "ing": {
+   "oats": 60,
+   "kefir": 200,
+   "apple": 100,
+   "raisins": 15,
+   "honey": 10
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "liver_pate",
+  "name": "Бутерброды с печёночным паштетом",
+  "name_ua": "Бутерброди з печінковим паштетом",
+  "meal": "завтрак",
+  "ing": {
+   "chicken_liver": 80,
+   "onion": 20,
+   "carrot": 20,
+   "butter": 10,
+   "sunflower_oil": 5,
+   "bread": 80,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 30,
+  "batch": true
+ },
+ {
+  "id": "rice_pumpkin_porridge",
+  "name": "Рисовая каша с тыквой",
+  "name_ua": "Рисова каша з гарбузом",
+  "meal": "завтрак",
+  "ing": {
+   "rice": 50,
+   "pumpkin": 120,
+   "milk": 200,
+   "butter": 5,
+   "sugar": 10,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": false
+ },
+ {
+  "id": "sausage_omelette",
+  "name": "Омлет с колбасой и зелёным луком",
+  "name_ua": "Омлет з ковбасою і зеленою цибулею",
+  "meal": "завтрак",
+  "ing": {
+   "eggs": 3,
+   "milk": 50,
+   "boiled_sausage": 50,
+   "green_onion": 10,
+   "sunflower_oil": 5,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 15,
+  "batch": false
+ },
+ {
+  "id": "brynza_rye",
+  "name": "Бутерброды с брынзой и огурцом",
+  "name_ua": "Бутерброди з бринзою та огірком",
+  "meal": "завтрак",
+  "ing": {
+   "rye_bread": 70,
+   "brynza": 40,
+   "cucumber": 80,
+   "dill": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "pumpkin_casserole",
+  "name": "Творожная запеканка с тыквой",
+  "name_ua": "Сирна запіканка з гарбузом",
+  "meal": "завтрак",
+  "ing": {
+   "cottage": 150,
+   "pumpkin": 100,
+   "eggs": 1,
+   "semolina": 20,
+   "sugar": 15,
+   "sour_cream": 20
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "druzhba_porridge",
+  "name": "Каша «Дружба»",
+  "name_ua": "Каша «Дружба» з рису й пшона",
+  "meal": "завтрак",
+  "ing": {
+   "rice": 35,
+   "millet": 35,
+   "milk": 250,
+   "butter": 5,
+   "sugar": 10,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": false
+ },
+ {
+  "id": "veg_mix_omelette",
+  "name": "Омлет с овощной смесью",
+  "name_ua": "Омлет з овочевою сумішшю",
+  "meal": "завтрак",
+  "ing": {
+   "eggs": 3,
+   "frozen_veg_mix": 150,
+   "milk": 50,
+   "cheese": 15,
+   "sunflower_oil": 5,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 15,
+  "batch": false
+ },
+ {
+  "id": "solyanka",
+  "name": "Сборная солянка",
+  "name_ua": "Солянка з ковбасою",
+  "meal": "обед",
+  "ing": {
+   "boiled_sausage": 60,
+   "sausages": 40,
+   "pickles": 50,
+   "potato": 80,
+   "onion": 30,
+   "tomato_paste": 15,
+   "sunflower_oil": 8,
+   "lemon": 10,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": true
+ },
+ {
+  "id": "klotski_soup",
+  "name": "Суп с клёцками",
+  "name_ua": "Суп з галушками",
+  "meal": "обед",
+  "ing": {
+   "chicken_thigh": 100,
+   "potato": 100,
+   "carrot": 30,
+   "onion": 30,
+   "flour": 30,
+   "eggs": 0.3,
+   "dill": 3,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "kholodnyk",
+  "name": "Холодник на кефире",
+  "name_ua": "Холодник на кефірі",
+  "meal": "обед",
+  "ing": {
+   "beet": 100,
+   "kefir": 250,
+   "cucumber": 80,
+   "eggs": 1,
+   "potato": 100,
+   "dill": 5,
+   "green_onion": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "chicken_rice_soup",
+  "name": "Куриный суп с рисом",
+  "name_ua": "Курячий суп з рисом",
+  "meal": "обед",
+  "ing": {
+   "chicken_drumstick": 120,
+   "rice": 25,
+   "potato": 80,
+   "carrot": 30,
+   "onion": 30,
+   "dill": 3,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "sardine_soup",
+  "name": "Рыбный суп из консервы",
+  "name_ua": "Рибний суп з консерви",
+  "meal": "обед",
+  "ing": {
+   "canned_sardines": 80,
+   "potato": 120,
+   "rice": 20,
+   "carrot": 30,
+   "onion": 30,
+   "dill": 3,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 30,
+  "batch": true
+ },
+ {
+  "id": "cheese_soup",
+  "name": "Сырный суп с курицей",
+  "name_ua": "Сирний суп з куркою",
+  "meal": "обед",
+  "ing": {
+   "cheese": 30,
+   "chicken_fillet": 80,
+   "potato": 120,
+   "carrot": 30,
+   "onion": 30,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 35,
+  "batch": true
+ },
+ {
+  "id": "potato_stew_pork",
+  "name": "Тушёная картошка с мясом",
+  "name_ua": "Тушкована картопля зі свининою",
+  "meal": "обед",
+  "ing": {
+   "pork": 120,
+   "potato": 300,
+   "carrot": 40,
+   "onion": 40,
+   "tomato_paste": 10,
+   "sunflower_oil": 10,
+   "dill": 3,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 60,
+  "batch": true
+ },
+ {
+  "id": "buckwheat_merchant",
+  "name": "Гречка по-купечески",
+  "name_ua": "Гречка по-купецьки",
+  "meal": "обед",
+  "ing": {
+   "buckwheat": 80,
+   "pork": 120,
+   "onion": 40,
+   "carrot": 40,
+   "tomato_paste": 15,
+   "sunflower_oil": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 45,
+  "batch": true
+ },
+ {
+  "id": "mac_cheese",
+  "name": "Макароны с сыром",
+  "name_ua": "Макарони з сиром",
+  "meal": "обед",
+  "ing": {
+   "pasta": 100,
+   "cheese": 40,
+   "butter": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 15,
+  "batch": false
+ },
+ {
+  "id": "thigh_bulgur",
+  "name": "Куриные бёдра с булгуром",
+  "name_ua": "Курячі стегна з булгуром",
+  "meal": "обед",
+  "ing": {
+   "chicken_thigh": 180,
+   "bulgur": 80,
+   "onion": 30,
+   "carrot": 30,
+   "tomato_paste": 10,
+   "sunflower_oil": 8,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": true
+ },
+ {
+  "id": "meatballs_tomato",
+  "name": "Тефтели в томатном соусе с рисом",
+  "name_ua": "Тефтелі в томатному соусі з рисом",
+  "meal": "обед",
+  "ing": {
+   "mince": 130,
+   "rice": 80,
+   "onion": 40,
+   "carrot": 30,
+   "tomato_paste": 20,
+   "sour_cream": 15,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "home_shawarma",
+  "name": "Домашняя шаурма",
+  "name_ua": "Домашня шаурма з куркою",
+  "meal": "обед",
+  "ing": {
+   "lavash": 90,
+   "chicken_fillet": 120,
+   "cabbage": 60,
+   "cucumber": 60,
+   "tomato": 60,
+   "mayonnaise": 15,
+   "yogurt": 30,
+   "sunflower_oil": 5,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 25,
+  "batch": false
+ },
+ {
+  "id": "mushroom_pasta",
+  "name": "Макароны с шампиньонами в сметане",
+  "name_ua": "Макарони з печерицями в сметані",
+  "meal": "обед",
+  "ing": {
+   "pasta": 90,
+   "mushrooms": 150,
+   "onion": 30,
+   "sour_cream": 40,
+   "cheese": 15,
+   "sunflower_oil": 8,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 25,
+  "batch": false
+ },
+ {
+  "id": "beans_sausages",
+  "name": "Фасоль с сосисками в томате",
+  "name_ua": "Квасоля з сосисками в томаті",
+  "meal": "обед",
+  "ing": {
+   "sausages": 80,
+   "canned_beans": 150,
+   "tomato_paste": 20,
+   "onion": 40,
+   "pepper": 50,
+   "sunflower_oil": 8,
+   "bread": 40,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 20,
+  "batch": false
+ },
+ {
+  "id": "baked_thighs_veg",
+  "name": "Куриные бёдра в духовке с овощами",
+  "name_ua": "Курячі стегна в духовці з овочами",
+  "meal": "ужин",
+  "ing": {
+   "chicken_thigh": 220,
+   "zucchini": 120,
+   "pepper": 80,
+   "carrot": 50,
+   "onion": 30,
+   "garlic": 4,
+   "sunflower_oil": 8,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": false
+ },
+ {
+  "id": "hake_batter_mash",
+  "name": "Хек в кляре с пюре",
+  "name_ua": "Хек у клярі з пюре",
+  "meal": "ужин",
+  "ing": {
+   "hake": 180,
+   "flour": 15,
+   "eggs": 0.5,
+   "sunflower_oil": 15,
+   "potato": 250,
+   "milk": 40,
+   "butter": 5,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": false
+ },
+ {
+  "id": "pollock_rice_veg",
+  "name": "Минтай с рисом и овощами",
+  "name_ua": "Минтай з рисом і овочами",
+  "meal": "ужин",
+  "ing": {
+   "pollock": 200,
+   "rice": 60,
+   "frozen_veg_mix": 150,
+   "sunflower_oil": 5,
+   "lemon": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 30,
+  "batch": false
+ },
+ {
+  "id": "chops_cheese_salad",
+  "name": "Куриные отбивные под сыром с салатом",
+  "name_ua": "Курячі відбивні під сиром з капустяним салатом",
+  "meal": "ужин",
+  "ing": {
+   "chicken_fillet": 170,
+   "eggs": 0.5,
+   "flour": 15,
+   "cheese": 25,
+   "sunflower_oil": 12,
+   "cabbage": 120,
+   "carrot": 40,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 35,
+  "batch": false
+ },
+ {
+  "id": "potato_zrazy",
+  "name": "Картофельные зразы с грибами",
+  "name_ua": "Картопляні зрази з грибами",
+  "meal": "ужин",
+  "ing": {
+   "potato": 300,
+   "mushrooms": 100,
+   "onion": 40,
+   "eggs": 0.5,
+   "flour": 25,
+   "sunflower_oil": 15,
+   "sour_cream": 25,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": false
+ },
+ {
+  "id": "deruny",
+  "name": "Драники со сметаной",
+  "name_ua": "Деруни зі сметаною",
+  "meal": "ужин",
+  "ing": {
+   "potato": 300,
+   "onion": 30,
+   "eggs": 1,
+   "flour": 25,
+   "sunflower_oil": 20,
+   "sour_cream": 40,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": false
+ },
+ {
+  "id": "zucchini_fritters",
+  "name": "Кабачковые оладьи",
+  "name_ua": "Кабачкові оладки",
+  "meal": "ужин",
+  "ing": {
+   "zucchini": 250,
+   "eggs": 1,
+   "flour": 40,
+   "dill": 5,
+   "garlic": 3,
+   "sunflower_oil": 15,
+   "sour_cream": 30,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 30,
+  "batch": false
+ },
+ {
+  "id": "lazy_holubtsi",
+  "name": "Ленивые голубцы",
+  "name_ua": "Ліниві голубці",
+  "meal": "ужин",
+  "ing": {
+   "mince": 120,
+   "cabbage": 150,
+   "rice": 30,
+   "onion": 30,
+   "carrot": 30,
+   "eggs": 0.3,
+   "tomato_paste": 20,
+   "sour_cream": 20,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 60,
+  "batch": true
+ },
+ {
+  "id": "cabbage_sausages",
+  "name": "Тушёная капуста с сосисками",
+  "name_ua": "Тушкована капуста з сосисками",
+  "meal": "ужин",
+  "ing": {
+   "cabbage": 250,
+   "sausages": 100,
+   "onion": 30,
+   "carrot": 30,
+   "tomato_paste": 15,
+   "sunflower_oil": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": true
+ },
+ {
+  "id": "rice_mince_bake",
+  "name": "Рисовая запеканка с фаршем",
+  "name_ua": "Рисова запіканка з фаршем",
+  "meal": "ужин",
+  "ing": {
+   "rice": 70,
+   "mince": 100,
+   "onion": 30,
+   "eggs": 0.5,
+   "cheese": 20,
+   "sour_cream": 20,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 50,
+  "batch": true
+ },
+ {
+  "id": "mackerel_buckwheat",
+  "name": "Скумбрия с гречкой и квашеной капустой",
+  "name_ua": "Скумбрія з гречкою і квашеною капустою",
+  "meal": "ужин",
+  "ing": {
+   "mackerel": 200,
+   "buckwheat": 70,
+   "sauerkraut": 100,
+   "sunflower_oil": 5,
+   "lemon": 10,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 40,
+  "batch": false
+ },
+ {
+  "id": "turkey_zucchini_rice",
+  "name": "Индейка с кабачком в сметане и рисом",
+  "name_ua": "Індичка з кабачком у сметані та рисом",
+  "meal": "ужин",
+  "ing": {
+   "turkey_fillet": 160,
+   "zucchini": 150,
+   "onion": 30,
+   "sour_cream": 30,
+   "rice": 60,
+   "sunflower_oil": 8,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 35,
+  "batch": false
+ },
+ {
+  "id": "liver_fritters_mash",
+  "name": "Печёночные оладьи с пюре",
+  "name_ua": "Печінкові оладки з пюре",
+  "meal": "ужин",
+  "ing": {
+   "chicken_liver": 150,
+   "onion": 30,
+   "eggs": 0.5,
+   "flour": 25,
+   "sunflower_oil": 15,
+   "potato": 250,
+   "milk": 40,
+   "butter": 5,
+   "salt": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 45,
+  "batch": false
+ },
+ {
+  "id": "chicken_chickpeas",
+  "name": "Курица с нутом в томате",
+  "name_ua": "Курка з нутом у томатному соусі",
+  "meal": "ужин",
+  "ing": {
+   "chicken_fillet": 120,
+   "chickpeas": 60,
+   "tomato": 120,
+   "onion": 40,
+   "sour_cream": 30,
+   "garlic": 3,
+   "sunflower_oil": 8,
+   "salt": 2
+  },
+  "source": "типова домашня розкладка",
+  "time": 70,
+  "batch": true
+ },
+ {
+  "id": "mannik",
+  "name": "Манник на кефире",
+  "name_ua": "Манник на кефірі",
+  "meal": "перекус",
+  "ing": {
+   "semolina": 40,
+   "kefir": 100,
+   "eggs": 0.5,
+   "sugar": 25,
+   "flour": 15,
+   "butter": 5
+  },
+  "source": "типова домашня розкладка",
+  "time": 55,
+  "batch": true
+ },
+ {
+  "id": "carrot_garlic_salad",
+  "name": "Морковный салат с чесноком",
+  "name_ua": "Морквяний салат з часником",
+  "meal": "перекус",
+  "ing": {
+   "carrot": 150,
+   "garlic": 3,
+   "sour_cream": 30,
+   "raisins": 10,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 10,
+  "batch": false
+ },
+ {
+  "id": "sauerkraut_salad",
+  "name": "Салат из квашеной капусты",
+  "name_ua": "Салат з квашеної капусти з цибулею",
+  "meal": "перекус",
+  "ing": {
+   "sauerkraut": 150,
+   "onion": 20,
+   "sunflower_oil": 10,
+   "sugar": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "apple_walnut_honey",
+  "name": "Яблоко с орехами и мёдом",
+  "name_ua": "Яблуко з горіхами та медом",
+  "meal": "перекус",
+  "ing": {
+   "apple": 200,
+   "walnuts": 15,
+   "honey": 10
+  },
+  "source": "типова домашня розкладка",
+  "time": 3,
+  "batch": false
+ },
+ {
+  "id": "tuna_toast",
+  "name": "Тосты с тунцом",
+  "name_ua": "Тости з тунцем",
+  "meal": "перекус",
+  "ing": {
+   "rye_bread": 60,
+   "canned_tuna": 60,
+   "cucumber": 50,
+   "yogurt": 20
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "cottage_garlic_spread",
+  "name": "Творожная паста с чесноком на хлебе",
+  "name_ua": "Сирна паста з часником і кропом",
+  "meal": "перекус",
+  "ing": {
+   "cottage": 100,
+   "sour_cream": 20,
+   "garlic": 2,
+   "dill": 5,
+   "rye_bread": 60,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 10,
+  "batch": false
+ },
+ {
+  "id": "carrot_apple_salad",
+  "name": "Морковно-яблочный салат",
+  "name_ua": "Морквяно-яблучний салат",
+  "meal": "перекус",
+  "ing": {
+   "carrot": 100,
+   "apple": 120,
+   "yogurt": 40,
+   "honey": 5
+  },
+  "source": "типова домашня розкладка",
+  "time": 10,
+  "batch": false
+ },
+ {
+  "id": "oat_banana_smoothie",
+  "name": "Смузи с овсянкой и бананом",
+  "name_ua": "Смузі з вівсянкою та бананом",
+  "meal": "перекус",
+  "ing": {
+   "kefir": 250,
+   "oats": 30,
+   "banana": 100,
+   "honey": 10
+  },
+  "source": "типова домашня розкладка",
+  "time": 5,
+  "batch": false
+ },
+ {
+  "id": "stuffed_eggs",
+  "name": "Фаршированные яйца",
+  "name_ua": "Фаршировані яйця з сиром і часником",
+  "meal": "перекус",
+  "ing": {
+   "eggs": 2,
+   "cheese": 15,
+   "mayonnaise": 15,
+   "garlic": 2,
+   "dill": 3
+  },
+  "source": "типова домашня розкладка",
+  "time": 20,
+  "batch": false
+ },
+ {
+  "id": "cabbage_corn_salad",
+  "name": "Салат из капусты с кукурузой и огурцом",
+  "name_ua": "Салат з капусти з кукурудзою та огірком",
+  "meal": "перекус",
+  "ing": {
+   "cabbage": 120,
+   "cucumber": 80,
+   "corn_canned": 50,
+   "sunflower_oil": 10,
+   "dill": 3,
+   "salt": 1
+  },
+  "source": "типова домашня розкладка",
+  "time": 10,
+  "batch": false
  }
 ]
