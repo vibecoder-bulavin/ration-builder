@@ -954,20 +954,37 @@ function renderMain(){
 
 // Рецепти: інгредієнти видно завжди, кроки після першого відкриваються, коли людина поділилася раціоном.
 let openRec=null, recUnlocked=!!DATA.geo; try{ recUnlocked=recUnlocked||!!localStorage.getItem("ration-rec"); }catch(e){}
-function unlockRecipes(from,method){ if(recUnlocked) return; recUnlocked=true; try{ localStorage.setItem("ration-rec","1"); }catch(e){} track("recipes_unlocked",{from,method}); }
+function unlockRecipes(from,method,extra){ if(recUnlocked) return; recUnlocked=true; try{ localStorage.setItem("ration-rec","1"); }catch(e){} track("recipes_unlocked",{from,method,...(extra||{})}); }
+// Реферальна програма: у посилання на раціон додаємо ?r=<id пристрою>. Рецепти відкриваються, коли за ним прийшла нова людина.
+// Якщо сервер обліку недоступний (база не підключена), відкриваємо рецепти за саме поширення, як раніше.
+const REF_API="/api/ref";
+let UID=null, uidNew=false; try{ UID=localStorage.getItem("ration-uid"); if(!UID){ UID=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4); uidNew=true; localStorage.setItem("ration-uid",UID); } }catch(e){ UID=null; }
+let refMode=DATA.geo?"share":null, refShared=false, refNote=""; try{ refShared=!!localStorage.getItem("ration-ref-shared"); }catch(e){}
+async function refCheck(){ if(DATA.geo||!UID) { refMode="share"; return; } if(recUnlocked) return;
+  try{ const r=await fetch(REF_API+"?u="+UID,{cache:"no-store"}); if(!r.ok){ if(r.status!==502) refMode="share"; return; }
+    refMode="server"; const j=await r.json();
+    if(j.n>0){ unlockRecipes("friend","server",{friends:j.n}); refNote="Друг відкрив ваше посилання, рецепти всіх страв відкрито. Дякуємо!"; if(revealed) render(); } }
+  catch(e){ refMode="share"; } }
+document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible"&&refShared&&!recUnlocked) refCheck(); });
 function recAmt(pid,v){ if(unitOf(pid)==="pcs"){ const h=Math.round(v*2)/2; return (h||0.5).toLocaleString("uk-UA")+" шт"; }
   const u=unitOf(pid)==="ml"?" мл":" г"; return (v<20?Math.max(1,Math.round(v)):v<100?Math.round(v/5)*5:Math.round(v/10)*10)+u; }
 function recipeBox(x){ const n=x.serv*(x.k||1), st=(DATA.steps||{})[x.r.id]||[];
   const ing=Object.entries(x.r.ing).map(([pid,q])=>`<li>${DATA.products[pid].name}${pid==="salt"?" за смаком":" · "+recAmt(pid,q*n)}</li>`).join("");
-  const li=t=>`<li>${t}</li>`, lock=!recUnlocked&&st.length>1;
-  return `<div class="rec"><h4>Продукти на ${(Math.round(n*2)/2).toLocaleString("uk-UA")} порц.</h4><ul>${ing}</ul><h4>Як готувати</h4>`+
+  const li=t=>`<li>${t}</li>`, lock=!recUnlocked&&st.length>1, srv=refMode==="server", steps=`${st.length-1} ${st.length-1===1?"крок":st.length-1<5?"кроки":"кроків"}`;
+  const note=refNote?`<p class="hint" style="margin:0 0 8px">${refNote}</p>`:""; refNote="";
+  return `<div class="rec">${note}<h4>Продукти на ${(Math.round(n*2)/2).toLocaleString("uk-UA")} порц.</h4><ul>${ing}</ul><h4>Як готувати</h4>`+
     (lock?`<ol>${li(st[0])}</ol><ol start="2" class="blur" aria-hidden="true">${st.slice(1).map(li).join("")}</ol>
-      <div class="unl"><p><b>Ще ${st.length-1} ${st.length-1===1?"крок":st.length-1<5?"кроки":"кроків"}.</b> Поділіться своїм раціоном з другом, і відкриються рецепти всіх страв.</p>
-      <button type="button" class="btn" data-share id="unlockbtn">Поділитися з другом</button><small id="unlockmsg"></small></div>`
+      <div class="unl">${!srv?`<p><b>Ще ${steps}.</b> Поділіться своїм раціоном з другом, і відкриються рецепти всіх страв.</p>
+      <button type="button" class="btn" data-share id="unlockbtn">Поділитися з другом</button>`
+      :!refShared?`<p><b>Ще ${steps}.</b> Запросіть друга: щойно він відкриє ваше посилання, відкриються рецепти всіх страв.</p>
+      <button type="button" class="btn" data-share id="unlockbtn">Запросити друга</button>`
+      :`<p><b>Чекаємо на друга.</b> Рецепти всіх страв відкриються, щойно хтось відкриє ваше посилання на своєму телефоні.</p>
+      <button type="button" class="btn" data-share id="unlockbtn">Надіслати ще комусь</button><button type="button" class="swap" data-refcheck>Перевірити</button>`}<small id="unlockmsg"></small></div>`
     :`<ol>${st.map(li).join("")}</ol>`)+`</div>`; }
 
 document.addEventListener("click",e=>{
-  const rb=e.target.closest("[data-rec]"); if(rb){ const opening=openRec!==rb.dataset.rec; openRec=opening?rb.dataset.rec:null; if(opening){ const [di,m]=rb.dataset.rec.split("|"); track("recipe_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id,locked:!recUnlocked}); } render(); return; }
+  const rb=e.target.closest("[data-rec]"); if(rb){ const opening=openRec!==rb.dataset.rec; openRec=opening?rb.dataset.rec:null; if(opening){ const [di,m]=rb.dataset.rec.split("|"); track("recipe_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id,locked:!recUnlocked}); if(!recUnlocked&&refMode==="server"&&refShared) refCheck(); } render(); return; }
+  if(e.target.closest("[data-refcheck]")){ const m=$("#unlockmsg"); if(m) m.textContent="Перевіряємо…"; track("referral_check_clicked"); refCheck().then(()=>{ const m2=$("#unlockmsg"); if(m2&&!recUnlocked) m2.textContent="Поки ніхто не відкрив. Перевірте пізніше."; }); return; }
   const a=e.target.closest("[data-alt]"); if(a){ const opening=openAlt!==a.dataset.alt; openAlt = opening?a.dataset.alt:null; if(opening){ const [di,m]=a.dataset.alt.split("|"); track("dish_alternatives_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id}); } render(); return; }
   const p=e.target.closest("[data-pick]"); if(p){ const [di,m,id]=p.dataset.pick.split("|"); const old=plans[variant][+di][m], nw=ctx.cand[m].find(c=>c.r.id===id); plans[variant][+di][m]=nw; openAlt=null; track("dish_replaced",{variant,day:+di,meal:m,from:old.r.id,to:id,from_name:DATA.names[old.r.id],to_name:DATA.names[id],delta_uah:Math.round(nw.cost-old.cost)}); render(); return; }
   if(e.target.closest("#shopbtn")){ shopOpen=!shopOpen; track(shopOpen?"shopping_list_opened":"shopping_list_closed",{variant,mode:shopMode}); render(); if(shopOpen) $("#shop").scrollIntoView({behavior:"smooth",block:"start"}); return; }
@@ -1023,12 +1040,15 @@ const b64u={ enc:u8=>btoa(String.fromCharCode(...u8)).replace(/\+/g,"-").replace
 async function zip(str,dir){ const S=dir?CompressionStream:DecompressionStream; const st=new Blob([str]).stream().pipeThrough(new S("deflate-raw")); return new Uint8Array(await new Response(st).arrayBuffer()); }
 async function planLink(){ const st=planState(); delete st.moved; if(Object.keys(moved).length) st.moved=moved; const json=JSON.stringify(st);
   let tok; try{ tok="z"+b64u.enc(await zip(new TextEncoder().encode(json),true)); }catch(e){ tok="j"+b64u.enc(new TextEncoder().encode(json)); }
-  return location.origin+location.pathname+"#p="+tok; }
+  return location.origin+location.pathname+(UID&&!DATA.geo?"?r="+UID:"")+"#p="+tok; }
 async function readLink(tok){ const raw=b64u.dec(tok.slice(1)); const bytes=tok[0]==="z"?await zip(raw,false):raw; return JSON.parse(new TextDecoder().decode(bytes)); }
 document.addEventListener("click",async e=>{ const sb=e.target.closest("[data-share]"); if(!sb) return; const url=await planLink();
   const from=sb.id==="sharebtn"?"top":sb.id==="unlockbtn"?"recipe":"shop", msg=from==="top"?$("#sharemsg"):from==="recipe"?$("#unlockmsg"):$("#copied");
   track("plan_link_shared",{variant,len:url.length,native:!!navigator.share,from});
-  const done=(method,text)=>{ const was=recUnlocked; unlockRecipes(from,method); if(!was&&from==="recipe"){ render(); const b=document.querySelector(".rec"); if(b&&text) b.insertAdjacentHTML("afterbegin",`<p class="hint" style="margin:0 0 8px">${text}. Рецепти відкрито.</p>`); } else if(msg) msg.textContent=text; };
+  if(refMode===null) await refCheck();
+  const done=(method,text)=>{ if(refMode==="server"){ const first=!refShared; refShared=true; try{ localStorage.setItem("ration-ref-shared","1"); }catch(e){} track("referral_link_shared",{from,method,first});
+      if(from==="recipe"&&!recUnlocked){ render(); const m=$("#unlockmsg"); if(m) m.textContent=method==="copy"?"Посилання скопійовано. Надішліть його другу.":"Готово. Рецепти відкриються, коли друг відкриє посилання."; } else if(msg) msg.textContent=text; return; }
+    const was=recUnlocked; unlockRecipes(from,method); if(!was&&from==="recipe"){ render(); const b=document.querySelector(".rec"); if(b&&text) b.insertAdjacentHTML("afterbegin",`<p class="hint" style="margin:0 0 8px">${text}. Рецепти відкрито.</p>`); } else if(msg) msg.textContent=text; };
   if(navigator.share){ try{ await navigator.share({title:"Мій раціон",text:"Склав раціон на тиждень під бюджет, глянь:",url}); done("native",""); return; }catch(e){ if(e&&e.name==="AbortError") return; } }
   try{ await navigator.clipboard.writeText(url); done("copy","Посилання скопійовано: надішліть його другу або собі"); }catch(e){ prompt("Скопіюйте посилання на раціон:",url); done("prompt",""); } });
 
@@ -1062,6 +1082,11 @@ $("#calbox").addEventListener("input",e=>{ const t=e.target;
     const b=document.querySelector(`[data-pk="${k}|${i}"]`); if(b) b.textContent=`≈ ${fmt(personKcal(k,arr[+i]))} ккал`; schedule(); } });
 renderCal(); load(); exCount(); mobileBar();
 (async()=>{
+  const sp=new URLSearchParams(location.search), rf=sp.get("r");
+  if(rf){ sp.delete("r"); history.replaceState(null,"",location.pathname+(sp.toString()?"?"+sp:"")+location.hash);
+    const counted=uidNew&&!!UID&&rf!==UID&&!DATA.geo; track("referral_visit",{new_device:uidNew,counted});
+    if(counted) fetch(REF_API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({ref:rf,v:UID})}).catch(()=>{}); }
+  refCheck();
   const h=location.hash;
   if(h.startsWith("#p=")){ let ok=false; try{ ok=restorePlan(await readLink(h.slice(3))); }catch(e){}
     history.replaceState(null,"",location.pathname+location.search);
