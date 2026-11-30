@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 // Збирає public/index.html з data/*.json і site/template.html. Запускається на Vercel при кожному деплої.
 //   node site/build.mjs
 import fs from 'node:fs';
@@ -8,6 +9,7 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
 const products = read('products.json');
 const recipes = read('recipes.json');
+const STEPS = read('steps.json');
 const pb = read('prices.json');
 const P = Object.fromEntries(products.map((p) => [p.id, p]));
 const DENS = { sunflower_oil: 0.92 };
@@ -28,7 +30,10 @@ const data = {
     return { id: r.id, meal: r.meal, ing: r.ing, kcal: Math.round(kcal), p: +prot.toFixed(1), t: r.time || 30, b: !!r.batch };
   }),
   names: Object.fromEntries(recipes.map((r) => [r.id, r.name_ua])),
-  steps: read('steps.json'),
+  // У сторінку йде лише перший крок і кількість кроків; повні кроки віддає /api/steps після запрошення друга.
+  steps: Object.fromEntries(Object.entries(STEPS).map(([k, v]) => [k, v.slice(0, 1)])),
+  stepN: Object.fromEntries(Object.entries(STEPS).map(([k, v]) => [k, v.length])),
+  stepsV: crypto.createHash('sha1').update(JSON.stringify(STEPS)).digest('hex').slice(0, 8),
 };
 let analytics = {};
 try { analytics = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'analytics.json'), 'utf8')); } catch {}
@@ -64,7 +69,7 @@ if (fs.existsSync(bgFile)) {
     const n = parseFloat(top); bgProducts[pr.id].pack = top === 'на вагу' || !n ? null : n;
     if (!bgProducts[pr.id].pack) bgProducts[pr.id].packName = null;
   }
-  const bgData = { ...data, products: bgProducts, date: bg.date, prices, cities: Object.entries(bg.cities).filter(([c]) => prices[c]), storeNames: { ...bg.storeNames, _est: 'Будь-який магазин · ціни орієнтовні' }, geo: 'bg', cur: '€', k, est, titles };
+  const bgData = { ...data, steps: STEPS, products: bgProducts, date: bg.date, prices, cities: Object.entries(bg.cities).filter(([c]) => prices[c]), storeNames: { ...bg.storeNames, _est: 'Будь-який магазин · ціни орієнтовні' }, geo: 'bg', cur: '€', k, est, titles };
   const bgHtml = fs.readFileSync(path.join(ROOT, 'site', 'template.html'), 'utf8')
     .replace(/грн/g, '€').replace(/"ration-/g, '"ration-bg-')
     .replace('<title>Раціон під бюджет</title>', '<title>Раціон під бюджет · Болгарія</title>')
