@@ -1,5 +1,10 @@
 {
   "buildCommand": "node site/build.mjs",
   "outputDirectory": "public",
-  "framework": null
+  "framework": null,
+  "functions": {
+    "api/steps.js": {
+      "includeFiles": "data/steps.json"
+    }
+  }
 }
