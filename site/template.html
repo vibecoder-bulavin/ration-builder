@@ -46,6 +46,8 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 legend{font-weight:600;font-size:14px;padding:0;margin-bottom:10px;display:flex;gap:8px;align-items:baseline}
 legend .n,.exd summary .n{font-family:var(--display);font-size:11px;color:var(--accent);letter-spacing:.04em}
 .hint{color:var(--muted);font-size:12.5px;margin:0}
+.fillrow{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;margin:2px 0 4px;cursor:pointer}.fillrow input{margin:3px 0 0;accent-color:var(--accent)}
+.meal.off{opacity:.75}.meal.off .name{color:var(--muted);font-weight:400;font-size:14px}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .step{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}
 .step label{font-size:12.5px;color:var(--muted)}
@@ -308,7 +310,8 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip input:focus-
         <label class="chip"><input type="checkbox" id="ml-ужин" checked><span>Вечеря</span></label>
         <label class="chip"><input type="checkbox" id="ml-перекус" checked><span>Перекус</span></label>
       </div>
-      <p class="hint">Обідаєте на роботі? Зніміть «Обід», і ми не купуватимемо на нього продукти.</p>
+      <label class="fillrow" id="fillrow" hidden><input type="checkbox" id="mlfill"><span>Більше нічого не їм: уся денна норма калорій на вибрані прийоми</span></label>
+      <p class="hint" id="mlhint">Обідаєте на роботі? Зніміть «Обід», і ми не купуватимемо на нього продукти. Їсте двічі на день? Залиште сніданок і ще один прийом.</p>
     </fieldset>
 
     <fieldset class="exf">
@@ -494,11 +497,13 @@ document.querySelectorAll(".step button").forEach(b=>b.addEventListener("click",
   const o=$("#"+b.dataset.t); o.value = o.textContent = Math.max(0,Math.min(9,(+o.textContent)+(+b.dataset.d))); renderCal(); schedule();
 }));
 
+// «Їм лише двічі на день»: перемикач видно, коли знято хоч один прийом їжі.
+function fillUI(){ const some=MEALS.some(([m])=>!$("#ml-"+m).checked), any=MEALS.some(([m])=>$("#ml-"+m).checked); $("#fillrow").hidden=!(some&&any); return some&&any&&$("#mlfill").checked; }
 function readForm(){
   const people={men:+$("#men").textContent,women:+$("#women").textContent,kids:+$("#kids").textContent};
   const city=$("#city").value; const stores=cityStores().filter(id=>$("#st-"+id)?.checked);
   const ex=new Set(), soft=new Set(); EXCL.forEach(([,ids,,sf],i)=>{ if($("#ex-"+i).checked) ids.forEach(x=>(sf?soft:ex).add(x)); });
-  return {city,people,kcal:famKcal(people),cal:JSON.parse(JSON.stringify(CAL)),stores,ex,soft,budget:Math.max(0,+$("#budget").value||0),days:+$("#period").value,meals:Object.fromEntries(MEALS.map(([m])=>[m,$("#ml-"+m).checked])),snack:$("#ml-перекус").checked};
+  return {city,people,kcal:famKcal(people),cal:JSON.parse(JSON.stringify(CAL)),stores,ex,soft,budget:Math.max(0,+$("#budget").value||0),days:+$("#period").value,meals:Object.fromEntries(MEALS.map(([m])=>[m,$("#ml-"+m).checked])),snack:$("#ml-перекус").checked,fill:fillUI()};
 }
 function formObj(f){ return {...f,ex:[...f.ex],soft:[...f.soft],exN:EXCL.filter((_,i)=>$("#ex-"+i).checked).map(([n])=>n)}; }
 function save(f){ try{ localStorage.setItem("ration-form",JSON.stringify(formObj(f))) }catch(e){} }
@@ -511,6 +516,7 @@ function applyForm(f){ if(!f) return;
   if(f.exN) EXCL.forEach(([n],i)=>{ $("#ex-"+i).checked=f.exN.includes(n); });
   $("#budget").value=f.budget; $("#period").value=String(f.days);
   if(f.meals) MEALS.forEach(([m])=>{ if(m in f.meals) $("#ml-"+m).checked=f.meals[m]; }); else if(f.snack===false) $("#ml-перекус").checked=false;
+  $("#mlfill").checked=!!f.fill; fillUI();
 }
 
 // Типові упаковки (г / мл / шт). null = ваговий товар, беремо скільки треба.
@@ -526,7 +532,7 @@ function bestPrice(f,pid,stores){ const P=DATA.prices[f.city]||{}; let b=null; f
 // Скільки купити: цілі упаковки або вага з кроком 50 г
 function buyQty(pid,need){ const pk=PACK[pid]; if(!pk) return unitOf(pid)==="pcs"?Math.ceil(need-1e-6):Math.ceil(need/50-1e-6)*50; return Math.max(1,Math.ceil(need/pk-1e-6))*pk; }
 function money(pid,qty,price){ return unitOf(pid)==="pcs" ? price*qty : price*qty/1000; }
-function needs(plan){ const q={}; for(const d of plan) for(const x of Object.values(d)){ const k=x.k||1; for(const [pid,g] of Object.entries(x.r.ing)) q[pid]=(q[pid]||0)+g*x.serv*k; } return q; }
+function needs(plan){ const q={}; for(const d of plan) for(const x of Object.values(d)){ if(x.off) continue; const k=x.k||1; for(const [pid,g] of Object.entries(x.r.ing)) q[pid]=(q[pid]||0)+g*x.serv*k; } return q; }
 // Вартість закупівлі: по цілих упаковках у найдешевшому з магазинів
 function buyCost(plan,f,stores){ let c=0; for(const [pid,n] of Object.entries(needs(plan))){ const b=bestPrice(f,pid,stores||f.stores); if(b) c+=money(pid,buyQty(pid,n),b.p); } return c; }
 function leftovers(plan,f){ const out=[]; for(const [pid,n] of Object.entries(needs(plan))){ if(!PACK[pid]) continue; const left=buyQty(pid,n)-n; if(left<1e-6) continue; const b=bestPrice(f,pid,f.stores); out.push({pid,left,val:b?money(pid,left,b.p):0,pantry:PANTRY.has(pid)}); } return out.sort((a,b)=>b.val-a.val); }
@@ -566,7 +572,7 @@ function planScore(p,meals){ let s=0; for(const [m] of meals) s+=optCol(p,m); re
 
 // Час на кухні: страву «на 2 дні» (суп, рагу, плов) другого дня лише розігріваємо.
 const REHEAT=5;
-function slotTime(p,di,m){ const x=p[di][m]; return x.r.b && di>0 && p[di-1][m].r.id===x.r.id ? REHEAT : x.r.t; }
+function slotTime(p,di,m){ const x=p[di][m]; if(x.off) return 0; return x.r.b && di>0 && !p[di-1][m].off && p[di-1][m].r.id===x.r.id ? REHEAT : x.r.t; }
 function planTime(p){ let t=0; p.forEach((d,di)=>{ for(const m in d) t+=slotTime(p,di,m); }); return t; }
 function fastCol(p,m,H){ let s=0; const uses={};
   for(let i=0;i<p.length;i++){ const x=p[i][m]; uses[x.r.id]=(uses[x.r.id]||0)+1; s+=q(x)-slotTime(p,i,m);
@@ -604,13 +610,13 @@ let buildReason="load", trackT=null;
 function makeCtx(f){
   const fullKcal=f.kcal ?? (f.people.men*KCAL.men+f.people.women*KCAL.women+f.people.kids*KCAL.kids);
   const share=f.snack?SHARE4:SHARE3; const meals=MEALS.filter(([m])=>share[m]&&f.meals[m]);
-  const cover=meals.reduce((a,[m])=>a+share[m],0); const dayKcal=fullKcal*cover;
+  const cover=meals.reduce((a,[m])=>a+share[m],0); const fill=f.fill&&cover>0&&cover<1?1/cover:1; const dayKcal=fullKcal*cover*fill;
   const cand={};
   for(const [m] of meals){
     cand[m]=DATA.recipes.filter(r=>r.meal===m).map(r0=>{ const r=soften(r0,f.soft); const i=recipeInfo(r,f); if(!i) return null;
-      const serv=fullKcal*share[m]/r.kcal; return {r,serv,cost:i.cost*serv};}).filter(Boolean).sort((a,b)=>a.cost-b.cost||a.r.id.localeCompare(b.r.id));
+      const serv=fullKcal*share[m]*fill/r.kcal; return {r,serv,cost:i.cost*serv};}).filter(Boolean).sort((a,b)=>a.cost-b.cost||a.r.id.localeCompare(b.r.id));
   }
-  return {f,dayKcal,fullKcal,cover,share,meals,cand};
+  return {f,dayKcal,fullKcal,cover,fill,share,meals,cand};
 }
 function build(keep){
   if(!keep){ hist={eco:[],opt:[],fast:[]}; }
@@ -783,7 +789,7 @@ function trackPlan(){
   refCredit("plan");
   const reason=buildReason; buildReason="form";
   clearTimeout(trackT); trackT=setTimeout(()=>{ const f=ctx.f; if(!plans.eco.length) return;
-    track("plan_built",{reason, city:f.city, men:f.people.men, women:f.people.women, kids:f.people.kids, budget:f.budget, days:f.days, snack:f.snack, meals:ctx.meals.map(([m])=>m).join(","), cover:Math.round(ctx.cover*100), fast_total:Math.round(buyCost(plans.fast,f)), fast_minutes:planTime(plans.fast),
+    track("plan_built",{reason, city:f.city, men:f.people.men, women:f.people.women, kids:f.people.kids, budget:f.budget, days:f.days, snack:f.snack, fill:!!f.fill, meals:ctx.meals.map(([m])=>m).join(","), cover:Math.round(ctx.cover*100), fast_total:Math.round(buyCost(plans.fast,f)), fast_minutes:planTime(plans.fast),
       stores:f.stores.join(","), n_stores:f.stores.length, n_excluded:EXCL.filter((_,i)=>$("#ex-"+i).checked).length,
       excluded:EXCL.filter((_,i)=>$("#ex-"+i).checked).map(([n])=>n).join(","),
       eco_total:Math.round(buyCost(plans.eco,f)), opt_total:Math.round(buyCost(plans.opt,f)), over_budget:buyCost(plans.eco,f)>f.budget, variant}); }, reason==="form"?1500:0);
@@ -914,7 +920,7 @@ function renderMain(){
   const total=buyCost(plan,f), ecoTotal=buyCost(plans.eco,f), optTotal=buyCost(plans.opt,f), fastTotal=buyCost(plans.fast,f);
   const mins=planTime(plan), fastMins=planTime(plans.fast);
   const skipped=MEALS.filter(([m])=>ctx.share[m]&&!f.meals[m]).map(([,n])=>n.toLowerCase());
-  const kcalAvg=plan.reduce((s,d)=>s+Object.values(d).reduce((a,x)=>a+x.serv*(x.k||1)*x.r.kcal,0),0)/plan.length;
+  const kcalAvg=plan.reduce((s,d)=>s+Object.values(d).reduce((a,x)=>a+(x.off?0:x.serv*(x.k||1)*x.r.kcal),0),0)/plan.length;
   const minPossible=ecoTotal;
   const pct=f.budget?Math.min(100,total/f.budget*100):100;
   const over=total>f.budget;
@@ -932,23 +938,25 @@ function renderMain(){
     <div class="bar"><div class="sub">Бюджет ${fmt(f.budget)} грн · ${over?`перевищено на ${fmt(total-f.budget)} грн`:`залишок ${fmt(f.budget-total)} грн`}</div>
       <div class="track"><div class="fill ${over?"over":""}" style="width:${pct}%"></div></div></div>
     ${over?`<div class="note bad">У бюджет не влазить навіть найдешевший варіант: мінімум ≈ ${fmt(minPossible)} грн на ${f.days} дн. Збільште бюджет, додайте магазин або приберіть виключення.</div>`
-      :`<div class="note ok">${({eco:"Найдешевший раціон: страви підібрані так, щоб ділити одні й ті ж упаковки, а відкриті пачки доїдаються трохи більшими порціями.",opt:"Економ, покращений у межах бюджету: більше білка, менше повторів. Що залишиться з упаковок, написано в кінці списку покупок.",fast:"Мінімум часу на кухні в межах бюджету: напівфабрикати, страви без варіння, а суп чи рагу готуємо одразу на 2 дні."})[variant]} ${skipped.length?`Без: ${skipped.join(", ")} (≈ ${fmt(ctx.fullKcal-dayKcal)} ккал на день їсте поза домом). `:""}Підібрано з ${nRec} доступних страв. «Замінити» перераховує бюджет одразу.</div>`}
+      :`<div class="note ok">${({eco:"Найдешевший раціон: страви підібрані так, щоб ділити одні й ті ж упаковки, а відкриті пачки доїдаються трохи більшими порціями.",opt:"Економ, покращений у межах бюджету: більше білка, менше повторів. Що залишиться з упаковок, написано в кінці списку покупок.",fast:"Мінімум часу на кухні в межах бюджету: напівфабрикати, страви без варіння, а суп чи рагу готуємо одразу на 2 дні."})[variant]} ${skipped.length?(ctx.fill>1?`Ви їсте ${meals.length===1?"раз":meals.length+" рази"} на день, тож уся норма ≈ ${fmt(dayKcal)} ккал розподілена на ${meals.map(([,n])=>n.toLowerCase().replace(/я$/,"ю")).join(" і ")}. `:`Без: ${skipped.join(", ")} (≈ ${fmt(ctx.fullKcal-dayKcal)} ккал на день їсте поза домом). `):""}Підібрано з ${nRec} доступних страв. «Замінити» і «Прибрати» одразу перераховують бюджет і список покупок.</div>`}
     <div class="shopbar"><button type="button" class="btn" id="shopbtn" aria-expanded="${shopOpen}" aria-controls="shop">${shopOpen?"Сховати список покупок":"Список покупок"}</button></div>`;
   renderShop();
   if(dayIdx>=plans[variant].length) dayIdx=0;
-  const strip = plans[variant].length>1 ? `<div class="daystrip" role="tablist" aria-label="Дні">`+plans[variant].map((d,di)=>{ const dc=Object.values(d).reduce((a,x)=>a+x.cost*(x.k||1),0);
+  const strip = plans[variant].length>1 ? `<div class="daystrip" role="tablist" aria-label="Дні">`+plans[variant].map((d,di)=>{ const dc=Object.values(d).reduce((a,x)=>a+(x.off?0:x.cost*(x.k||1)),0);
       return `<button type="button" role="tab" data-day="${di}" aria-selected="${di===dayIdx}"><b>${DAYSHORT[di%7]}</b><span>${fmt(dc)}</span></button>`; }).join("")+`</div>` : "";
   D.innerHTML=strip+plans[variant].map((d,di)=>{
-    const dc=Object.values(d).reduce((a,x)=>a+x.cost*(x.k||1),0), dt=meals.reduce((a,[m])=>a+slotTime(plan,di,m),0);
+    const dc=Object.values(d).reduce((a,x)=>a+(x.off?0:x.cost*(x.k||1)),0), dt=meals.reduce((a,[m])=>a+slotTime(plan,di,m),0);
     return `<article class="panel day${di===dayIdx?" cur":""}"><h3><span>${f.days===1?"День":DAYNAMES[di%7]}</span><small>${fmt(dc)} грн · ${fmtTime(dt)}</small></h3>`+
       meals.map(([m,label])=>{ const x=d[m]; const key=di+"|"+m;
+        if(x.off) return `<div class="meal off"><div class="t"><span>${label}</span><span>0 ккал</span></div>
+          <div class="meta"><span class="name">Прибрано: ${DATA.names[x.r.id]}</span><span class="acts"><button type="button" class="swap" data-back="${key}">Повернути</button></span></div></div>`;
         const alts = openAlt===key ? `<div class="alts">`+cand[m].filter(c=>c.r.id!==x.r.id).sort((a,b)=>variant==="fast"?(a.r.t-b.r.t||a.cost-b.cost):a.cost-b.cost).map(c=>{
             const delta=c.cost-x.cost; return `<button type="button" data-pick="${key}|${c.r.id}"><span>${DATA.names[c.r.id]} <small class="am">· ${fmtTime(c.r.t)}</small></span><span class="d ${delta>0?"up":"down"}">${delta>0?"+":"−"}${fmt(Math.abs(delta))} грн</span></button>`;}).join("")+`</div>` : "";
         const st=slotTime(plan,di,m), re=st===REHEAT&&x.r.t!==REHEAT;
         return `<div class="meal"><div class="t"><span>${label}</span><span>${fmt(x.serv*(x.k||1)*x.r.kcal)} ккал</span></div>
           <div class="name">${DATA.names[x.r.id]}${x.r.removed?` <small class="wo">без ${[...new Set(x.r.removed.map(k=>SOFTN[k]))].join(", ")}</small>`:""}</div>
           <div class="meta"><span>≈ ${(Math.round(x.serv*(x.k||1)*2)/2).toLocaleString("uk-UA")} порц. · ${fmt(x.cost*(x.k||1))} грн · <span class="tm${re?" re":""}" title="${re?"Приготовлено вчора на 2 дні: лише розігріти":"Час приготування"}">${re?"розігріти":"⏱ "+fmtTime(x.r.t)}</span>${Math.abs((x.k||1)-1)>0.02?` · <span title="Порцію змінено, щоб купувати цілі упаковки без залишків">${x.k>1?"+":"−"}${Math.round(Math.abs(x.k-1)*100)}% під упаковку</span>`:""}</span>
-          <span class="acts">${(DATA.steps||{})[x.r.id]?`<button type="button" class="swap" data-rec="${key}" aria-expanded="${openRec===key}">${openRec===key?"Згорнути":"Рецепт"}</button>`:""}<button type="button" class="swap" data-alt="${key}" aria-expanded="${openAlt===key}">${openAlt===key?"Сховати":"Замінити"}</button></span></div>${openRec===key?recipeBox(x):""}${alts}</div>`;
+          <span class="acts">${(DATA.steps||{})[x.r.id]?`<button type="button" class="swap" data-rec="${key}" aria-expanded="${openRec===key}">${openRec===key?"Згорнути":"Рецепт"}</button>`:""}<button type="button" class="swap" data-alt="${key}" aria-expanded="${openAlt===key}">${openAlt===key?"Сховати":"Замінити"}</button><button type="button" class="swap" data-del="${key}" title="Прибрати страву з раціону і зі списку покупок">Прибрати</button></span></div>${openRec===key?recipeBox(x):""}${alts}</div>`;
       }).join("")+`</article>`;
   }).join("");
 }
@@ -1007,6 +1015,10 @@ document.addEventListener("click",e=>{
   const rb=e.target.closest("[data-rec]"); if(rb){ const opening=openRec!==rb.dataset.rec; openRec=opening?rb.dataset.rec:null; if(opening){ const [di,m]=rb.dataset.rec.split("|"); track("recipe_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id,locked:!recUnlocked}); if(!recUnlocked&&refShared) refCheck(); } render(); return; }
   if(e.target.closest("[data-refcheck]")){ const m=$("#unlockmsg"); if(m) m.textContent="Перевіряємо…"; track("referral_check_clicked"); refCheck().then(()=>{ const m2=$("#unlockmsg"); if(m2&&!recUnlocked) m2.textContent=refState==="offline"?"Не вдалося перевірити. Спробуйте трохи пізніше.":"Поки ніхто не прийшов. Перевірте пізніше."; }); return; }
   const a=e.target.closest("[data-alt]"); if(a){ const opening=openAlt!==a.dataset.alt; openAlt = opening?a.dataset.alt:null; if(opening){ const [di,m]=a.dataset.alt.split("|"); track("dish_alternatives_opened",{variant,day:+di,meal:m,dish:plans[variant][+di][m].r.id}); } render(); return; }
+  const del=e.target.closest("[data-del]"), bk=e.target.closest("[data-back]");
+  if(del||bk){ const [di,m]=(del||bk).dataset[del?"del":"back"].split("|"); const x=plans[variant][+di][m]; const nx={...x}; if(del) nx.off=true; else delete nx.off; plans[variant][+di][m]=nx;
+    if(openAlt===di+"|"+m) openAlt=null; if(openRec===di+"|"+m) openRec=null;
+    track(del?"dish_removed":"dish_restored",{variant,day:+di,meal:m,dish:x.r.id,name:DATA.names[x.r.id]}); render(); return; }
   const p=e.target.closest("[data-pick]"); if(p){ const [di,m,id]=p.dataset.pick.split("|"); const old=plans[variant][+di][m], nw=ctx.cand[m].find(c=>c.r.id===id); plans[variant][+di][m]=nw; openAlt=null; track("dish_replaced",{variant,day:+di,meal:m,from:old.r.id,to:id,from_name:DATA.names[old.r.id],to_name:DATA.names[id],delta_uah:Math.round(nw.cost-old.cost)}); render(); return; }
   if(e.target.closest("#shopbtn")){ shopOpen=!shopOpen; track(shopOpen?"shopping_list_opened":"shopping_list_closed",{variant,mode:shopMode}); render(); if(shopOpen) $("#shop").scrollIntoView({behavior:"smooth",block:"start"}); return; }
   const mb=e.target.closest("[data-mv]"); if(mb){ mvOpen = mvOpen===mb.dataset.mv?null:mb.dataset.mv; renderShop(); return; }
@@ -1036,10 +1048,10 @@ if("IntersectionObserver" in window){ new IntersectionObserver(es=>{ const e=es[
 // «Зберегти посиланням» зашиває план у посилання, щоб відкрити на іншому телефоні або переслати.
 const PLAN_KEY="ration-plan";
 let planAt=null, planFrom=null;
-const encP=(p,ms)=>p.map(d=>ms.map(m=>{ const x=d[m]; return x.r.id+(x.k&&x.k!==1?"*"+x.k:""); }).join(",")).join(";");
+const encP=(p,ms)=>p.map(d=>ms.map(m=>{ const x=d[m]; return (x.off?"~":"")+x.r.id+(x.k&&x.k!==1?"*"+x.k:""); }).join(",")).join(";");
 function decP(str,c){ const ms=c.meals.map(([m])=>m); const out=[];
   for(const ds of String(str||"").split(";")){ const parts=ds.split(","); if(parts.length!==ms.length) return null; const day={};
-    for(let j=0;j<ms.length;j++){ const [id,k]=parts[j].split("*"); const x=c.cand[ms[j]].find(o=>o.r.id===id); if(!x) return null; day[ms[j]]=k?{...x,k:+k}:x; }
+    for(let j=0;j<ms.length;j++){ const off=parts[j][0]==="~", [id,k]=parts[j].replace(/^~/,"").split("*"); const x=c.cand[ms[j]].find(o=>o.r.id===id); if(!x) return null; day[ms[j]]=(k||off)?{...x,...(k?{k:+k}:{}),...(off?{off:true}:{})}:x; }
     out.push(day); }
   return out.length===c.f.days?out:null; }
 function planState(){ const ms=ctx.meals.map(([m])=>m);
