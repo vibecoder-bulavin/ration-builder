@@ -410,7 +410,9 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip input:focus-
 // Аналітика: PostHog. Без ключа в site/analytics.json події лише пишуться в консоль.
 const AN = __ANALYTICS__;
 window.track = function(ev, props){ try{ if(window.posthog && posthog.__loaded) posthog.capture(ev, props||{}); else if(AN.debug) console.debug("[track]", ev, props||{}); }catch(e){} };
-if (AN.posthogKey) {
+// Свій пристрій: відкрийте сайт з ?me=1, і аналітика на ньому більше не вмикається (?me=0 повертає).
+const ME=(()=>{ try{ const u=new URL(location.href), v=u.searchParams.get("me"); if(v!==null){ if(v==="0") localStorage.removeItem("ration-me"); else localStorage.setItem("ration-me","1"); u.searchParams.delete("me"); history.replaceState(null,"",u.pathname+u.search+u.hash); } return localStorage.getItem("ration-me")==="1"; }catch(e){ return false; } })();
+if (AN.posthogKey && !ME) {
   const s=document.createElement("script"); s.async=true; s.crossOrigin="anonymous";
   s.src="https://cdn.jsdelivr.net/npm/posthog-js@1.446.0/dist/array.full.js";
   s.onload=()=>{ posthog.init(AN.posthogKey,{ api_host:AN.posthogHost, respect_dnt:true, person_profiles:"identified_only", autocapture:true, capture_pageview:true, capture_pageleave:true, enable_heatmaps:true, session_recording:{ maskAllInputs:false, maskInputOptions:{password:true,email:true} } }); };
