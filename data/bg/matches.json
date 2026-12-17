@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "matches": {
   "sofia": {
    "lidl": {
@@ -65,7 +65,7 @@
     },
     "potato": {
      "price": 0.49,
-     "title": "Четкани картофи в мрежа",
+     "title": "Картофи, четкани на кг",
      "pack": "на вагу",
      "packPrice": 0.49
     },
@@ -76,10 +76,10 @@
      "packPrice": 0.79
     },
     "onion": {
-     "price": 0.78,
+     "price": 0.65,
      "title": "Лук на кг",
      "pack": "на вагу",
-     "packPrice": 0.78
+     "packPrice": 0.65
     },
     "cabbage": {
      "price": 0.29,
@@ -94,10 +94,10 @@
      "packPrice": 1.69
     },
     "cucumber": {
-     "price": 2.69,
+     "price": 2.49,
      "title": "Краставици на кг",
      "pack": "на вагу",
-     "packPrice": 2.69
+     "packPrice": 2.49
     },
     "garlic": {
      "price": 5.11,
@@ -124,10 +124,10 @@
      "packPrice": 0.79
     },
     "lemon": {
-     "price": 1.59,
+     "price": 1.49,
      "title": "Лимони на кг",
      "pack": "на вагу",
-     "packPrice": 1.59
+     "packPrice": 1.49
     },
     "sunflower_oil": {
      "price": 1.68,
@@ -229,7 +229,7 @@
     },
     "chicken_thigh": {
      "price": 1.99,
-     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д Б-Я",
+     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
      "pack": "на вагу",
      "packPrice": 1.99
     },
@@ -270,10 +270,10 @@
      "packPrice": 2.19
     },
     "carrot": {
-     "price": 0.78,
+     "price": 0.84,
      "title": "МОРКОВИ ПРОИЗХОД БЪЛГАРИЯ ОПС",
      "pack": "на вагу",
-     "packPrice": 0.78
+     "packPrice": 0.84
     },
     "onion": {
      "price": 0.65,
@@ -355,7 +355,7 @@
     },
     "chicken_drumstick": {
      "price": 1.99,
-     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д Б-Я",
+     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
      "pack": "на вагу",
      "packPrice": 1.99
     },
@@ -388,6 +388,224 @@
      "title": "БИСКВИТИ ДЕТСТВО МОЕ PETIT BEURRE КЛАСИК 220 ГР ПАКЕТ КСГ",
      "pack": "220 г",
      "packPrice": 0.84
+    }
+   },
+   "billa": {
+    "rice": {
+     "price": 2.38,
+     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
+     "pack": "1000 г",
+     "packPrice": 2.38
+    },
+    "pasta": {
+     "price": 1.22,
+     "title": "500ГР  СПАГЕТИ CLEVER",
+     "pack": "500 г",
+     "packPrice": 0.61
+    },
+    "flour": {
+     "price": 0.82,
+     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
+     "pack": "1000 г",
+     "packPrice": 0.82
+    },
+    "bread": {
+     "price": 1.52,
+     "title": "МИО 500ГР ХЛЯБ ДОБРУДЖА",
+     "pack": "500 г",
+     "packPrice": 0.76
+    },
+    "lentils": {
+     "price": 3.45,
+     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
+     "pack": "1000 г",
+     "packPrice": 3.45
+    },
+    "beans": {
+     "price": 2.04,
+     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "chicken_fillet": {
+     "price": 6.64,
+     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
+     "pack": "на вагу",
+     "packPrice": 6.64
+    },
+    "chicken_thigh": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "mince": {
+     "price": 7.55,
+     "title": "КАЙМА СМЕС 60/40",
+     "pack": "на вагу",
+     "packPrice": 7.55
+    },
+    "pork": {
+     "price": 4.98,
+     "title": "СВИНСКО МЕСО ЗА ГОТВЕНЕ БГ",
+     "pack": "на вагу",
+     "packPrice": 4.98
+    },
+    "milk": {
+     "price": 1.29,
+     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
+     "pack": "1000 мл",
+     "packPrice": 1.29
+    },
+    "cheese": {
+     "price": 7.15,
+     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 7.15
+    },
+    "butter": {
+     "price": 6.76,
+     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
+     "pack": "250 г",
+     "packPrice": 1.69
+    },
+    "yogurt": {
+     "price": 1.225,
+     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+     "pack": "400 г",
+     "packPrice": 0.49
+    },
+    "potato": {
+     "price": 0.65,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.69,
+     "title": "КРОМИД ЛУК",
+     "pack": "на вагу",
+     "packPrice": 0.69
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "БЯЛО ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.99,
+     "title": "ДОМАТИ ЧЕРВЕНИ",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.99,
+     "title": "ЧЕСЪН СУХ КГ",
+     "pack": "на вагу",
+     "packPrice": 5.99
+    },
+    "banana": {
+     "price": 1.39,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 1.39
+    },
+    "apple": {
+     "price": 1.29,
+     "title": "ЯБЪЛКИ ГРЕНИ СМИТ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "orange": {
+     "price": 1.29,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.64,
+     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
+     "pack": "1000 мл",
+     "packPrice": 1.64
+    },
+    "sugar": {
+     "price": 0.86,
+     "title": "1КГ ЗАХАР IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.86
+    },
+    "salt": {
+     "price": 0.33,
+     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.33
+    },
+    "tomato_paste": {
+     "price": 1.64,
+     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
+     "pack": "500 г",
+     "packPrice": 0.82
+    },
+    "peas_canned": {
+     "price": 2.132,
+     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
+     "pack": "680 г",
+     "packPrice": 1.45
+    },
+    "chicken_drumstick": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "sausages": {
+     "price": 1.598,
+     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
+     "pack": "5000 г",
+     "packPrice": 7.99
+    },
+    "boiled_sausage": {
+     "price": 1.344,
+     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
+     "pack": "5200 г",
+     "packPrice": 6.99
+    },
+    "canned_beans": {
+     "price": 2.204,
+     "title": "540Г БЯЛ БОБ CHEF IS",
+     "pack": "540 г",
+     "packPrice": 1.19
+    },
+    "brynza": {
+     "price": 8.517,
+     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
+     "pack": "600 г",
+     "packPrice": 5.11
+    },
+    "oat_cookies": {
+     "price": 3,
+     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
+     "pack": "120 г",
+     "packPrice": 0.36
     }
    },
    "cba": {
@@ -488,10 +706,10 @@
      "packPrice": 1.05
     },
     "carrot": {
-     "price": 1.29,
+     "price": 1.35,
      "title": "МОРКОВИ",
      "pack": "на вагу",
-     "packPrice": 1.29
+     "packPrice": 1.35
     },
     "onion": {
      "price": 0.89,
@@ -512,10 +730,10 @@
      "packPrice": 3.89
     },
     "cucumber": {
-     "price": 4.25,
+     "price": 4.59,
      "title": "КРАСТАВИЦИ",
      "pack": "на вагу",
-     "packPrice": 4.25
+     "packPrice": 4.59
     },
     "garlic": {
      "price": 4.45,
@@ -608,224 +826,6 @@
      "packPrice": 1.25
     }
    },
-   "billa": {
-    "rice": {
-     "price": 2.38,
-     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
-     "pack": "1000 г",
-     "packPrice": 2.38
-    },
-    "pasta": {
-     "price": 1.22,
-     "title": "500ГР  СПАГЕТИ CLEVER",
-     "pack": "500 г",
-     "packPrice": 0.61
-    },
-    "flour": {
-     "price": 0.82,
-     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
-     "pack": "1000 г",
-     "packPrice": 0.82
-    },
-    "bread": {
-     "price": 1.569,
-     "title": "МИО 650ГР БЯЛ ХЛЯБ УС БЪЛГАРИЯ",
-     "pack": "650 г",
-     "packPrice": 1.02
-    },
-    "lentils": {
-     "price": 3.45,
-     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
-     "pack": "1000 г",
-     "packPrice": 3.45
-    },
-    "beans": {
-     "price": 2.04,
-     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "chicken_fillet": {
-     "price": 6.64,
-     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
-     "pack": "на вагу",
-     "packPrice": 6.64
-    },
-    "chicken_thigh": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "mince": {
-     "price": 7.55,
-     "title": "КАЙМА СМЕС 60/40",
-     "pack": "на вагу",
-     "packPrice": 7.55
-    },
-    "pork": {
-     "price": 4.98,
-     "title": "СВИНСКО МЕСО ЗА ГОТВЕНЕ БГ",
-     "pack": "на вагу",
-     "packPrice": 4.98
-    },
-    "milk": {
-     "price": 1.29,
-     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
-     "pack": "1000 мл",
-     "packPrice": 1.29
-    },
-    "cheese": {
-     "price": 7.15,
-     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 7.15
-    },
-    "butter": {
-     "price": 6.76,
-     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
-     "pack": "250 г",
-     "packPrice": 1.69
-    },
-    "yogurt": {
-     "price": 1.225,
-     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
-     "pack": "400 г",
-     "packPrice": 0.49
-    },
-    "potato": {
-     "price": 0.65,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.69,
-     "title": "КРОМИД ЛУК",
-     "pack": "на вагу",
-     "packPrice": 0.69
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "БЯЛО ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.49,
-     "title": "ДОМАТИ ЧЕРВЕНИ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.99,
-     "title": "ЧЕСЪН СУХ КГ",
-     "pack": "на вагу",
-     "packPrice": 5.99
-    },
-    "banana": {
-     "price": 1.39,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 1.39
-    },
-    "apple": {
-     "price": 1.29,
-     "title": "ЯБЪЛКИ ГРЕНИ СМИТ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "orange": {
-     "price": 1.29,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.64,
-     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
-     "pack": "1000 мл",
-     "packPrice": 1.64
-    },
-    "sugar": {
-     "price": 0.86,
-     "title": "1КГ ЗАХАР IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.86
-    },
-    "salt": {
-     "price": 0.33,
-     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.33
-    },
-    "tomato_paste": {
-     "price": 1.64,
-     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
-     "pack": "500 г",
-     "packPrice": 0.82
-    },
-    "peas_canned": {
-     "price": 2.132,
-     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
-     "pack": "680 г",
-     "packPrice": 1.45
-    },
-    "chicken_drumstick": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "sausages": {
-     "price": 1.598,
-     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
-     "pack": "5000 г",
-     "packPrice": 7.99
-    },
-    "boiled_sausage": {
-     "price": 1.344,
-     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
-     "pack": "5200 г",
-     "packPrice": 6.99
-    },
-    "canned_beans": {
-     "price": 2.204,
-     "title": "540Г БЯЛ БОБ CHEF IS",
-     "pack": "540 г",
-     "packPrice": 1.19
-    },
-    "brynza": {
-     "price": 8.517,
-     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
-     "pack": "600 г",
-     "packPrice": 5.11
-    },
-    "oat_cookies": {
-     "price": 3,
-     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
-     "pack": "120 г",
-     "packPrice": 0.36
-    }
-   },
    "kaufland": {
     "rice": {
      "price": 1.53,
@@ -864,16 +864,16 @@
      "packPrice": 3.06
     },
     "chicken_fillet": {
-     "price": 5.69,
+     "price": 3.99,
      "title": "Пилешко филе от гърди",
      "pack": "на вагу",
-     "packPrice": 5.69
+     "packPrice": 3.99
     },
     "chicken_thigh": {
-     "price": 1.99,
+     "price": 1.65,
      "title": "Пилешко бутче с част от гърба",
      "pack": "на вагу",
-     "packPrice": 1.99
+     "packPrice": 1.65
     },
     "pork": {
      "price": 3.19,
@@ -942,16 +942,16 @@
      "packPrice": 0.65
     },
     "tomato": {
-     "price": 3.29,
-     "title": "Домати на клонка кг",
+     "price": 1.75,
+     "title": "Домати кг",
      "pack": "на вагу",
-     "packPrice": 3.29
+     "packPrice": 1.75
     },
     "cucumber": {
-     "price": 3.19,
+     "price": 2.89,
      "title": "Краставици кг",
      "pack": "на вагу",
-     "packPrice": 3.19
+     "packPrice": 2.89
     },
     "garlic": {
      "price": 2.99,
@@ -960,10 +960,10 @@
      "packPrice": 2.99
     },
     "mushrooms": {
-     "price": 3.58,
+     "price": 4.6,
      "title": "Гъби печурка кг",
      "pack": "на вагу",
-     "packPrice": 3.58
+     "packPrice": 4.6
     },
     "banana": {
      "price": 1.45,
@@ -973,15 +973,15 @@
     },
     "apple": {
      "price": 0.79,
-     "title": "Ябълки Йонапринс кг",
+     "title": "Ябълки червени кг",
      "pack": "на вагу",
      "packPrice": 0.79
     },
     "orange": {
-     "price": 1.95,
+     "price": 1.19,
      "title": "Портокали кг",
      "pack": "на вагу",
-     "packPrice": 1.95
+     "packPrice": 1.19
     },
     "lemon": {
      "price": 0.89,
@@ -1020,10 +1020,10 @@
      "packPrice": 1.15
     },
     "chicken_drumstick": {
-     "price": 1.99,
+     "price": 1.65,
      "title": "Пилешко бутче с част от гърба",
      "pack": "на вагу",
-     "packPrice": 1.99
+     "packPrice": 1.65
     },
     "sausages": {
      "price": 0.798,
@@ -1038,10 +1038,10 @@
      "packPrice": 2.39
     },
     "mackerel": {
-     "price": 3.69,
-     "title": "Primofish Замразена скумрия кг",
+     "price": 2.99,
+     "title": "Vedenemo Скумрия 100-125, кг",
      "pack": "на вагу",
-     "packPrice": 3.69
+     "packPrice": 2.99
     },
     "canned_beans": {
      "price": 1.671,
@@ -1209,7 +1209,863 @@
     }
    }
   },
-  "stara_zagora": {
+  "ruse": {
+   "lidl": {
+    "rice": {
+     "price": 1.53,
+     "title": "Krina Български ориз, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "lentils": {
+     "price": 2.04,
+     "title": "Krina Леща, 1кг-опаковка",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "beans": {
+     "price": 2.3,
+     "title": "Krina Боб трапезен, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 2.3
+    },
+    "chicken_fillet": {
+     "price": 2.645,
+     "title": "Пилешко филе около 2кг",
+     "pack": "2000 г",
+     "packPrice": 5.29
+    },
+    "chicken_thigh": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "pork": {
+     "price": 2.55,
+     "title": "Свинска плешка без кост",
+     "pack": "на вагу",
+     "packPrice": 2.55
+    },
+    "eggs": {
+     "price": 0.295,
+     "title": "Яйца 10 бр. L от под отгл селен",
+     "pack": "10 бр",
+     "packPrice": 2.95
+    },
+    "milk": {
+     "price": 1.35,
+     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.35
+    },
+    "cottage": {
+     "price": 1.53,
+     "title": "Извара 4,2% ",
+     "pack": "на вагу",
+     "packPrice": 1.53
+    },
+    "butter": {
+     "price": 14.8,
+     "title": "Lurpak Датско масло без сол 200 гр.",
+     "pack": "200 г",
+     "packPrice": 2.96
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Четкани картофи в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.79,
+     "title": "Моркови  в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "onion": {
+     "price": 0.65,
+     "title": "Лук на кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "cabbage": {
+     "price": 0.29,
+     "title": "Зеле на кг",
+     "pack": "на вагу",
+     "packPrice": 0.29
+    },
+    "tomato": {
+     "price": 1.79,
+     "title": "Домати на клонка на кг",
+     "pack": "на вагу",
+     "packPrice": 1.79
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "Краставици на кг",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.11,
+     "title": "Чесън на кг",
+     "pack": "на вагу",
+     "packPrice": 5.11
+    },
+    "banana": {
+     "price": 1.25,
+     "title": "Банани на кг",
+     "pack": "на вагу",
+     "packPrice": 1.25
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Червени ябълки в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "orange": {
+     "price": 0.79,
+     "title": "Портокали на кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "lemon": {
+     "price": 1.49,
+     "title": "Лимони на кг",
+     "pack": "на вагу",
+     "packPrice": 1.49
+    },
+    "sunflower_oil": {
+     "price": 1.68,
+     "title": "Слънчогледово олио 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.68
+    },
+    "peas_canned": {
+     "price": 2.259,
+     "title": "Грах фин, консерва 425мл (OHT 280g)",
+     "pack": "425 г",
+     "packPrice": 0.96
+    },
+    "chicken_drumstick": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "boiled_sausage": {
+     "price": 2.76,
+     "title": "Sredets Лионски салам XXL SK1",
+     "pack": "на вагу",
+     "packPrice": 2.76
+    },
+    "mackerel": {
+     "price": 4.6,
+     "title": "Скумрия, изчистена, размразена",
+     "pack": "на вагу",
+     "packPrice": 4.6
+    },
+    "canned_beans": {
+     "price": 3.176,
+     "title": "Червен боб кидни (ОНТ 255 г)",
+     "pack": "255 г",
+     "packPrice": 0.81
+    },
+    "rye_bread": {
+     "price": 1.583,
+     "title": "Хляб Ръчен пълнозърнест 600 гр.",
+     "pack": "600 г",
+     "packPrice": 0.95
+    },
+    "brynza": {
+     "price": 8.557,
+     "title": "Sayana Краве сирене ЗНП, 700г",
+     "pack": "700 г",
+     "packPrice": 5.99
+    },
+    "oat_cookies": {
+     "price": 5.6,
+     "title": "Detstvo moe Детски бисквити, 200гр.",
+     "pack": "200 г",
+     "packPrice": 1.12
+    }
+   },
+   "billa": {
+    "rice": {
+     "price": 2.38,
+     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
+     "pack": "1000 г",
+     "packPrice": 2.38
+    },
+    "pasta": {
+     "price": 1.22,
+     "title": "500ГР  СПАГЕТИ CLEVER",
+     "pack": "500 г",
+     "packPrice": 0.61
+    },
+    "flour": {
+     "price": 0.82,
+     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
+     "pack": "1000 г",
+     "packPrice": 0.82
+    },
+    "bread": {
+     "price": 1.323,
+     "title": "ДОБ 650ГР ХЛЯБ БАЛИК ТИП ДОБРУДЖА",
+     "pack": "650 г",
+     "packPrice": 0.86
+    },
+    "lentils": {
+     "price": 3.45,
+     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
+     "pack": "1000 г",
+     "packPrice": 3.45
+    },
+    "beans": {
+     "price": 2.04,
+     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "chicken_fillet": {
+     "price": 7.69,
+     "title": "LA PROVINCIA ПРЯСНО ФИЛЕ ОТ ПИЛЕ",
+     "pack": "на вагу",
+     "packPrice": 7.69
+    },
+    "chicken_thigh": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "pork": {
+     "price": 4.98,
+     "title": "177 MAP СВИНСКО МЕСО ЗА ГОТВЕНЕ",
+     "pack": "на вагу",
+     "packPrice": 4.98
+    },
+    "milk": {
+     "price": 1.29,
+     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
+     "pack": "1000 мл",
+     "packPrice": 1.29
+    },
+    "cheese": {
+     "price": 7.15,
+     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 7.15
+    },
+    "butter": {
+     "price": 6.76,
+     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
+     "pack": "250 г",
+     "packPrice": 1.69
+    },
+    "yogurt": {
+     "price": 1.225,
+     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+     "pack": "400 г",
+     "packPrice": 0.49
+    },
+    "potato": {
+     "price": 0.65,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.69,
+     "title": "КРОМИД ЛУК",
+     "pack": "на вагу",
+     "packPrice": 0.69
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "БЯЛО ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.99,
+     "title": "ДОМАТИ ЧЕРВЕНИ",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.99,
+     "title": "ЧЕСЪН СУХ КГ",
+     "pack": "на вагу",
+     "packPrice": 5.99
+    },
+    "banana": {
+     "price": 1.39,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 1.39
+    },
+    "apple": {
+     "price": 1.29,
+     "title": "ЯБЪЛКИ ГРЕНИ СМИТ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "orange": {
+     "price": 1.29,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.64,
+     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
+     "pack": "1000 мл",
+     "packPrice": 1.64
+    },
+    "sugar": {
+     "price": 0.86,
+     "title": "1КГ ЗАХАР IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.86
+    },
+    "salt": {
+     "price": 0.33,
+     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.33
+    },
+    "tomato_paste": {
+     "price": 1.64,
+     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
+     "pack": "500 г",
+     "packPrice": 0.82
+    },
+    "peas_canned": {
+     "price": 2.132,
+     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
+     "pack": "680 г",
+     "packPrice": 1.45
+    },
+    "chicken_drumstick": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "sausages": {
+     "price": 1.598,
+     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
+     "pack": "5000 г",
+     "packPrice": 7.99
+    },
+    "boiled_sausage": {
+     "price": 1.344,
+     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
+     "pack": "5200 г",
+     "packPrice": 6.99
+    },
+    "canned_beans": {
+     "price": 2.204,
+     "title": "540Г БЯЛ БОБ CHEF IS",
+     "pack": "540 г",
+     "packPrice": 1.19
+    },
+    "brynza": {
+     "price": 4.79,
+     "title": "КРАВЕ СИРЕНЕ ТРАКИЙКА ЗА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 4.79
+    },
+    "oat_cookies": {
+     "price": 3,
+     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
+     "pack": "120 г",
+     "packPrice": 0.36
+    }
+   },
+   "cba": {
+    "rice": {
+     "price": 2.04,
+     "title": "ОРИЗ БЪЛГАРСКИ БИСЕРЕН ВКУСНО 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "pasta": {
+     "price": 1.65,
+     "title": "ФИДЕ АКЦЕНТ НАЧУПЕНО 400ГР",
+     "pack": "400 г",
+     "packPrice": 0.66
+    },
+    "flour": {
+     "price": 0.79,
+     "title": "БРАШНО МЕЛКО ТИП 500 1КГ",
+     "pack": "1000 г",
+     "packPrice": 0.79
+    },
+    "bread": {
+     "price": 1.246,
+     "title": "ХЛЯБ АКЦЕНТ ДОБРУДЖА НАРЯЗАН 650ГР",
+     "pack": "650 г",
+     "packPrice": 0.81
+    },
+    "lentils": {
+     "price": 2.79,
+     "title": "ЛЕЩА БЪЛГАРСКА КРИНА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.79
+    },
+    "beans": {
+     "price": 2.99,
+     "title": "БОБ КЛАСИК НАТУРА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.99
+    },
+    "chicken_fillet": {
+     "price": 4.99,
+     "title": "ФИЛЕ ПИЛЕШКО КРЕХКО ЗА ПЕЧЕНЕ",
+     "pack": "на вагу",
+     "packPrice": 4.99
+    },
+    "chicken_thigh": {
+     "price": 2.69,
+     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "pork": {
+     "price": 5.08,
+     "title": "БУТ СВИНСКИ БЕЗ КОСТ ОХЛАДЕН",
+     "pack": "на вагу",
+     "packPrice": 5.08
+    },
+    "eggs": {
+     "price": 0.283,
+     "title": "ЯЙЦА КОКОШИ АКВИЛОН РАЗМЕР М 6БР",
+     "pack": "6 бр",
+     "packPrice": 1.7
+    },
+    "milk": {
+     "price": 1.39,
+     "title": "ПРЯСНО МЛЯКО БАЛКАН 3% 1Л БУТИЛКА",
+     "pack": "1000 мл",
+     "packPrice": 1.39
+    },
+    "cottage": {
+     "price": 4.09,
+     "title": "ИЗВАРА МАДЖАРОВ НАСИПНА",
+     "pack": "на вагу",
+     "packPrice": 4.09
+    },
+    "cheese": {
+     "price": 9.983,
+     "title": "КАШКАВАЛ КРАВЕ САКАРЕЛА КРЪГЛА ПИТА 600ГР ВАКУУМ",
+     "pack": "600 г",
+     "packPrice": 5.99
+    },
+    "butter": {
+     "price": 8.95,
+     "title": "МАСЛО КРАВЕ БЕЛИИСА 200ГР",
+     "pack": "200 г",
+     "packPrice": 1.79
+    },
+    "potato": {
+     "price": 1.1,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 1.1
+    },
+    "carrot": {
+     "price": 1.55,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 1.55
+    },
+    "onion": {
+     "price": 1.15,
+     "title": "ЛУК КАБА",
+     "pack": "на вагу",
+     "packPrice": 1.15
+    },
+    "cabbage": {
+     "price": 1.09,
+     "title": "ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 1.09
+    },
+    "tomato": {
+     "price": 3.79,
+     "title": "ДОМАТИ",
+     "pack": "на вагу",
+     "packPrice": 3.79
+    },
+    "cucumber": {
+     "price": 4.39,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 4.39
+    },
+    "garlic": {
+     "price": 4.65,
+     "title": "ЧЕСЪН",
+     "pack": "на вагу",
+     "packPrice": 4.65
+    },
+    "mushrooms": {
+     "price": 5.25,
+     "title": "ГЪБИ ПЕЧУРКА БЯЛА КГ",
+     "pack": "на вагу",
+     "packPrice": 5.25
+    },
+    "banana": {
+     "price": 2.1,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 2.1
+    },
+    "apple": {
+     "price": 1.49,
+     "title": "ЯБЪЛКИ ШАРЕНИ",
+     "pack": "на вагу",
+     "packPrice": 1.49
+    },
+    "orange": {
+     "price": 1.99,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "lemon": {
+     "price": 2.05,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 2.05
+    },
+    "sunflower_oil": {
+     "price": 2.09,
+     "title": "ОЛИО СЛЪНЧОГЛЕДОВО АКЦЕНТ 1Л",
+     "pack": "1000 мл",
+     "packPrice": 2.09
+    },
+    "sugar": {
+     "price": 1.04,
+     "title": "ЗАХАР РОЯЛ 1КГ",
+     "pack": "1000 г",
+     "packPrice": 1.04
+    },
+    "salt": {
+     "price": 0.43,
+     "title": "СОЛ ТРАПЕЗНА ПЕРЛА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 0.43
+    },
+    "peas_canned": {
+     "price": 1.725,
+     "title": "ГРАХ ЗЕЛЕН ФАМИЛЕКС 400ГР",
+     "pack": "400 г",
+     "packPrice": 0.69
+    },
+    "chicken_drumstick": {
+     "price": 2.69,
+     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "sausages": {
+     "price": 2.49,
+     "title": "КРЕНВИРШИ СВИНСКИ ЛАКОМ ДОЛ ВАКУУМ",
+     "pack": "на вагу",
+     "packPrice": 2.49
+    },
+    "mackerel": {
+     "price": 8.6,
+     "title": "СКУМРИЯ ЗАМРАЗЕНА 3/5 АКЦЕНТ ПАКЕТ",
+     "pack": "на вагу",
+     "packPrice": 8.6
+    },
+    "canned_beans": {
+     "price": 2.328,
+     "title": "БОБ МАСЛЕН БЯЛ ШАРЕНО КОТЛЕ 580ГР",
+     "pack": "580 г",
+     "packPrice": 1.35
+    },
+    "brynza": {
+     "price": 8.113,
+     "title": "СИРЕНЕ КРАВЕ ДОМАШНО ЕЛИТ 800ГР КУТИЯ",
+     "pack": "800 г",
+     "packPrice": 6.49
+    },
+    "oat_cookies": {
+     "price": 4.167,
+     "title": "БИСКВИТИ ВИНЧИНИ ОБИКНОВЕНИ 300ГР",
+     "pack": "300 г",
+     "packPrice": 1.25
+    }
+   },
+   "kaufland": {
+    "rice": {
+     "price": 1.53,
+     "title": "KLC.кръглозърнест.ориз.1кг",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "pasta": {
+     "price": 0.78,
+     "title": "KLC Фусили от мека пшеница 500г",
+     "pack": "500 г",
+     "packPrice": 0.39
+    },
+    "flour": {
+     "price": 0.55,
+     "title": "Брей! Пшенично брашно тип 500 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.55
+    },
+    "bread": {
+     "price": 0.985,
+     "title": "NN Хляб Добруджа нарязан 650 г",
+     "pack": "650 г",
+     "packPrice": 0.64
+    },
+    "lentils": {
+     "price": 1.39,
+     "title": "Happy Agro Селска леща 1кг",
+     "pack": "1000 г",
+     "packPrice": 1.39
+    },
+    "beans": {
+     "price": 3.06,
+     "title": "Natura боб класик 1кг",
+     "pack": "1000 г",
+     "packPrice": 3.06
+    },
+    "chicken_fillet": {
+     "price": 3.99,
+     "title": "Пилешко филе от гърди",
+     "pack": "на вагу",
+     "packPrice": 3.99
+    },
+    "chicken_thigh": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "pork": {
+     "price": 3.69,
+     "title": "Свински бут без кост",
+     "pack": "на вагу",
+     "packPrice": 3.69
+    },
+    "eggs": {
+     "price": 0.272,
+     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
+     "pack": "6 бр",
+     "packPrice": 1.63
+    },
+    "milk": {
+     "price": 1.22,
+     "title": "NN KLC Прясно мляко 3% 1л бутилка",
+     "pack": "1000 мл",
+     "packPrice": 1.22
+    },
+    "cottage": {
+     "price": 2.76,
+     "title": "Мое Твое Наше Извара 500г",
+     "pack": "500 г",
+     "packPrice": 1.38
+    },
+    "cheese": {
+     "price": 10.213,
+     "title": "KLC.Кашкавал.натурален 45% 750г",
+     "pack": "750 г",
+     "packPrice": 7.66
+    },
+    "butter": {
+     "price": 5.8,
+     "title": "KLC Масло 82% 250гр.",
+     "pack": "250 г",
+     "packPrice": 1.45
+    },
+    "yogurt": {
+     "price": 1.125,
+     "title": "Саяна Кисело мляко 2% 400г",
+     "pack": "400 г",
+     "packPrice": 0.45
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Картофи четкани кг",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "Моркови кг",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.88,
+     "title": "Лук жълт кг",
+     "pack": "на вагу",
+     "packPrice": 0.88
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "Зеле бяло кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.75,
+     "title": "Домати кг",
+     "pack": "на вагу",
+     "packPrice": 1.75
+    },
+    "cucumber": {
+     "price": 2.89,
+     "title": "Краставици кг",
+     "pack": "на вагу",
+     "packPrice": 2.89
+    },
+    "garlic": {
+     "price": 2.99,
+     "title": "Чесън сух кг",
+     "pack": "на вагу",
+     "packPrice": 2.99
+    },
+    "mushrooms": {
+     "price": 4.6,
+     "title": "Гъби печурка кг",
+     "pack": "на вагу",
+     "packPrice": 4.6
+    },
+    "banana": {
+     "price": 1.45,
+     "title": "Банани кг",
+     "pack": "на вагу",
+     "packPrice": 1.45
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Ябълки Йонапринс кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "orange": {
+     "price": 1.19,
+     "title": "Портокали кг",
+     "pack": "на вагу",
+     "packPrice": 1.19
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "Лимони кг",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.42,
+     "title": "VO слънчогледово олио KL 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.42
+    },
+    "sugar": {
+     "price": 0.95,
+     "title": "ЗАХИРА захар 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.95
+    },
+    "salt": {
+     "price": 0.28,
+     "title": "KLC Йодирана трапезна сол 1кг",
+     "pack": "1000 г",
+     "packPrice": 0.28
+    },
+    "tomato_paste": {
+     "price": 3.286,
+     "title": "Pomi доматено пюре Рустика с босилек700г",
+     "pack": "700 г",
+     "packPrice": 2.3
+    },
+    "peas_canned": {
+     "price": 1.691,
+     "title": "Зелен грах 680гр.Каликонс",
+     "pack": "680 г",
+     "packPrice": 1.15
+    },
+    "chicken_drumstick": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "sausages": {
+     "price": 0.798,
+     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
+     "pack": "5000 г",
+     "packPrice": 3.99
+    },
+    "boiled_sausage": {
+     "price": 3.414,
+     "title": "Крали Марко Салам Телешки 700 г",
+     "pack": "700 г",
+     "packPrice": 2.39
+    },
+    "mackerel": {
+     "price": 3.69,
+     "title": "Primofish Замразена скумрия кг",
+     "pack": "на вагу",
+     "packPrice": 3.69
+    },
+    "canned_beans": {
+     "price": 1.671,
+     "title": "KLC Боб в чили сос 425мл/410 г",
+     "pack": "425 г",
+     "packPrice": 0.71
+    },
+    "rye_bread": {
+     "price": 1.65,
+     "title": "Ръжен хляб 600г",
+     "pack": "600 г",
+     "packPrice": 0.99
+    },
+    "brynza": {
+     "price": 6.15,
+     "title": "Рафтис Свежо сирене от краве мляко 600г",
+     "pack": "600 г",
+     "packPrice": 3.69
+    },
+    "oat_cookies": {
+     "price": 2.225,
+     "title": "Ежко Бежко обикновени бисквити 400г",
+     "pack": "400 г",
+     "packPrice": 0.89
+    }
+   }
+  },
+  "varna": {
    "lidl": {
     "rice": {
      "price": 1.53,
@@ -1284,10 +2140,10 @@
      "packPrice": 0.79
     },
     "onion": {
-     "price": 0.78,
+     "price": 0.65,
      "title": "Лук на кг",
      "pack": "на вагу",
-     "packPrice": 0.78
+     "packPrice": 0.65
     },
     "cabbage": {
      "price": 0.29,
@@ -1332,10 +2188,1012 @@
      "packPrice": 0.79
     },
     "lemon": {
-     "price": 1.59,
+     "price": 1.49,
      "title": "Лимони на кг",
      "pack": "на вагу",
+     "packPrice": 1.49
+    },
+    "sunflower_oil": {
+     "price": 1.68,
+     "title": "Слънчогледово олио 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.68
+    },
+    "peas_canned": {
+     "price": 2.259,
+     "title": "Грах фин, консерва 425мл (OHT 280g)",
+     "pack": "425 г",
+     "packPrice": 0.96
+    },
+    "chicken_drumstick": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "boiled_sausage": {
+     "price": 2.76,
+     "title": "Sredets Лионски салам XXL SK1",
+     "pack": "на вагу",
+     "packPrice": 2.76
+    },
+    "mackerel": {
+     "price": 4.6,
+     "title": "Скумрия, изчистена, размразена",
+     "pack": "на вагу",
+     "packPrice": 4.6
+    },
+    "canned_beans": {
+     "price": 3.176,
+     "title": "Червен боб кидни (ОНТ 255 г)",
+     "pack": "255 г",
+     "packPrice": 0.81
+    },
+    "rye_bread": {
+     "price": 1.583,
+     "title": "Хляб Ръчен пълнозърнест 600 гр.",
+     "pack": "600 г",
+     "packPrice": 0.95
+    },
+    "brynza": {
+     "price": 8.557,
+     "title": "Sayana Краве сирене ЗНП, 700г",
+     "pack": "700 г",
+     "packPrice": 5.99
+    },
+    "oat_cookies": {
+     "price": 5.6,
+     "title": "Detstvo moe Детски бисквити, 200гр.",
+     "pack": "200 г",
+     "packPrice": 1.12
+    }
+   },
+   "billa": {
+    "rice": {
+     "price": 2.38,
+     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
+     "pack": "1000 г",
+     "packPrice": 2.38
+    },
+    "pasta": {
+     "price": 1.22,
+     "title": "500ГР  СПАГЕТИ CLEVER",
+     "pack": "500 г",
+     "packPrice": 0.61
+    },
+    "flour": {
+     "price": 0.82,
+     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
+     "pack": "1000 г",
+     "packPrice": 0.82
+    },
+    "bread": {
+     "price": 1.369,
+     "title": "ДЕМ 650ГР ХЛЯБ БЯЛ",
+     "pack": "650 г",
+     "packPrice": 0.89
+    },
+    "lentils": {
+     "price": 3.45,
+     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
+     "pack": "1000 г",
+     "packPrice": 3.45
+    },
+    "beans": {
+     "price": 2.04,
+     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "chicken_fillet": {
+     "price": 6.64,
+     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
+     "pack": "на вагу",
+     "packPrice": 6.64
+    },
+    "chicken_thigh": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "mince": {
+     "price": 7.55,
+     "title": "SOC КАЙМА СМЕС 60/40 СВ./ГОВ.ГАСТРО",
+     "pack": "на вагу",
+     "packPrice": 7.55
+    },
+    "pork": {
+     "price": 4.98,
+     "title": "SOC СВИНСКО МЕСО ЗА ГОТВЕНЕ ГАСТРО БГ",
+     "pack": "на вагу",
+     "packPrice": 4.98
+    },
+    "milk": {
+     "price": 1.29,
+     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
+     "pack": "1000 мл",
+     "packPrice": 1.29
+    },
+    "cheese": {
+     "price": 7.15,
+     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 7.15
+    },
+    "butter": {
+     "price": 6.76,
+     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
+     "pack": "250 г",
+     "packPrice": 1.69
+    },
+    "yogurt": {
+     "price": 1.225,
+     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+     "pack": "400 г",
+     "packPrice": 0.49
+    },
+    "potato": {
+     "price": 0.65,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.69,
+     "title": "КРОМИД ЛУК",
+     "pack": "на вагу",
+     "packPrice": 0.69
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "БЯЛО ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.99,
+     "title": "ДОМАТИ ЧЕРВЕНИ",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.99,
+     "title": "ЧЕСЪН СУХ КГ",
+     "pack": "на вагу",
+     "packPrice": 5.99
+    },
+    "banana": {
+     "price": 1.39,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 1.39
+    },
+    "apple": {
+     "price": 0.99,
+     "title": "ЯБЪЛКИ ЧЕРВЕНИ РЕД ВЕЛУКС",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "orange": {
+     "price": 1.29,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.64,
+     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
+     "pack": "1000 мл",
+     "packPrice": 1.64
+    },
+    "sugar": {
+     "price": 0.86,
+     "title": "1КГ ЗАХАР IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.86
+    },
+    "salt": {
+     "price": 0.33,
+     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.33
+    },
+    "tomato_paste": {
+     "price": 1.64,
+     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
+     "pack": "500 г",
+     "packPrice": 0.82
+    },
+    "peas_canned": {
+     "price": 2.132,
+     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
+     "pack": "680 г",
+     "packPrice": 1.45
+    },
+    "chicken_drumstick": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "sausages": {
+     "price": 1.598,
+     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
+     "pack": "5000 г",
+     "packPrice": 7.99
+    },
+    "boiled_sausage": {
+     "price": 3.39,
+     "title": "302 САЛАМ ХАМБУРГСКИ 300 ЛЕСИДРЕН",
+     "pack": "на вагу",
+     "packPrice": 3.39
+    },
+    "canned_beans": {
+     "price": 2.204,
+     "title": "540Г БЯЛ БОБ CHEF IS",
+     "pack": "540 г",
+     "packPrice": 1.19
+    },
+    "brynza": {
+     "price": 8.517,
+     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
+     "pack": "600 г",
+     "packPrice": 5.11
+    },
+    "oat_cookies": {
+     "price": 3,
+     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
+     "pack": "120 г",
+     "packPrice": 0.36
+    }
+   },
+   "cba": {
+    "rice": {
+     "price": 2.04,
+     "title": "ОРИЗ БЪЛГАРСКИ БИСЕРЕН ВКУСНО 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "pasta": {
+     "price": 1.65,
+     "title": "ФИДЕ АКЦЕНТ НАЧУПЕНО 400ГР",
+     "pack": "400 г",
+     "packPrice": 0.66
+    },
+    "flour": {
+     "price": 0.79,
+     "title": "БРАШНО МЕЛКО ТИП 500 1КГ",
+     "pack": "1000 г",
+     "packPrice": 0.79
+    },
+    "bread": {
+     "price": 1.246,
+     "title": "ХЛЯБ АКЦЕНТ ДОБРУДЖА НАРЯЗАН 650ГР",
+     "pack": "650 г",
+     "packPrice": 0.81
+    },
+    "lentils": {
+     "price": 2.79,
+     "title": "ЛЕЩА БЪЛГАРСКА КРИНА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.79
+    },
+    "beans": {
+     "price": 2.99,
+     "title": "БОБ АКЦЕНТ 1КГ",
+     "pack": "1000 г",
+     "packPrice": 2.99
+    },
+    "chicken_fillet": {
+     "price": 4.99,
+     "title": "ФИЛЕ ПИЛЕШКО КРЕХКО ЗА ПЕЧЕНЕ",
+     "pack": "на вагу",
+     "packPrice": 4.99
+    },
+    "chicken_thigh": {
+     "price": 2.69,
+     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "pork": {
+     "price": 5.55,
+     "title": "БУТ СВИНСКИ БЕЗ КОСТ ОХЛАДЕН",
+     "pack": "на вагу",
+     "packPrice": 5.55
+    },
+    "eggs": {
+     "price": 0.285,
+     "title": "ЯЙЦА КОКОШИ АКВИЛОН РАЗМЕР М 10БР",
+     "pack": "10 бр",
+     "packPrice": 2.85
+    },
+    "milk": {
+     "price": 1.39,
+     "title": "ПРЯСНО МЛЯКО БАЛКАН 3% 1Л БУТИЛКА",
+     "pack": "1000 мл",
+     "packPrice": 1.39
+    },
+    "cottage": {
+     "price": 4.09,
+     "title": "ИЗВАРА МАДЖАРОВ НАСИПНА",
+     "pack": "на вагу",
+     "packPrice": 4.09
+    },
+    "cheese": {
+     "price": 9.983,
+     "title": "КАШКАВАЛ КРАВЕ САКАРЕЛА КРЪГЛА ПИТА 600ГР ВАКУУМ",
+     "pack": "600 г",
+     "packPrice": 5.99
+    },
+    "butter": {
+     "price": 8.95,
+     "title": "МАСЛО КРАВЕ БЕЛИИСА 200ГР",
+     "pack": "200 г",
+     "packPrice": 1.79
+    },
+    "potato": {
+     "price": 1.19,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 1.19
+    },
+    "carrot": {
+     "price": 1.4,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 1.4
+    },
+    "onion": {
+     "price": 1.09,
+     "title": "ЛУК КАБА",
+     "pack": "на вагу",
+     "packPrice": 1.09
+    },
+    "cabbage": {
+     "price": 1.05,
+     "title": "ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 1.05
+    },
+    "tomato": {
+     "price": 3.75,
+     "title": "ДОМАТИ",
+     "pack": "на вагу",
+     "packPrice": 3.75
+    },
+    "cucumber": {
+     "price": 3.95,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 3.95
+    },
+    "garlic": {
+     "price": 3.79,
+     "title": "ЧЕСЪН",
+     "pack": "на вагу",
+     "packPrice": 3.79
+    },
+    "mushrooms": {
+     "price": 4.19,
+     "title": "ГЪБИ ПЕЧУРКА БЯЛА КГ",
+     "pack": "на вагу",
+     "packPrice": 4.19
+    },
+    "banana": {
+     "price": 2.15,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 2.15
+    },
+    "apple": {
+     "price": 0.99,
+     "title": "ЯБЪЛКИ ШАРЕНИ БЪЛГАРСКИ",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "orange": {
+     "price": 2.39,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 2.39
+    },
+    "lemon": {
+     "price": 1.89,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 1.89
+    },
+    "sunflower_oil": {
+     "price": 2.09,
+     "title": "ОЛИО СЛЪНЧОГЛЕДОВО АКЦЕНТ 1Л",
+     "pack": "1000 мл",
+     "packPrice": 2.09
+    },
+    "sugar": {
+     "price": 1.13,
+     "title": "ЗАХАР АКЦЕНТ 1КГ",
+     "pack": "1000 г",
+     "packPrice": 1.13
+    },
+    "salt": {
+     "price": 0.43,
+     "title": "СОЛ ТРАПЕЗНА ПЕРЛА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 0.43
+    },
+    "peas_canned": {
+     "price": 1.725,
+     "title": "ГРАХ ЗЕЛЕН ФАМИЛЕКС 400ГР",
+     "pack": "400 г",
+     "packPrice": 0.69
+    },
+    "chicken_drumstick": {
+     "price": 2.69,
+     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "sausages": {
+     "price": 2.49,
+     "title": "КРЕНВИРШИ СВИНСКИ ЛАКОМ ДОЛ ВАКУУМ",
+     "pack": "на вагу",
+     "packPrice": 2.49
+    },
+    "mackerel": {
+     "price": 7.65,
+     "title": "СКУМРИЯ ЗАМРАЗЕНА 400/600 НАСИПНА",
+     "pack": "на вагу",
+     "packPrice": 7.65
+    },
+    "canned_beans": {
+     "price": 2.328,
+     "title": "БОБ МАСЛЕН БЯЛ ШАРЕНО КОТЛЕ 580ГР",
+     "pack": "580 г",
+     "packPrice": 1.35
+    },
+    "rye_bread": {
+     "price": 1.982,
+     "title": "ХЛЯБ РЪЖЕНО-ПШЕНИЧЕН НАРЯЗАН ЯНА 550ГР",
+     "pack": "550 г",
+     "packPrice": 1.09
+    },
+    "brynza": {
+     "price": 7.862,
+     "title": "СИРЕНЕ КРАВЕ БЯЛО САЛАМУРЕНО ЛЕСИДРЕН 800ГР ТЕНЕКИЯ",
+     "pack": "800 г",
+     "packPrice": 6.29
+    },
+    "oat_cookies": {
+     "price": 4.167,
+     "title": "БИСКВИТИ ВИНЧИНИ ОБИКНОВЕНИ 300ГР",
+     "pack": "300 г",
+     "packPrice": 1.25
+    }
+   },
+   "kaufland": {
+    "rice": {
+     "price": 1.53,
+     "title": "KLC.кръглозърнест.ориз.1кг",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "pasta": {
+     "price": 0.78,
+     "title": "KLC Фусили от мека пшеница 500г",
+     "pack": "500 г",
+     "packPrice": 0.39
+    },
+    "flour": {
+     "price": 0.55,
+     "title": "Брей! Пшенично брашно тип 500 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.55
+    },
+    "bread": {
+     "price": 0.985,
+     "title": "NN Хляб Добруджа нарязан 650г",
+     "pack": "650 г",
+     "packPrice": 0.64
+    },
+    "lentils": {
+     "price": 1.39,
+     "title": "Happy Agro Селска леща 1кг",
+     "pack": "1000 г",
+     "packPrice": 1.39
+    },
+    "beans": {
+     "price": 3.06,
+     "title": "Natura боб класик 1кг",
+     "pack": "1000 г",
+     "packPrice": 3.06
+    },
+    "chicken_fillet": {
+     "price": 3.99,
+     "title": "Пилешко филе от гърди",
+     "pack": "на вагу",
+     "packPrice": 3.99
+    },
+    "chicken_thigh": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "pork": {
+     "price": 3.69,
+     "title": "Свински бут без кост",
+     "pack": "на вагу",
+     "packPrice": 3.69
+    },
+    "eggs": {
+     "price": 0.272,
+     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
+     "pack": "6 бр",
+     "packPrice": 1.63
+    },
+    "milk": {
+     "price": 1.22,
+     "title": "NN KLC Прясно мляко 3% 1л бутилка",
+     "pack": "1000 мл",
+     "packPrice": 1.22
+    },
+    "cottage": {
+     "price": 2.76,
+     "title": "Мое Твое Наше Извара 500г",
+     "pack": "500 г",
+     "packPrice": 1.38
+    },
+    "cheese": {
+     "price": 10.213,
+     "title": "KLC.Кашкавал.натурален 45% 750г",
+     "pack": "750 г",
+     "packPrice": 7.66
+    },
+    "butter": {
+     "price": 5.8,
+     "title": "KLC Масло 82% 250гр.",
+     "pack": "250 г",
+     "packPrice": 1.45
+    },
+    "yogurt": {
+     "price": 1.125,
+     "title": "Саяна Кисело мляко 2% 400г",
+     "pack": "400 г",
+     "packPrice": 0.45
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Картофи четкани кг",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "Моркови кг",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.88,
+     "title": "Лук жълт кг",
+     "pack": "на вагу",
+     "packPrice": 0.88
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "Зеле бяло кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 3.29,
+     "title": "Домати на клонка кг",
+     "pack": "на вагу",
+     "packPrice": 3.29
+    },
+    "cucumber": {
+     "price": 2.89,
+     "title": "Краставици кг",
+     "pack": "на вагу",
+     "packPrice": 2.89
+    },
+    "garlic": {
+     "price": 2.99,
+     "title": "Чесън сух кг",
+     "pack": "на вагу",
+     "packPrice": 2.99
+    },
+    "banana": {
+     "price": 1.45,
+     "title": "Банани кг",
+     "pack": "на вагу",
+     "packPrice": 1.45
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Ябълки Йонапринс кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "orange": {
+     "price": 1.19,
+     "title": "Портокали кг",
+     "pack": "на вагу",
+     "packPrice": 1.19
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "Лимони кг",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.42,
+     "title": "VO слънчогледово олио KL 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.42
+    },
+    "sugar": {
+     "price": 0.95,
+     "title": "ЗАХИРА захар 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.95
+    },
+    "salt": {
+     "price": 0.28,
+     "title": "KLC Йодирана трапезна сол 1кг",
+     "pack": "1000 г",
+     "packPrice": 0.28
+    },
+    "tomato_paste": {
+     "price": 3.286,
+     "title": "Pomi доматено пюре Рустика с босилек700г",
+     "pack": "700 г",
+     "packPrice": 2.3
+    },
+    "peas_canned": {
+     "price": 1.691,
+     "title": "Зелен грах 680гр.Каликонс",
+     "pack": "680 г",
+     "packPrice": 1.15
+    },
+    "chicken_drumstick": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "sausages": {
+     "price": 0.798,
+     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
+     "pack": "5000 г",
+     "packPrice": 3.99
+    },
+    "boiled_sausage": {
+     "price": 3.414,
+     "title": "Крали Марко Салам Телешки 700 г",
+     "pack": "700 г",
+     "packPrice": 2.39
+    },
+    "mackerel": {
+     "price": 2.99,
+     "title": "Vedenemo Скумрия 100-125, кг",
+     "pack": "на вагу",
+     "packPrice": 2.99
+    },
+    "canned_beans": {
+     "price": 1.671,
+     "title": "KLC Боб в чили сос 425мл/410 г",
+     "pack": "425 г",
+     "packPrice": 0.71
+    },
+    "rye_bread": {
+     "price": 1.65,
+     "title": "Ръжен хляб 600г",
+     "pack": "600 г",
+     "packPrice": 0.99
+    },
+    "oat_cookies": {
+     "price": 2.225,
+     "title": "Ежко Бежко обикновени бисквити 400г",
+     "pack": "400 г",
+     "packPrice": 0.89
+    }
+   },
+   "tmarket": {
+    "pasta": {
+     "price": 1.375,
+     "title": "Макарони EXTRA LINE спирали 400г",
+     "pack": "400 г",
+     "packPrice": 0.55
+    },
+    "flour": {
+     "price": 0.97,
+     "title": "Брашно СИМИД екстра,1кг",
+     "pack": "1000 г",
+     "packPrice": 0.97
+    },
+    "bread": {
+     "price": 1.52,
+     "title": "Хляб типов EXTRA LINE 500г",
+     "pack": "500 г",
+     "packPrice": 0.76
+    },
+    "eggs": {
+     "price": 0.306,
+     "title": "Яйца МИЗИЯ подови L10 бр",
+     "pack": "10 бр",
+     "packPrice": 3.06
+    },
+    "milk": {
+     "price": 1.29,
+     "title": "Прясно мляко MIZO 3.5% 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.29
+    },
+    "cottage": {
+     "price": 4.725,
+     "title": "Извара OLYMPUS 400гр",
+     "pack": "400 г",
+     "packPrice": 1.89
+    },
+    "cheese": {
+     "price": 12.267,
+     "title": "Кашкавал от кр. мляко ПОЛИННА 750г",
+     "pack": "750 г",
+     "packPrice": 9.2
+    },
+    "butter": {
+     "price": 12.8,
+     "title": "Краве масло САЯНА 82%, 125гр",
+     "pack": "125 г",
+     "packPrice": 1.6
+    },
+    "yogurt": {
+     "price": 1.325,
+     "title": "Кисело мляко НА ХОРОТО 2%, 400гр",
+     "pack": "400 г",
+     "packPrice": 0.53
+    },
+    "potato": {
+     "price": 0.59,
+     "title": "Картофи, България, кг ОПС",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "carrot": {
+     "price": 1.29,
+     "title": "Моркови, кг. ОПС",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "onion": {
+     "price": 0.95,
+     "title": "Кромид лук, кг.ОПС",
+     "pack": "на вагу",
+     "packPrice": 0.95
+    },
+    "cucumber": {
+     "price": 2.77,
+     "title": "Краставици кг. Гърция ОПС",
+     "pack": "на вагу",
+     "packPrice": 2.77
+    },
+    "garlic": {
+     "price": 6.13,
+     "title": "Чесън, Испания, кг.(Клас II)",
+     "pack": "на вагу",
+     "packPrice": 6.13
+    },
+    "banana": {
+     "price": 1.96,
+     "title": "Банани, Еквадор, кг.(Клас I)",
+     "pack": "на вагу",
+     "packPrice": 1.96
+    },
+    "apple": {
+     "price": 1.09,
+     "title": "Ябълки Златни кг. Полша (Клас I )",
+     "pack": "на вагу",
+     "packPrice": 1.09
+    },
+    "orange": {
+     "price": 0.99,
+     "title": "Портокали кг. ОПС Гърция",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "lemon": {
+     "price": 0.99,
+     "title": "Лимони, Турция кг.(Клас I)",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "sunflower_oil": {
+     "price": 1.59,
+     "title": "Олио ДОБРУДЖА слънчогледово, 1л",
+     "pack": "1000 мл",
      "packPrice": 1.59
+    },
+    "salt": {
+     "price": 0.38,
+     "title": "Сол ПЕРЛА трапезна йодирана 1кг",
+     "pack": "1000 г",
+     "packPrice": 0.38
+    },
+    "peas_canned": {
+     "price": 3.225,
+     "title": "Грах Chef is… D'AUCY млад 400г",
+     "pack": "400 г",
+     "packPrice": 1.29
+    },
+    "mackerel": {
+     "price": 9.97,
+     "title": "Скумрия без глава МАП кг",
+     "pack": "на вагу",
+     "packPrice": 9.97
+    },
+    "rye_bread": {
+     "price": 2.689,
+     "title": "Хляб ръжено пшеничен 450г",
+     "pack": "450 г",
+     "packPrice": 1.21
+    },
+    "brynza": {
+     "price": 5.35,
+     "title": "Свежо сирене РАФТИС 600г",
+     "pack": "600 г",
+     "packPrice": 3.21
+    }
+   }
+  },
+  "burgas": {
+   "lidl": {
+    "rice": {
+     "price": 1.53,
+     "title": "Krina Български ориз, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "lentils": {
+     "price": 2.04,
+     "title": "Krina Леща, 1кг-опаковка",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "beans": {
+     "price": 2.3,
+     "title": "Krina Боб трапезен, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 2.3
+    },
+    "chicken_fillet": {
+     "price": 2.645,
+     "title": "Пилешко филе около 2кг",
+     "pack": "2000 г",
+     "packPrice": 5.29
+    },
+    "chicken_thigh": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "pork": {
+     "price": 2.55,
+     "title": "Свинска плешка без кост",
+     "pack": "на вагу",
+     "packPrice": 2.55
+    },
+    "eggs": {
+     "price": 0.295,
+     "title": "Яйца 10 бр. L от под отгл селен",
+     "pack": "10 бр",
+     "packPrice": 2.95
+    },
+    "milk": {
+     "price": 1.35,
+     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.35
+    },
+    "cottage": {
+     "price": 1.53,
+     "title": "Извара 4,2% ",
+     "pack": "на вагу",
+     "packPrice": 1.53
+    },
+    "butter": {
+     "price": 14.8,
+     "title": "Lurpak Датско масло без сол 200 гр.",
+     "pack": "200 г",
+     "packPrice": 2.96
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Картофи, четкани на кг",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.79,
+     "title": "Моркови  в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "onion": {
+     "price": 0.65,
+     "title": "Лук на кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "cabbage": {
+     "price": 0.29,
+     "title": "Зеле на кг",
+     "pack": "на вагу",
+     "packPrice": 0.29
+    },
+    "tomato": {
+     "price": 1.79,
+     "title": "Домати на клонка на кг",
+     "pack": "на вагу",
+     "packPrice": 1.79
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "Краставици на кг",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.11,
+     "title": "Чесън на кг",
+     "pack": "на вагу",
+     "packPrice": 5.11
+    },
+    "banana": {
+     "price": 1.25,
+     "title": "Банани на кг",
+     "pack": "на вагу",
+     "packPrice": 1.25
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Червени ябълки в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "orange": {
+     "price": 0.79,
+     "title": "Портокали на кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "lemon": {
+     "price": 1.49,
+     "title": "Лимони на кг",
+     "pack": "на вагу",
+     "packPrice": 1.49
     },
     "sunflower_oil": {
      "price": 1.68,
@@ -1436,10 +3294,10 @@
      "packPrice": 6.64
     },
     "chicken_thigh": {
-     "price": 1.79,
+     "price": 1.29,
      "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
      "pack": "на вагу",
-     "packPrice": 1.79
+     "packPrice": 1.29
     },
     "mince": {
      "price": 7.55,
@@ -1502,10 +3360,10 @@
      "packPrice": 0.65
     },
     "tomato": {
-     "price": 2.49,
+     "price": 1.99,
      "title": "ДОМАТИ ЧЕРВЕНИ",
      "pack": "на вагу",
-     "packPrice": 2.49
+     "packPrice": 1.99
     },
     "cucumber": {
      "price": 2.69,
@@ -1562,10 +3420,10 @@
      "packPrice": 0.33
     },
     "tomato_paste": {
-     "price": 2.914,
-     "title": "700Г ДОМАТЕНО ПЮРЕ ДОН ДОМАТ",
-     "pack": "700 г",
-     "packPrice": 2.04
+     "price": 1.64,
+     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
+     "pack": "500 г",
+     "packPrice": 0.82
     },
     "peas_canned": {
      "price": 2.132,
@@ -1574,10 +3432,794 @@
      "packPrice": 1.45
     },
     "chicken_drumstick": {
-     "price": 1.79,
+     "price": 1.29,
      "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
      "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "sausages": {
+     "price": 1.598,
+     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
+     "pack": "5000 г",
+     "packPrice": 7.99
+    },
+    "boiled_sausage": {
+     "price": 1.344,
+     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
+     "pack": "5200 г",
+     "packPrice": 6.99
+    },
+    "canned_beans": {
+     "price": 2.204,
+     "title": "540Г БЯЛ БОБ CHEF IS",
+     "pack": "540 г",
+     "packPrice": 1.19
+    },
+    "brynza": {
+     "price": 8.517,
+     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
+     "pack": "600 г",
+     "packPrice": 5.11
+    },
+    "oat_cookies": {
+     "price": 3,
+     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
+     "pack": "120 г",
+     "packPrice": 0.36
+    }
+   },
+   "kaufland": {
+    "rice": {
+     "price": 1.53,
+     "title": "KLC.кръглозърнест.ориз.1кг",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "pasta": {
+     "price": 0.78,
+     "title": "KLC Фусили от мека пшеница 500г",
+     "pack": "500 г",
+     "packPrice": 0.39
+    },
+    "flour": {
+     "price": 0.55,
+     "title": "Брей! Пшенично брашно тип 500 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.55
+    },
+    "bread": {
+     "price": 1,
+     "title": "NN Хляб бял 650 гр",
+     "pack": "650 г",
+     "packPrice": 0.65
+    },
+    "lentils": {
+     "price": 1.39,
+     "title": "Happy Agro Селска леща 1кг",
+     "pack": "1000 г",
+     "packPrice": 1.39
+    },
+    "beans": {
+     "price": 3.06,
+     "title": "Natura боб класик 1кг",
+     "pack": "1000 г",
+     "packPrice": 3.06
+    },
+    "chicken_fillet": {
+     "price": 3.99,
+     "title": "Пилешко филе от гърди",
+     "pack": "на вагу",
+     "packPrice": 3.99
+    },
+    "chicken_thigh": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "pork": {
+     "price": 3.19,
+     "title": "Свинска плешка без кост",
+     "pack": "на вагу",
+     "packPrice": 3.19
+    },
+    "eggs": {
+     "price": 0.272,
+     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
+     "pack": "6 бр",
+     "packPrice": 1.63
+    },
+    "milk": {
+     "price": 0.99,
+     "title": "KLC.Краве мляко. UHT.3,5%.1л.",
+     "pack": "1000 мл",
+     "packPrice": 0.99
+    },
+    "cottage": {
+     "price": 2.76,
+     "title": "Мое Твое Наше Извара 500г",
+     "pack": "500 г",
+     "packPrice": 1.38
+    },
+    "cheese": {
+     "price": 10.213,
+     "title": "KLC.Кашкавал.натурален 45% 750г",
+     "pack": "750 г",
+     "packPrice": 7.66
+    },
+    "butter": {
+     "price": 5.8,
+     "title": "KLC Масло 82% 250гр.",
+     "pack": "250 г",
+     "packPrice": 1.45
+    },
+    "yogurt": {
+     "price": 1.125,
+     "title": "Саяна Кисело мляко 2% 400г",
+     "pack": "400 г",
+     "packPrice": 0.45
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Картофи четкани кг",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "Моркови кг",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.88,
+     "title": "Лук жълт кг",
+     "pack": "на вагу",
+     "packPrice": 0.88
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "Зеле бяло кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.99,
+     "title": "Домати кг",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "cucumber": {
+     "price": 2.89,
+     "title": "Краставици кг",
+     "pack": "на вагу",
+     "packPrice": 2.89
+    },
+    "garlic": {
+     "price": 2.99,
+     "title": "Чесън сух кг",
+     "pack": "на вагу",
+     "packPrice": 2.99
+    },
+    "mushrooms": {
+     "price": 4.6,
+     "title": "Гъби печурка кг",
+     "pack": "на вагу",
+     "packPrice": 4.6
+    },
+    "banana": {
+     "price": 1.45,
+     "title": "Банани кг",
+     "pack": "на вагу",
+     "packPrice": 1.45
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Ябълки Йонапринс кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "Лимони кг",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.42,
+     "title": "VO слънчогледово олио 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.42
+    },
+    "sugar": {
+     "price": 0.95,
+     "title": "ЗАХИРА захар 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.95
+    },
+    "salt": {
+     "price": 0.28,
+     "title": "KLC Йодирана трапезна сол 1кг",
+     "pack": "1000 г",
+     "packPrice": 0.28
+    },
+    "tomato_paste": {
+     "price": 3.286,
+     "title": "Pomi доматено пюре Рустика с босилек700г",
+     "pack": "700 г",
+     "packPrice": 2.3
+    },
+    "peas_canned": {
+     "price": 1.691,
+     "title": "Зелен грах 680гр.Каликонс",
+     "pack": "680 г",
+     "packPrice": 1.15
+    },
+    "chicken_drumstick": {
+     "price": 1.65,
+     "title": "Пилешко бутче с част от гърба",
+     "pack": "на вагу",
+     "packPrice": 1.65
+    },
+    "sausages": {
+     "price": 0.798,
+     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
+     "pack": "5000 г",
+     "packPrice": 3.99
+    },
+    "boiled_sausage": {
+     "price": 3.414,
+     "title": "Крали Марко Салам Телешки 700 г",
+     "pack": "700 г",
+     "packPrice": 2.39
+    },
+    "mackerel": {
+     "price": 2.99,
+     "title": "Vedenemo Скумрия 100-125, кг",
+     "pack": "на вагу",
+     "packPrice": 2.99
+    },
+    "canned_beans": {
+     "price": 1.671,
+     "title": "KLC Боб в чили сос 425мл/410 г",
+     "pack": "425 г",
+     "packPrice": 0.71
+    },
+    "rye_bread": {
+     "price": 1.65,
+     "title": "Ръжен хляб 600г",
+     "pack": "600 г",
+     "packPrice": 0.99
+    },
+    "brynza": {
+     "price": 6.15,
+     "title": "Рафтис Свежо сирене от краве мляко 600г",
+     "pack": "600 г",
+     "packPrice": 3.69
+    },
+    "oat_cookies": {
+     "price": 2.225,
+     "title": "Ежко Бежко обикновени бисквити 400г",
+     "pack": "400 г",
+     "packPrice": 0.89
+    }
+   },
+   "tmarket": {
+    "rice": {
+     "price": 2.55,
+     "title": "Ориз FIORRE Бисерен 1кг",
+     "pack": "1000 г",
+     "packPrice": 2.55
+    },
+    "pasta": {
+     "price": 1.375,
+     "title": "Макарони EXTRA LINE спирали 400г",
+     "pack": "400 г",
+     "packPrice": 0.55
+    },
+    "flour": {
+     "price": 0.89,
+     "title": "Брашно СОФИЯ МЕЛ eкстра 1 кг",
+     "pack": "1000 г",
+     "packPrice": 0.89
+    },
+    "bread": {
+     "price": 1.52,
+     "title": "Хляб типов EXTRA LINE 500г",
+     "pack": "500 г",
+     "packPrice": 0.76
+    },
+    "eggs": {
+     "price": 0.28,
+     "title": "Яйца МИЗИЯ подови М10 бр",
+     "pack": "10 бр",
+     "packPrice": 2.8
+    },
+    "milk": {
+     "price": 1.41,
+     "title": "Прясно мляко САЯНА 3% 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.41
+    },
+    "cottage": {
+     "price": 4.725,
+     "title": "Извара OLYMPUS 400гр",
+     "pack": "400 г",
+     "packPrice": 1.89
+    },
+    "cheese": {
+     "price": 9.225,
+     "title": "Кашкавал от краве мляко НА ХОРОТО, 400г",
+     "pack": "400 г",
+     "packPrice": 3.69
+    },
+    "butter": {
+     "price": 14.72,
+     "title": "Кр.масло DEUTSCHE MARKENBUTTER кр.,250гр",
+     "pack": "250 г",
+     "packPrice": 3.68
+    },
+    "yogurt": {
+     "price": 1.375,
+     "title": "Кисело мляко РАФТИС 2% 400гр",
+     "pack": "400 г",
+     "packPrice": 0.55
+    },
+    "potato": {
+     "price": 0.59,
+     "title": "Картофи, България, кг ОПС",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "carrot": {
+     "price": 1.29,
+     "title": "Моркови, кг. ОПС",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "onion": {
+     "price": 0.95,
+     "title": "Кромид лук, кг.ОПС",
+     "pack": "на вагу",
+     "packPrice": 0.95
+    },
+    "cucumber": {
+     "price": 2.77,
+     "title": "Краставици кг. Гърция ОПС",
+     "pack": "на вагу",
+     "packPrice": 2.77
+    },
+    "garlic": {
+     "price": 6.13,
+     "title": "Чесън, Испания, кг.(Клас II)",
+     "pack": "на вагу",
+     "packPrice": 6.13
+    },
+    "banana": {
+     "price": 1.96,
+     "title": "Банани, Еквадор, кг.(Клас I)",
+     "pack": "на вагу",
+     "packPrice": 1.96
+    },
+    "apple": {
+     "price": 1.09,
+     "title": "Ябълки Златни кг. Полша (Клас I )",
+     "pack": "на вагу",
+     "packPrice": 1.09
+    },
+    "orange": {
+     "price": 0.99,
+     "title": "Портокали кг. ОПС Гърция",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "lemon": {
+     "price": 0.99,
+     "title": "Лимони, Турция кг.(Клас I)",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "sunflower_oil": {
+     "price": 1.59,
+     "title": "Олио ДОБРУДЖА слънчогледово, 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.59
+    },
+    "salt": {
+     "price": 0.38,
+     "title": "Сол ПЕРЛА трапезна йодирана 1кг",
+     "pack": "1000 г",
+     "packPrice": 0.38
+    },
+    "rye_bread": {
+     "price": 2.689,
+     "title": "Хляб ръжено пшеничен 450г",
+     "pack": "450 г",
+     "packPrice": 1.21
+    },
+    "brynza": {
+     "price": 9.975,
+     "title": "Краве сирене ДУНАВИЯ в саламура 400гр",
+     "pack": "400 г",
+     "packPrice": 3.99
+    },
+    "oat_cookies": {
+     "price": 5.417,
+     "title": "Бисквити РОДЕН КРАЙ обикновени 120г",
+     "pack": "120 г",
+     "packPrice": 0.65
+    }
+   }
+  },
+  "stara_zagora": {
+   "lidl": {
+    "rice": {
+     "price": 1.53,
+     "title": "Krina Български ориз, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 1.53
+    },
+    "lentils": {
+     "price": 2.04,
+     "title": "Krina Леща, 1кг-опаковка",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "beans": {
+     "price": 2.3,
+     "title": "Krina Боб трапезен, 1кг-плик",
+     "pack": "1000 г",
+     "packPrice": 2.3
+    },
+    "chicken_fillet": {
+     "price": 2.645,
+     "title": "Пилешко филе около 2кг",
+     "pack": "2000 г",
+     "packPrice": 5.29
+    },
+    "chicken_thigh": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "pork": {
+     "price": 2.55,
+     "title": "Свинска плешка без кост",
+     "pack": "на вагу",
+     "packPrice": 2.55
+    },
+    "eggs": {
+     "price": 0.295,
+     "title": "Яйца 10 бр. L от под отгл селен",
+     "pack": "10 бр",
+     "packPrice": 2.95
+    },
+    "milk": {
+     "price": 1.35,
+     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
+     "pack": "1000 мл",
+     "packPrice": 1.35
+    },
+    "cottage": {
+     "price": 1.53,
+     "title": "Извара 4,2% ",
+     "pack": "на вагу",
+     "packPrice": 1.53
+    },
+    "butter": {
+     "price": 14.8,
+     "title": "Lurpak Датско масло без сол 200 гр.",
+     "pack": "200 г",
+     "packPrice": 2.96
+    },
+    "potato": {
+     "price": 0.49,
+     "title": "Четкани картофи в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.49
+    },
+    "carrot": {
+     "price": 0.79,
+     "title": "Моркови  в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "onion": {
+     "price": 0.65,
+     "title": "Лук на кг",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "cabbage": {
+     "price": 0.29,
+     "title": "Зеле на кг",
+     "pack": "на вагу",
+     "packPrice": 0.29
+    },
+    "tomato": {
+     "price": 1.79,
+     "title": "Домати на клонка на кг",
+     "pack": "на вагу",
      "packPrice": 1.79
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "Краставици на кг",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.11,
+     "title": "Чесън на кг",
+     "pack": "на вагу",
+     "packPrice": 5.11
+    },
+    "banana": {
+     "price": 1.25,
+     "title": "Банани на кг",
+     "pack": "на вагу",
+     "packPrice": 1.25
+    },
+    "apple": {
+     "price": 0.79,
+     "title": "Червени ябълки в мрежа",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "orange": {
+     "price": 0.79,
+     "title": "Портокали на кг",
+     "pack": "на вагу",
+     "packPrice": 0.79
+    },
+    "lemon": {
+     "price": 1.49,
+     "title": "Лимони на кг",
+     "pack": "на вагу",
+     "packPrice": 1.49
+    },
+    "sunflower_oil": {
+     "price": 1.68,
+     "title": "Слънчогледово олио 1 л",
+     "pack": "1000 мл",
+     "packPrice": 1.68
+    },
+    "peas_canned": {
+     "price": 2.259,
+     "title": "Грах фин, консерва 425мл (OHT 280g)",
+     "pack": "425 г",
+     "packPrice": 0.96
+    },
+    "chicken_drumstick": {
+     "price": 1.69,
+     "title": "Прясно пилешко бутче XXL",
+     "pack": "на вагу",
+     "packPrice": 1.69
+    },
+    "boiled_sausage": {
+     "price": 2.76,
+     "title": "Sredets Лионски салам XXL SK1",
+     "pack": "на вагу",
+     "packPrice": 2.76
+    },
+    "mackerel": {
+     "price": 4.6,
+     "title": "Скумрия цяла с глава",
+     "pack": "на вагу",
+     "packPrice": 4.6
+    },
+    "canned_beans": {
+     "price": 3.176,
+     "title": "Червен боб кидни (ОНТ 255 г)",
+     "pack": "255 г",
+     "packPrice": 0.81
+    },
+    "rye_bread": {
+     "price": 1.583,
+     "title": "Хляб Ръчен пълнозърнест 600 гр.",
+     "pack": "600 г",
+     "packPrice": 0.95
+    },
+    "brynza": {
+     "price": 8.557,
+     "title": "Sayana Краве сирене ЗНП, 700г",
+     "pack": "700 г",
+     "packPrice": 5.99
+    },
+    "oat_cookies": {
+     "price": 5.6,
+     "title": "Detstvo moe Детски бисквити, 200гр.",
+     "pack": "200 г",
+     "packPrice": 1.12
+    }
+   },
+   "billa": {
+    "rice": {
+     "price": 2.38,
+     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
+     "pack": "1000 г",
+     "packPrice": 2.38
+    },
+    "pasta": {
+     "price": 1.22,
+     "title": "500ГР  СПАГЕТИ CLEVER",
+     "pack": "500 г",
+     "packPrice": 0.61
+    },
+    "flour": {
+     "price": 0.82,
+     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
+     "pack": "1000 г",
+     "packPrice": 0.82
+    },
+    "bread": {
+     "price": 1.369,
+     "title": "ДЕМ 650ГР ХЛЯБ БЯЛ",
+     "pack": "650 г",
+     "packPrice": 0.89
+    },
+    "lentils": {
+     "price": 3.37,
+     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
+     "pack": "1000 г",
+     "packPrice": 3.37
+    },
+    "beans": {
+     "price": 2.04,
+     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
+     "pack": "1000 г",
+     "packPrice": 2.04
+    },
+    "chicken_fillet": {
+     "price": 6.64,
+     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
+     "pack": "на вагу",
+     "packPrice": 6.64
+    },
+    "chicken_thigh": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "mince": {
+     "price": 7.55,
+     "title": "SOC КАЙМА СМЕС 60/40 СВ./ГОВ.ГАСТРО",
+     "pack": "на вагу",
+     "packPrice": 7.55
+    },
+    "pork": {
+     "price": 4.98,
+     "title": "SOC СВИНСКО МЕСО ЗА ГОТВЕНЕ ГАСТРО БГ",
+     "pack": "на вагу",
+     "packPrice": 4.98
+    },
+    "milk": {
+     "price": 1.29,
+     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
+     "pack": "1000 мл",
+     "packPrice": 1.29
+    },
+    "cheese": {
+     "price": 7.15,
+     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
+     "pack": "1000 г",
+     "packPrice": 7.15
+    },
+    "butter": {
+     "price": 6.76,
+     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
+     "pack": "250 г",
+     "packPrice": 1.69
+    },
+    "yogurt": {
+     "price": 1.225,
+     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+     "pack": "400 г",
+     "packPrice": 0.49
+    },
+    "potato": {
+     "price": 0.65,
+     "title": "КАРТОФИ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "carrot": {
+     "price": 0.59,
+     "title": "МОРКОВИ",
+     "pack": "на вагу",
+     "packPrice": 0.59
+    },
+    "onion": {
+     "price": 0.69,
+     "title": "КРОМИД ЛУК",
+     "pack": "на вагу",
+     "packPrice": 0.69
+    },
+    "cabbage": {
+     "price": 0.65,
+     "title": "БЯЛО ЗЕЛЕ",
+     "pack": "на вагу",
+     "packPrice": 0.65
+    },
+    "tomato": {
+     "price": 1.99,
+     "title": "ДОМАТИ ЧЕРВЕНИ",
+     "pack": "на вагу",
+     "packPrice": 1.99
+    },
+    "cucumber": {
+     "price": 2.69,
+     "title": "КРАСТАВИЦИ",
+     "pack": "на вагу",
+     "packPrice": 2.69
+    },
+    "garlic": {
+     "price": 5.99,
+     "title": "ЧЕСЪН СУХ КГ",
+     "pack": "на вагу",
+     "packPrice": 5.99
+    },
+    "banana": {
+     "price": 1.39,
+     "title": "БАНАНИ",
+     "pack": "на вагу",
+     "packPrice": 1.39
+    },
+    "apple": {
+     "price": 0.99,
+     "title": "ЯБЪЛКИ ЧЕРВЕНИ РЕД ВЕЛУКС",
+     "pack": "на вагу",
+     "packPrice": 0.99
+    },
+    "orange": {
+     "price": 1.29,
+     "title": "ПОРТОКАЛИ",
+     "pack": "на вагу",
+     "packPrice": 1.29
+    },
+    "lemon": {
+     "price": 0.89,
+     "title": "ЛИМОНИ",
+     "pack": "на вагу",
+     "packPrice": 0.89
+    },
+    "sunflower_oil": {
+     "price": 1.64,
+     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
+     "pack": "1000 мл",
+     "packPrice": 1.64
+    },
+    "sugar": {
+     "price": 1.02,
+     "title": "1КГ ЗАХАР CLEVER",
+     "pack": "1000 г",
+     "packPrice": 1.02
+    },
+    "salt": {
+     "price": 0.33,
+     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
+     "pack": "1000 г",
+     "packPrice": 0.33
+    },
+    "tomato_paste": {
+     "price": 1.64,
+     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
+     "pack": "500 г",
+     "packPrice": 0.82
+    },
+    "peas_canned": {
+     "price": 2.132,
+     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
+     "pack": "680 г",
+     "packPrice": 1.45
+    },
+    "chicken_drumstick": {
+     "price": 1.29,
+     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+     "pack": "на вагу",
+     "packPrice": 1.29
     },
     "sausages": {
      "price": 1.598,
@@ -1648,16 +4290,10 @@
      "packPrice": 3.06
     },
     "chicken_fillet": {
-     "price": 5.69,
+     "price": 3.99,
      "title": "Пилешко филе от гърди",
      "pack": "на вагу",
-     "packPrice": 5.69
-    },
-    "chicken_thigh": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
+     "packPrice": 3.99
     },
     "pork": {
      "price": 3.69,
@@ -1720,22 +4356,22 @@
      "packPrice": 0.88
     },
     "cabbage": {
-     "price": 0.45,
+     "price": 0.65,
      "title": "Зеле бяло кг",
      "pack": "на вагу",
-     "packPrice": 0.45
+     "packPrice": 0.65
     },
     "tomato": {
-     "price": 2.99,
+     "price": 1.75,
      "title": "Домати кг",
      "pack": "на вагу",
-     "packPrice": 2.99
+     "packPrice": 1.75
     },
     "cucumber": {
-     "price": 3.19,
+     "price": 2.89,
      "title": "Краставици кг",
      "pack": "на вагу",
-     "packPrice": 3.19
+     "packPrice": 2.89
     },
     "garlic": {
      "price": 2.99,
@@ -1744,20 +4380,20 @@
      "packPrice": 2.99
     },
     "mushrooms": {
-     "price": 3.58,
+     "price": 4.6,
      "title": "Гъби печурка кг",
      "pack": "на вагу",
-     "packPrice": 3.58
+     "packPrice": 4.6
     },
     "banana": {
-     "price": 2.49,
-     "title": "K-Bio Банани кг",
+     "price": 1.45,
+     "title": "Банани кг",
      "pack": "на вагу",
-     "packPrice": 2.49
+     "packPrice": 1.45
     },
     "apple": {
      "price": 0.79,
-     "title": "Ябълки Йонапринс кг",
+     "title": "Ябълки червени кг",
      "pack": "на вагу",
      "packPrice": 0.79
     },
@@ -1796,12 +4432,6 @@
      "title": "Зелен грах 680гр.Каликонс",
      "pack": "680 г",
      "packPrice": 1.15
-    },
-    "chicken_drumstick": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
     },
     "sausages": {
      "price": 0.798,
@@ -1981,1804 +4611,6 @@
     }
    }
   },
-  "burgas": {
-   "lidl": {
-    "rice": {
-     "price": 1.53,
-     "title": "Krina Български ориз, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "lentils": {
-     "price": 2.04,
-     "title": "Krina Леща, 1кг-опаковка",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "beans": {
-     "price": 2.3,
-     "title": "Krina Боб трапезен, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 2.3
-    },
-    "chicken_fillet": {
-     "price": 2.645,
-     "title": "Пилешко филе около 2кг",
-     "pack": "2000 г",
-     "packPrice": 5.29
-    },
-    "chicken_thigh": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "pork": {
-     "price": 2.55,
-     "title": "Свинска плешка без кост",
-     "pack": "на вагу",
-     "packPrice": 2.55
-    },
-    "eggs": {
-     "price": 0.295,
-     "title": "Яйца 10 бр. L от под отгл селен",
-     "pack": "10 бр",
-     "packPrice": 2.95
-    },
-    "milk": {
-     "price": 1.35,
-     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.35
-    },
-    "cottage": {
-     "price": 1.53,
-     "title": "Извара 4,2% ",
-     "pack": "на вагу",
-     "packPrice": 1.53
-    },
-    "butter": {
-     "price": 14.8,
-     "title": "Lurpak Датско масло без сол 200 гр.",
-     "pack": "200 г",
-     "packPrice": 2.96
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Четкани картофи в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.79,
-     "title": "Моркови  в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "onion": {
-     "price": 0.78,
-     "title": "Лук на кг",
-     "pack": "на вагу",
-     "packPrice": 0.78
-    },
-    "cabbage": {
-     "price": 0.29,
-     "title": "Зеле на кг",
-     "pack": "на вагу",
-     "packPrice": 0.29
-    },
-    "tomato": {
-     "price": 1.79,
-     "title": "Домати на клонка на кг",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "Краставици на кг",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.11,
-     "title": "Чесън на кг",
-     "pack": "на вагу",
-     "packPrice": 5.11
-    },
-    "banana": {
-     "price": 1.25,
-     "title": "Банани на кг",
-     "pack": "на вагу",
-     "packPrice": 1.25
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Червени ябълки в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 0.79,
-     "title": "Портокали на кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "lemon": {
-     "price": 1.59,
-     "title": "Лимони на кг",
-     "pack": "на вагу",
-     "packPrice": 1.59
-    },
-    "sunflower_oil": {
-     "price": 1.68,
-     "title": "Слънчогледово олио 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.68
-    },
-    "peas_canned": {
-     "price": 2.259,
-     "title": "Грах фин, консерва 425мл (OHT 280g)",
-     "pack": "425 г",
-     "packPrice": 0.96
-    },
-    "chicken_drumstick": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "boiled_sausage": {
-     "price": 2.76,
-     "title": "Sredets Лионски салам XXL SK1",
-     "pack": "на вагу",
-     "packPrice": 2.76
-    },
-    "mackerel": {
-     "price": 4.6,
-     "title": "Скумрия, изчистена, размразена",
-     "pack": "на вагу",
-     "packPrice": 4.6
-    },
-    "canned_beans": {
-     "price": 3.176,
-     "title": "Червен боб кидни (ОНТ 255 г)",
-     "pack": "255 г",
-     "packPrice": 0.81
-    },
-    "rye_bread": {
-     "price": 1.583,
-     "title": "Хляб Ръчен пълнозърнест 600 гр.",
-     "pack": "600 г",
-     "packPrice": 0.95
-    },
-    "brynza": {
-     "price": 8.557,
-     "title": "Sayana Краве сирене ЗНП, 700г",
-     "pack": "700 г",
-     "packPrice": 5.99
-    },
-    "oat_cookies": {
-     "price": 5.6,
-     "title": "Detstvo moe Детски бисквити, 200гр.",
-     "pack": "200 г",
-     "packPrice": 1.12
-    }
-   },
-   "billa": {
-    "rice": {
-     "price": 2.38,
-     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
-     "pack": "1000 г",
-     "packPrice": 2.38
-    },
-    "pasta": {
-     "price": 1.22,
-     "title": "500ГР  СПАГЕТИ CLEVER",
-     "pack": "500 г",
-     "packPrice": 0.61
-    },
-    "flour": {
-     "price": 0.82,
-     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
-     "pack": "1000 г",
-     "packPrice": 0.82
-    },
-    "bread": {
-     "price": 1.369,
-     "title": "ДЕМ 650ГР ХЛЯБ БЯЛ",
-     "pack": "650 г",
-     "packPrice": 0.89
-    },
-    "lentils": {
-     "price": 3.37,
-     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
-     "pack": "1000 г",
-     "packPrice": 3.37
-    },
-    "beans": {
-     "price": 2.04,
-     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "chicken_fillet": {
-     "price": 6.64,
-     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
-     "pack": "на вагу",
-     "packPrice": 6.64
-    },
-    "chicken_thigh": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "mince": {
-     "price": 7.55,
-     "title": "SOC КАЙМА СМЕС 60/40 СВ./ГОВ.ГАСТРО",
-     "pack": "на вагу",
-     "packPrice": 7.55
-    },
-    "pork": {
-     "price": 4.98,
-     "title": "SOC СВИНСКО МЕСО ЗА ГОТВЕНЕ ГАСТРО БГ",
-     "pack": "на вагу",
-     "packPrice": 4.98
-    },
-    "milk": {
-     "price": 1.29,
-     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
-     "pack": "1000 мл",
-     "packPrice": 1.29
-    },
-    "cheese": {
-     "price": 7.15,
-     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 7.15
-    },
-    "butter": {
-     "price": 6.76,
-     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
-     "pack": "250 г",
-     "packPrice": 1.69
-    },
-    "yogurt": {
-     "price": 1.225,
-     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
-     "pack": "400 г",
-     "packPrice": 0.49
-    },
-    "potato": {
-     "price": 0.65,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.69,
-     "title": "КРОМИД ЛУК",
-     "pack": "на вагу",
-     "packPrice": 0.69
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "БЯЛО ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.49,
-     "title": "ДОМАТИ ЧЕРВЕНИ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.99,
-     "title": "ЧЕСЪН СУХ КГ",
-     "pack": "на вагу",
-     "packPrice": 5.99
-    },
-    "banana": {
-     "price": 1.39,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 1.39
-    },
-    "apple": {
-     "price": 0.99,
-     "title": "ЯБЪЛКИ ЧЕРВЕНИ РЕД ВЕЛУКС",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "orange": {
-     "price": 1.29,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.64,
-     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
-     "pack": "1000 мл",
-     "packPrice": 1.64
-    },
-    "sugar": {
-     "price": 0.86,
-     "title": "1КГ ЗАХАР IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.86
-    },
-    "salt": {
-     "price": 0.33,
-     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.33
-    },
-    "tomato_paste": {
-     "price": 1.64,
-     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
-     "pack": "500 г",
-     "packPrice": 0.82
-    },
-    "peas_canned": {
-     "price": 2.132,
-     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
-     "pack": "680 г",
-     "packPrice": 1.45
-    },
-    "chicken_drumstick": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "sausages": {
-     "price": 1.598,
-     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
-     "pack": "5000 г",
-     "packPrice": 7.99
-    },
-    "boiled_sausage": {
-     "price": 1.344,
-     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
-     "pack": "5200 г",
-     "packPrice": 6.99
-    },
-    "canned_beans": {
-     "price": 2.204,
-     "title": "540Г БЯЛ БОБ CHEF IS",
-     "pack": "540 г",
-     "packPrice": 1.19
-    },
-    "brynza": {
-     "price": 8.517,
-     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
-     "pack": "600 г",
-     "packPrice": 5.11
-    },
-    "oat_cookies": {
-     "price": 3,
-     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
-     "pack": "120 г",
-     "packPrice": 0.36
-    }
-   },
-   "kaufland": {
-    "rice": {
-     "price": 1.53,
-     "title": "KLC.кръглозърнест.ориз.1кг",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "pasta": {
-     "price": 0.78,
-     "title": "KLC Фусили от мека пшеница 500г",
-     "pack": "500 г",
-     "packPrice": 0.39
-    },
-    "flour": {
-     "price": 0.55,
-     "title": "Брей! Пшенично брашно тип 500 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.55
-    },
-    "bread": {
-     "price": 1,
-     "title": "NN Хляб бял 650 гр",
-     "pack": "650 г",
-     "packPrice": 0.65
-    },
-    "lentils": {
-     "price": 1.39,
-     "title": "Happy Agro Селска леща 1кг",
-     "pack": "1000 г",
-     "packPrice": 1.39
-    },
-    "beans": {
-     "price": 3.06,
-     "title": "Natura боб класик 1кг",
-     "pack": "1000 г",
-     "packPrice": 3.06
-    },
-    "chicken_fillet": {
-     "price": 5.69,
-     "title": "Пилешко филе от гърди",
-     "pack": "на вагу",
-     "packPrice": 5.69
-    },
-    "chicken_thigh": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "pork": {
-     "price": 3.19,
-     "title": "Свинска плешка без кост",
-     "pack": "на вагу",
-     "packPrice": 3.19
-    },
-    "eggs": {
-     "price": 0.272,
-     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
-     "pack": "6 бр",
-     "packPrice": 1.63
-    },
-    "milk": {
-     "price": 1.22,
-     "title": "NN KLC Прясно мляко 3% 1л бутилка",
-     "pack": "1000 мл",
-     "packPrice": 1.22
-    },
-    "cottage": {
-     "price": 2.76,
-     "title": "Мое Твое Наше Извара 500г",
-     "pack": "500 г",
-     "packPrice": 1.38
-    },
-    "cheese": {
-     "price": 10.213,
-     "title": "KLC.Кашкавал.натурален 45% 750г",
-     "pack": "750 г",
-     "packPrice": 7.66
-    },
-    "butter": {
-     "price": 5.8,
-     "title": "KLC Масло 82% 250гр.",
-     "pack": "250 г",
-     "packPrice": 1.45
-    },
-    "yogurt": {
-     "price": 1.125,
-     "title": "Саяна Кисело мляко 2% 400г",
-     "pack": "400 г",
-     "packPrice": 0.45
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Картофи четкани кг",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "Моркови кг",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.88,
-     "title": "Лук жълт кг",
-     "pack": "на вагу",
-     "packPrice": 0.88
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "Зеле бяло кг",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.99,
-     "title": "Домати кг",
-     "pack": "на вагу",
-     "packPrice": 2.99
-    },
-    "cucumber": {
-     "price": 3.19,
-     "title": "Краставици кг",
-     "pack": "на вагу",
-     "packPrice": 3.19
-    },
-    "garlic": {
-     "price": 2.99,
-     "title": "Чесън сух кг",
-     "pack": "на вагу",
-     "packPrice": 2.99
-    },
-    "mushrooms": {
-     "price": 3.58,
-     "title": "Гъби печурка кг",
-     "pack": "на вагу",
-     "packPrice": 3.58
-    },
-    "banana": {
-     "price": 1.45,
-     "title": "Банани кг",
-     "pack": "на вагу",
-     "packPrice": 1.45
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Ябълки Йонапринс кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 1.95,
-     "title": "Портокали кг",
-     "pack": "на вагу",
-     "packPrice": 1.95
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "Лимони кг",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.42,
-     "title": "VO слънчогледово олио 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.42
-    },
-    "sugar": {
-     "price": 0.95,
-     "title": "ЗАХИРА захар 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.95
-    },
-    "salt": {
-     "price": 0.28,
-     "title": "KLC Йодирана трапезна сол 1кг",
-     "pack": "1000 г",
-     "packPrice": 0.28
-    },
-    "tomato_paste": {
-     "price": 3.286,
-     "title": "Pomi доматено пюре Рустика с босилек700г",
-     "pack": "700 г",
-     "packPrice": 2.3
-    },
-    "peas_canned": {
-     "price": 1.691,
-     "title": "Зелен грах 680гр.Каликонс",
-     "pack": "680 г",
-     "packPrice": 1.15
-    },
-    "chicken_drumstick": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "sausages": {
-     "price": 0.798,
-     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
-     "pack": "5000 г",
-     "packPrice": 3.99
-    },
-    "boiled_sausage": {
-     "price": 3.414,
-     "title": "Крали Марко Салам Телешки 700 г",
-     "pack": "700 г",
-     "packPrice": 2.39
-    },
-    "mackerel": {
-     "price": 3.69,
-     "title": "Primofish Замразена скумрия кг",
-     "pack": "на вагу",
-     "packPrice": 3.69
-    },
-    "canned_beans": {
-     "price": 1.671,
-     "title": "KLC Боб в чили сос 425мл/410 г",
-     "pack": "425 г",
-     "packPrice": 0.71
-    },
-    "rye_bread": {
-     "price": 1.65,
-     "title": "Ръжен хляб 600г",
-     "pack": "600 г",
-     "packPrice": 0.99
-    },
-    "brynza": {
-     "price": 6.15,
-     "title": "Рафтис Свежо сирене от краве мляко 600г",
-     "pack": "600 г",
-     "packPrice": 3.69
-    },
-    "oat_cookies": {
-     "price": 2.225,
-     "title": "Ежко Бежко обикновени бисквити 400г",
-     "pack": "400 г",
-     "packPrice": 0.89
-    }
-   },
-   "tmarket": {
-    "rice": {
-     "price": 2.55,
-     "title": "Ориз FIORRE Бисерен 1кг",
-     "pack": "1000 г",
-     "packPrice": 2.55
-    },
-    "pasta": {
-     "price": 1.375,
-     "title": "Макарони EXTRA LINE спирали 400г",
-     "pack": "400 г",
-     "packPrice": 0.55
-    },
-    "flour": {
-     "price": 0.89,
-     "title": "Брашно СОФИЯ МЕЛ eкстра 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.89
-    },
-    "bread": {
-     "price": 1.52,
-     "title": "Хляб типов EXTRA LINE 500г",
-     "pack": "500 г",
-     "packPrice": 0.76
-    },
-    "eggs": {
-     "price": 0.28,
-     "title": "Яйца МИЗИЯ подови М10 бр",
-     "pack": "10 бр",
-     "packPrice": 2.8
-    },
-    "milk": {
-     "price": 1.41,
-     "title": "Прясно мляко САЯНА 3% 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.41
-    },
-    "cottage": {
-     "price": 4.725,
-     "title": "Извара OLYMPUS 400гр",
-     "pack": "400 г",
-     "packPrice": 1.89
-    },
-    "cheese": {
-     "price": 9.225,
-     "title": "Кашкавал от краве мляко НА ХОРОТО, 400г",
-     "pack": "400 г",
-     "packPrice": 3.69
-    },
-    "butter": {
-     "price": 14.72,
-     "title": "Кр.масло DEUTSCHE MARKENBUTTER кр.,250гр",
-     "pack": "250 г",
-     "packPrice": 3.68
-    },
-    "yogurt": {
-     "price": 1.375,
-     "title": "Кисело мляко РАФТИС 2% 400гр",
-     "pack": "400 г",
-     "packPrice": 0.55
-    },
-    "potato": {
-     "price": 0.59,
-     "title": "Картофи, България, кг ОПС",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "carrot": {
-     "price": 1.29,
-     "title": "Моркови, кг. ОПС",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "onion": {
-     "price": 0.95,
-     "title": "Кромид лук, кг.ОПС",
-     "pack": "на вагу",
-     "packPrice": 0.95
-    },
-    "cucumber": {
-     "price": 2.77,
-     "title": "Краставици кг. Гърция ОПС",
-     "pack": "на вагу",
-     "packPrice": 2.77
-    },
-    "garlic": {
-     "price": 6.13,
-     "title": "Чесън, Испания, кг.(Клас II)",
-     "pack": "на вагу",
-     "packPrice": 6.13
-    },
-    "banana": {
-     "price": 1.96,
-     "title": "Банани, Еквадор, кг.(Клас I)",
-     "pack": "на вагу",
-     "packPrice": 1.96
-    },
-    "apple": {
-     "price": 1.09,
-     "title": "Ябълки Златни кг. Полша (Клас I )",
-     "pack": "на вагу",
-     "packPrice": 1.09
-    },
-    "orange": {
-     "price": 0.99,
-     "title": "Портокали кг. ОПС Гърция",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "lemon": {
-     "price": 0.99,
-     "title": "Лимони, Турция кг.(Клас I)",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "sunflower_oil": {
-     "price": 1.59,
-     "title": "Олио ДОБРУДЖА слънчогледово, 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.59
-    },
-    "salt": {
-     "price": 0.38,
-     "title": "Сол ПЕРЛА трапезна йодирана 1кг",
-     "pack": "1000 г",
-     "packPrice": 0.38
-    },
-    "rye_bread": {
-     "price": 2.689,
-     "title": "Хляб ръжено пшеничен 450г",
-     "pack": "450 г",
-     "packPrice": 1.21
-    },
-    "brynza": {
-     "price": 9.975,
-     "title": "Краве сирене ДУНАВИЯ в саламура 400гр",
-     "pack": "400 г",
-     "packPrice": 3.99
-    },
-    "oat_cookies": {
-     "price": 5.417,
-     "title": "Бисквити РОДЕН КРАЙ обикновени 120г",
-     "pack": "120 г",
-     "packPrice": 0.65
-    }
-   }
-  },
-  "varna": {
-   "lidl": {
-    "rice": {
-     "price": 1.53,
-     "title": "Krina Български ориз, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "lentils": {
-     "price": 2.04,
-     "title": "Krina Леща, 1кг-опаковка",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "beans": {
-     "price": 2.3,
-     "title": "Krina Боб трапезен, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 2.3
-    },
-    "chicken_fillet": {
-     "price": 2.645,
-     "title": "Пилешко филе около 2кг",
-     "pack": "2000 г",
-     "packPrice": 5.29
-    },
-    "chicken_thigh": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "pork": {
-     "price": 2.55,
-     "title": "Свинска плешка без кост",
-     "pack": "на вагу",
-     "packPrice": 2.55
-    },
-    "eggs": {
-     "price": 0.295,
-     "title": "Яйца 10 бр. L от под отгл селен",
-     "pack": "10 бр",
-     "packPrice": 2.95
-    },
-    "milk": {
-     "price": 1.35,
-     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.35
-    },
-    "cottage": {
-     "price": 1.53,
-     "title": "Извара 4,2% ",
-     "pack": "на вагу",
-     "packPrice": 1.53
-    },
-    "butter": {
-     "price": 14.8,
-     "title": "Lurpak Датско масло без сол 200 гр.",
-     "pack": "200 г",
-     "packPrice": 2.96
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Четкани картофи в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.79,
-     "title": "Моркови  в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "onion": {
-     "price": 0.78,
-     "title": "Лук на кг",
-     "pack": "на вагу",
-     "packPrice": 0.78
-    },
-    "cabbage": {
-     "price": 0.29,
-     "title": "Зеле на кг",
-     "pack": "на вагу",
-     "packPrice": 0.29
-    },
-    "tomato": {
-     "price": 1.79,
-     "title": "Домати на клонка на кг",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "Краставици на кг",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.11,
-     "title": "Чесън на кг",
-     "pack": "на вагу",
-     "packPrice": 5.11
-    },
-    "banana": {
-     "price": 1.25,
-     "title": "Банани на кг",
-     "pack": "на вагу",
-     "packPrice": 1.25
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Червени ябълки в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 0.79,
-     "title": "Портокали на кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "lemon": {
-     "price": 1.59,
-     "title": "Лимони на кг",
-     "pack": "на вагу",
-     "packPrice": 1.59
-    },
-    "sunflower_oil": {
-     "price": 1.68,
-     "title": "Слънчогледово олио 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.68
-    },
-    "peas_canned": {
-     "price": 2.259,
-     "title": "Грах фин, консерва 425мл (OHT 280g)",
-     "pack": "425 г",
-     "packPrice": 0.96
-    },
-    "chicken_drumstick": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "boiled_sausage": {
-     "price": 2.76,
-     "title": "Sredets Лионски салам XXL SK1",
-     "pack": "на вагу",
-     "packPrice": 2.76
-    },
-    "mackerel": {
-     "price": 4.6,
-     "title": "Скумрия цяла с глава",
-     "pack": "на вагу",
-     "packPrice": 4.6
-    },
-    "canned_beans": {
-     "price": 3.176,
-     "title": "Червен боб кидни (ОНТ 255 г)",
-     "pack": "255 г",
-     "packPrice": 0.81
-    },
-    "rye_bread": {
-     "price": 1.583,
-     "title": "Хляб Ръчен пълнозърнест 600 гр.",
-     "pack": "600 г",
-     "packPrice": 0.95
-    },
-    "brynza": {
-     "price": 8.557,
-     "title": "Sayana Краве сирене ЗНП, 700г",
-     "pack": "700 г",
-     "packPrice": 5.99
-    },
-    "oat_cookies": {
-     "price": 5.6,
-     "title": "Detstvo moe Детски бисквити, 200гр.",
-     "pack": "200 г",
-     "packPrice": 1.12
-    }
-   },
-   "cba": {
-    "rice": {
-     "price": 2.04,
-     "title": "ОРИЗ БЪЛГАРСКИ БИСЕРЕН ВКУСНО 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "pasta": {
-     "price": 1.65,
-     "title": "ФИДЕ АКЦЕНТ НАЧУПЕНО 400ГР",
-     "pack": "400 г",
-     "packPrice": 0.66
-    },
-    "flour": {
-     "price": 0.79,
-     "title": "БРАШНО МЕЛКО ТИП 500 1КГ",
-     "pack": "1000 г",
-     "packPrice": 0.79
-    },
-    "bread": {
-     "price": 1.246,
-     "title": "ХЛЯБ АКЦЕНТ ДОБРУДЖА НАРЯЗАН 650ГР",
-     "pack": "650 г",
-     "packPrice": 0.81
-    },
-    "lentils": {
-     "price": 2.79,
-     "title": "ЛЕЩА БЪЛГАРСКА КРИНА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.79
-    },
-    "beans": {
-     "price": 2.99,
-     "title": "БОБ АКЦЕНТ 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.99
-    },
-    "chicken_fillet": {
-     "price": 4.99,
-     "title": "ФИЛЕ ПИЛЕШКО КРЕХКО ЗА ПЕЧЕНЕ",
-     "pack": "на вагу",
-     "packPrice": 4.99
-    },
-    "chicken_thigh": {
-     "price": 2.69,
-     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "pork": {
-     "price": 5.55,
-     "title": "БУТ СВИНСКИ БЕЗ КОСТ ОХЛАДЕН",
-     "pack": "на вагу",
-     "packPrice": 5.55
-    },
-    "eggs": {
-     "price": 0.285,
-     "title": "ЯЙЦА КОКОШИ АКВИЛОН РАЗМЕР М 10БР",
-     "pack": "10 бр",
-     "packPrice": 2.85
-    },
-    "milk": {
-     "price": 1.39,
-     "title": "ПРЯСНО МЛЯКО БАЛКАН 3% 1Л БУТИЛКА",
-     "pack": "1000 мл",
-     "packPrice": 1.39
-    },
-    "cottage": {
-     "price": 4.09,
-     "title": "ИЗВАРА МАДЖАРОВ НАСИПНА",
-     "pack": "на вагу",
-     "packPrice": 4.09
-    },
-    "cheese": {
-     "price": 9.983,
-     "title": "КАШКАВАЛ КРАВЕ САКАРЕЛА КРЪГЛА ПИТА 600ГР ВАКУУМ",
-     "pack": "600 г",
-     "packPrice": 5.99
-    },
-    "butter": {
-     "price": 8.95,
-     "title": "МАСЛО КРАВЕ БЕЛИИСА 200ГР",
-     "pack": "200 г",
-     "packPrice": 1.79
-    },
-    "potato": {
-     "price": 1.09,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 1.09
-    },
-    "carrot": {
-     "price": 1.49,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 1.49
-    },
-    "onion": {
-     "price": 1.09,
-     "title": "ЛУК КАБА",
-     "pack": "на вагу",
-     "packPrice": 1.09
-    },
-    "cabbage": {
-     "price": 1.05,
-     "title": "ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 1.05
-    },
-    "tomato": {
-     "price": 2.95,
-     "title": "ДОМАТИ",
-     "pack": "на вагу",
-     "packPrice": 2.95
-    },
-    "cucumber": {
-     "price": 3.59,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 3.59
-    },
-    "garlic": {
-     "price": 3.99,
-     "title": "ЧЕСЪН",
-     "pack": "на вагу",
-     "packPrice": 3.99
-    },
-    "mushrooms": {
-     "price": 4.19,
-     "title": "ГЪБИ ПЕЧУРКА БЯЛА КГ",
-     "pack": "на вагу",
-     "packPrice": 4.19
-    },
-    "banana": {
-     "price": 1.95,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 1.95
-    },
-    "apple": {
-     "price": 0.99,
-     "title": "ЯБЪЛКИ ШАРЕНИ БЪЛГАРСКИ",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "orange": {
-     "price": 2.15,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 2.15
-    },
-    "lemon": {
-     "price": 1.75,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 1.75
-    },
-    "sunflower_oil": {
-     "price": 2.09,
-     "title": "ОЛИО СЛЪНЧОГЛЕДОВО АКЦЕНТ 1Л",
-     "pack": "1000 мл",
-     "packPrice": 2.09
-    },
-    "sugar": {
-     "price": 1.02,
-     "title": "ЗАХАР ЗАХИРА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 1.02
-    },
-    "salt": {
-     "price": 0.43,
-     "title": "СОЛ ТРАПЕЗНА ПЕРЛА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 0.43
-    },
-    "peas_canned": {
-     "price": 1.725,
-     "title": "ГРАХ ЗЕЛЕН ФАМИЛЕКС 400ГР",
-     "pack": "400 г",
-     "packPrice": 0.69
-    },
-    "chicken_drumstick": {
-     "price": 2.69,
-     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "sausages": {
-     "price": 2.49,
-     "title": "КРЕНВИРШИ СВИНСКИ ЛАКОМ ДОЛ ВАКУУМ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "mackerel": {
-     "price": 6.64,
-     "title": "СКУМРИЯ ЗАМРАЗЕНА 4/6 АРИЕЛ ФИШ ПАКЕТ",
-     "pack": "на вагу",
-     "packPrice": 6.64
-    },
-    "canned_beans": {
-     "price": 2.328,
-     "title": "БОБ МАСЛЕН БЯЛ ШАРЕНО КОТЛЕ 580ГР",
-     "pack": "580 г",
-     "packPrice": 1.35
-    },
-    "rye_bread": {
-     "price": 1.982,
-     "title": "ХЛЯБ РЪЖЕНО-ПШЕНИЧЕН НАРЯЗАН ЯНА 550ГР",
-     "pack": "550 г",
-     "packPrice": 1.09
-    },
-    "brynza": {
-     "price": 8.113,
-     "title": "СИРЕНЕ КРАВЕ ДОМАШНО ЕЛИТ 800ГР КУТИЯ",
-     "pack": "800 г",
-     "packPrice": 6.49
-    },
-    "oat_cookies": {
-     "price": 4.167,
-     "title": "БИСКВИТИ ВИНЧИНИ ОБИКНОВЕНИ 300ГР",
-     "pack": "300 г",
-     "packPrice": 1.25
-    }
-   },
-   "billa": {
-    "rice": {
-     "price": 2.38,
-     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
-     "pack": "1000 г",
-     "packPrice": 2.38
-    },
-    "pasta": {
-     "price": 1.22,
-     "title": "500ГР  СПАГЕТИ CLEVER",
-     "pack": "500 г",
-     "packPrice": 0.61
-    },
-    "flour": {
-     "price": 0.82,
-     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
-     "pack": "1000 г",
-     "packPrice": 0.82
-    },
-    "bread": {
-     "price": 1.369,
-     "title": "ДЕМ 650ГР ХЛЯБ БЯЛ",
-     "pack": "650 г",
-     "packPrice": 0.89
-    },
-    "lentils": {
-     "price": 3.45,
-     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
-     "pack": "1000 г",
-     "packPrice": 3.45
-    },
-    "beans": {
-     "price": 2.04,
-     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "chicken_fillet": {
-     "price": 6.64,
-     "title": "285 SOC ПРЯСНО ПИЛЕШКО ФИЛЕ БЕЗ КОЖА",
-     "pack": "на вагу",
-     "packPrice": 6.64
-    },
-    "chicken_thigh": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "mince": {
-     "price": 7.55,
-     "title": "SOC КАЙМА СМЕС 60/40 СВ./ГОВ.ГАСТРО",
-     "pack": "на вагу",
-     "packPrice": 7.55
-    },
-    "pork": {
-     "price": 4.98,
-     "title": "SOC СВИНСКО МЕСО ЗА ГОТВЕНЕ ГАСТРО БГ",
-     "pack": "на вагу",
-     "packPrice": 4.98
-    },
-    "milk": {
-     "price": 1.29,
-     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
-     "pack": "1000 мл",
-     "packPrice": 1.29
-    },
-    "cheese": {
-     "price": 7.15,
-     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 7.15
-    },
-    "butter": {
-     "price": 6.76,
-     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
-     "pack": "250 г",
-     "packPrice": 1.69
-    },
-    "yogurt": {
-     "price": 1.225,
-     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
-     "pack": "400 г",
-     "packPrice": 0.49
-    },
-    "potato": {
-     "price": 0.65,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.69,
-     "title": "КРОМИД ЛУК",
-     "pack": "на вагу",
-     "packPrice": 0.69
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "БЯЛО ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.49,
-     "title": "ДОМАТИ ЧЕРВЕНИ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.99,
-     "title": "ЧЕСЪН СУХ КГ",
-     "pack": "на вагу",
-     "packPrice": 5.99
-    },
-    "banana": {
-     "price": 1.39,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 1.39
-    },
-    "apple": {
-     "price": 0.99,
-     "title": "ЯБЪЛКИ ЧЕРВЕНИ РЕД ВЕЛУКС",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "orange": {
-     "price": 1.29,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.64,
-     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
-     "pack": "1000 мл",
-     "packPrice": 1.64
-    },
-    "sugar": {
-     "price": 0.86,
-     "title": "1КГ ЗАХАР IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.86
-    },
-    "salt": {
-     "price": 0.33,
-     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.33
-    },
-    "tomato_paste": {
-     "price": 1.64,
-     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
-     "pack": "500 г",
-     "packPrice": 0.82
-    },
-    "peas_canned": {
-     "price": 2.132,
-     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
-     "pack": "680 г",
-     "packPrice": 1.45
-    },
-    "chicken_drumstick": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "sausages": {
-     "price": 1.598,
-     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
-     "pack": "5000 г",
-     "packPrice": 7.99
-    },
-    "boiled_sausage": {
-     "price": 3.39,
-     "title": "302 САЛАМ ХАМБУРГСКИ 300 ЛЕСИДРЕН",
-     "pack": "на вагу",
-     "packPrice": 3.39
-    },
-    "canned_beans": {
-     "price": 2.204,
-     "title": "540Г БЯЛ БОБ CHEF IS",
-     "pack": "540 г",
-     "packPrice": 1.19
-    },
-    "brynza": {
-     "price": 8.517,
-     "title": "КРАВЕ СИРЕНЕ CLEVER 600 ГР",
-     "pack": "600 г",
-     "packPrice": 5.11
-    },
-    "oat_cookies": {
-     "price": 3,
-     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
-     "pack": "120 г",
-     "packPrice": 0.36
-    }
-   },
-   "kaufland": {
-    "rice": {
-     "price": 1.53,
-     "title": "KLC.кръглозърнест.ориз.1кг",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "pasta": {
-     "price": 0.78,
-     "title": "KLC Фусили от мека пшеница 500г",
-     "pack": "500 г",
-     "packPrice": 0.39
-    },
-    "flour": {
-     "price": 0.55,
-     "title": "Брей! Пшенично брашно тип 500 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.55
-    },
-    "bread": {
-     "price": 0.985,
-     "title": "NN Хляб Добруджа нарязан 650г",
-     "pack": "650 г",
-     "packPrice": 0.64
-    },
-    "lentils": {
-     "price": 1.39,
-     "title": "Happy Agro Селска леща 1кг",
-     "pack": "1000 г",
-     "packPrice": 1.39
-    },
-    "beans": {
-     "price": 3.06,
-     "title": "Natura боб класик 1кг",
-     "pack": "1000 г",
-     "packPrice": 3.06
-    },
-    "chicken_fillet": {
-     "price": 5.69,
-     "title": "Пилешко филе от гърди",
-     "pack": "на вагу",
-     "packPrice": 5.69
-    },
-    "chicken_thigh": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "pork": {
-     "price": 3.69,
-     "title": "Свински бут без кост",
-     "pack": "на вагу",
-     "packPrice": 3.69
-    },
-    "eggs": {
-     "price": 0.272,
-     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
-     "pack": "6 бр",
-     "packPrice": 1.63
-    },
-    "milk": {
-     "price": 1.22,
-     "title": "NN KLC Прясно мляко 3% 1л бутилка",
-     "pack": "1000 мл",
-     "packPrice": 1.22
-    },
-    "cottage": {
-     "price": 2.76,
-     "title": "Мое Твое Наше Извара 500г",
-     "pack": "500 г",
-     "packPrice": 1.38
-    },
-    "cheese": {
-     "price": 10.213,
-     "title": "KLC.Кашкавал.натурален 45% 750г",
-     "pack": "750 г",
-     "packPrice": 7.66
-    },
-    "butter": {
-     "price": 5.8,
-     "title": "KLC Масло 82% 250гр.",
-     "pack": "250 г",
-     "packPrice": 1.45
-    },
-    "yogurt": {
-     "price": 1.125,
-     "title": "Саяна Кисело мляко 2% 400г",
-     "pack": "400 г",
-     "packPrice": 0.45
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Картофи четкани кг",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "Моркови кг",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.88,
-     "title": "Лук жълт кг",
-     "pack": "на вагу",
-     "packPrice": 0.88
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "Зеле бяло кг",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.99,
-     "title": "Домати кг",
-     "pack": "на вагу",
-     "packPrice": 2.99
-    },
-    "cucumber": {
-     "price": 3.19,
-     "title": "Краставици кг",
-     "pack": "на вагу",
-     "packPrice": 3.19
-    },
-    "garlic": {
-     "price": 2.99,
-     "title": "Чесън сух кг",
-     "pack": "на вагу",
-     "packPrice": 2.99
-    },
-    "mushrooms": {
-     "price": 3.58,
-     "title": "Гъби печурка кг",
-     "pack": "на вагу",
-     "packPrice": 3.58
-    },
-    "banana": {
-     "price": 1.45,
-     "title": "Банани кг",
-     "pack": "на вагу",
-     "packPrice": 1.45
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Ябълки Йонапринс кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 1.95,
-     "title": "Портокали кг",
-     "pack": "на вагу",
-     "packPrice": 1.95
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "Лимони кг",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.42,
-     "title": "VO слънчогледово олио KL 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.42
-    },
-    "sugar": {
-     "price": 0.95,
-     "title": "ЗАХИРА захар 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.95
-    },
-    "salt": {
-     "price": 0.28,
-     "title": "KLC Йодирана трапезна сол 1кг",
-     "pack": "1000 г",
-     "packPrice": 0.28
-    },
-    "tomato_paste": {
-     "price": 3.286,
-     "title": "Pomi доматено пюре Рустика с босилек700г",
-     "pack": "700 г",
-     "packPrice": 2.3
-    },
-    "peas_canned": {
-     "price": 1.691,
-     "title": "Зелен грах 680гр.Каликонс",
-     "pack": "680 г",
-     "packPrice": 1.15
-    },
-    "chicken_drumstick": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "sausages": {
-     "price": 0.798,
-     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
-     "pack": "5000 г",
-     "packPrice": 3.99
-    },
-    "boiled_sausage": {
-     "price": 3.047,
-     "title": "Сити Салам Телешки 850 г",
-     "pack": "850 г",
-     "packPrice": 2.59
-    },
-    "mackerel": {
-     "price": 3.69,
-     "title": "Primofish Замразена скумрия кг",
-     "pack": "на вагу",
-     "packPrice": 3.69
-    },
-    "canned_beans": {
-     "price": 1.671,
-     "title": "KLC Боб в чили сос 425мл/410 г",
-     "pack": "425 г",
-     "packPrice": 0.71
-    },
-    "rye_bread": {
-     "price": 1.65,
-     "title": "Ръжен хляб 600г",
-     "pack": "600 г",
-     "packPrice": 0.99
-    },
-    "oat_cookies": {
-     "price": 2.225,
-     "title": "Ежко Бежко обикновени бисквити 400г",
-     "pack": "400 г",
-     "packPrice": 0.89
-    }
-   },
-   "tmarket": {
-    "pasta": {
-     "price": 1.375,
-     "title": "Макарони EXTRA LINE спирали 400г",
-     "pack": "400 г",
-     "packPrice": 0.55
-    },
-    "flour": {
-     "price": 0.97,
-     "title": "Брашно СИМИД екстра,1кг",
-     "pack": "1000 г",
-     "packPrice": 0.97
-    },
-    "bread": {
-     "price": 1.52,
-     "title": "Хляб типов EXTRA LINE 500г",
-     "pack": "500 г",
-     "packPrice": 0.76
-    },
-    "eggs": {
-     "price": 0.306,
-     "title": "Яйца МИЗИЯ подови L10 бр",
-     "pack": "10 бр",
-     "packPrice": 3.06
-    },
-    "milk": {
-     "price": 1.29,
-     "title": "Прясно мляко MIZO 3.5% 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.29
-    },
-    "cottage": {
-     "price": 4.725,
-     "title": "Извара OLYMPUS 400гр",
-     "pack": "400 г",
-     "packPrice": 1.89
-    },
-    "cheese": {
-     "price": 12.267,
-     "title": "Кашкавал от кр. мляко ПОЛИННА 750г",
-     "pack": "750 г",
-     "packPrice": 9.2
-    },
-    "butter": {
-     "price": 12.8,
-     "title": "Краве масло САЯНА 82%, 125гр",
-     "pack": "125 г",
-     "packPrice": 1.6
-    },
-    "yogurt": {
-     "price": 1.325,
-     "title": "Кисело мляко НА ХОРОТО 2%, 400гр",
-     "pack": "400 г",
-     "packPrice": 0.53
-    },
-    "potato": {
-     "price": 0.59,
-     "title": "Картофи, България, кг ОПС",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "carrot": {
-     "price": 1.29,
-     "title": "Моркови, кг. ОПС",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "onion": {
-     "price": 0.95,
-     "title": "Кромид лук, кг.ОПС",
-     "pack": "на вагу",
-     "packPrice": 0.95
-    },
-    "cucumber": {
-     "price": 2.77,
-     "title": "Краставици кг. Гърция ОПС",
-     "pack": "на вагу",
-     "packPrice": 2.77
-    },
-    "garlic": {
-     "price": 6.13,
-     "title": "Чесън, Испания, кг.(Клас II)",
-     "pack": "на вагу",
-     "packPrice": 6.13
-    },
-    "banana": {
-     "price": 1.96,
-     "title": "Банани, Еквадор, кг.(Клас I)",
-     "pack": "на вагу",
-     "packPrice": 1.96
-    },
-    "apple": {
-     "price": 1.09,
-     "title": "Ябълки Златни кг. Полша (Клас I )",
-     "pack": "на вагу",
-     "packPrice": 1.09
-    },
-    "orange": {
-     "price": 0.99,
-     "title": "Портокали кг. ОПС Гърция",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "lemon": {
-     "price": 0.99,
-     "title": "Лимони, Турция кг.(Клас I)",
-     "pack": "на вагу",
-     "packPrice": 0.99
-    },
-    "sunflower_oil": {
-     "price": 1.59,
-     "title": "Олио ДОБРУДЖА слънчогледово, 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.59
-    },
-    "salt": {
-     "price": 0.38,
-     "title": "Сол ПЕРЛА трапезна йодирана 1кг",
-     "pack": "1000 г",
-     "packPrice": 0.38
-    },
-    "peas_canned": {
-     "price": 3.225,
-     "title": "Грах Chef is… D'AUCY млад 400г",
-     "pack": "400 г",
-     "packPrice": 1.29
-    },
-    "mackerel": {
-     "price": 9.97,
-     "title": "Скумрия без глава МАП кг",
-     "pack": "на вагу",
-     "packPrice": 9.97
-    },
-    "rye_bread": {
-     "price": 2.689,
-     "title": "Хляб ръжено пшеничен 450г",
-     "pack": "450 г",
-     "packPrice": 1.21
-    },
-    "brynza": {
-     "price": 5.35,
-     "title": "Свежо сирене РАФТИС 600г",
-     "pack": "600 г",
-     "packPrice": 3.21
-    }
-   }
-  },
   "plovdiv": {
    "lidl": {
     "rice": {
@@ -3843,7 +4675,7 @@
     },
     "potato": {
      "price": 0.49,
-     "title": "Четкани картофи в мрежа",
+     "title": "Картофи, четкани на кг",
      "pack": "на вагу",
      "packPrice": 0.49
     },
@@ -3854,10 +4686,10 @@
      "packPrice": 0.79
     },
     "onion": {
-     "price": 0.78,
+     "price": 0.65,
      "title": "Лук на кг",
      "pack": "на вагу",
-     "packPrice": 0.78
+     "packPrice": 0.65
     },
     "cabbage": {
      "price": 0.29,
@@ -3872,10 +4704,10 @@
      "packPrice": 1.69
     },
     "cucumber": {
-     "price": 2.69,
+     "price": 2.49,
      "title": "Краставици на кг",
      "pack": "на вагу",
-     "packPrice": 2.69
+     "packPrice": 2.49
     },
     "garlic": {
      "price": 5.11,
@@ -3902,10 +4734,10 @@
      "packPrice": 0.79
     },
     "lemon": {
-     "price": 1.59,
+     "price": 1.49,
      "title": "Лимони на кг",
      "pack": "на вагу",
-     "packPrice": 1.59
+     "packPrice": 1.49
     },
     "sunflower_oil": {
      "price": 1.68,
@@ -3933,7 +4765,7 @@
     },
     "mackerel": {
      "price": 4.6,
-     "title": "Скумрия, изчистена, размразена",
+     "title": "Скумрия цяла с глава",
      "pack": "на вагу",
      "packPrice": 4.6
     },
@@ -4007,7 +4839,7 @@
     },
     "chicken_thigh": {
      "price": 1.99,
-     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д Б-Я",
+     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
      "pack": "на вагу",
      "packPrice": 1.99
     },
@@ -4048,10 +4880,10 @@
      "packPrice": 2.19
     },
     "carrot": {
-     "price": 0.78,
+     "price": 0.84,
      "title": "МОРКОВИ ПРОИЗХОД БЪЛГАРИЯ ОПС",
      "pack": "на вагу",
-     "packPrice": 0.78
+     "packPrice": 0.84
     },
     "onion": {
      "price": 0.65,
@@ -4070,6 +4902,12 @@
      "title": "ДОМАТИ ЧЕРВЕНИ ПРОИЗХОД ТУРЦИЯ КЛАС I",
      "pack": "на вагу",
      "packPrice": 1.69
+    },
+    "cucumber": {
+     "price": 2.85,
+     "title": "КРАСТАВИЦИ ПРОИЗХОД ГЪРЦИЯ ОПС",
+     "pack": "на вагу",
+     "packPrice": 2.85
     },
     "garlic": {
      "price": 3.6,
@@ -4127,7 +4965,7 @@
     },
     "chicken_drumstick": {
      "price": 1.99,
-     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д Б-Я",
+     "title": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
      "pack": "на вагу",
      "packPrice": 1.99
     },
@@ -4182,10 +5020,10 @@
      "packPrice": 0.82
     },
     "bread": {
-     "price": 1.492,
-     "title": "ЛОЗ 650ГР ХЛЯБ БЯЛ НАРЯЗАН",
-     "pack": "650 г",
-     "packPrice": 0.97
+     "price": 1.52,
+     "title": "МИО 500ГР ХЛЯБ ДОБРУДЖА",
+     "pack": "500 г",
+     "packPrice": 0.76
     },
     "lentils": {
      "price": 3.45,
@@ -4206,10 +5044,10 @@
      "packPrice": 6.64
     },
     "chicken_thigh": {
-     "price": 1.79,
+     "price": 1.29,
      "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
      "pack": "на вагу",
-     "packPrice": 1.79
+     "packPrice": 1.29
     },
     "mince": {
      "price": 8.07,
@@ -4243,7 +5081,7 @@
     },
     "yogurt": {
      "price": 1.225,
-     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+     "title": "КИСЕЛО МЛЯКО 3.6% 400Г CLEVER",
      "pack": "400 г",
      "packPrice": 0.49
     },
@@ -4272,10 +5110,10 @@
      "packPrice": 0.65
     },
     "tomato": {
-     "price": 2.49,
+     "price": 1.99,
      "title": "ДОМАТИ ЧЕРВЕНИ",
      "pack": "на вагу",
-     "packPrice": 2.49
+     "packPrice": 1.99
     },
     "cucumber": {
      "price": 2.69,
@@ -4344,10 +5182,10 @@
      "packPrice": 1.45
     },
     "chicken_drumstick": {
-     "price": 1.79,
+     "price": 1.29,
      "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
      "pack": "на вагу",
-     "packPrice": 1.79
+     "packPrice": 1.29
     },
     "sausages": {
      "price": 1.598,
@@ -4400,10 +5238,10 @@
      "packPrice": 0.55
     },
     "bread": {
-     "price": 1,
-     "title": "NN Хляб бял 650 гр",
+     "price": 0.985,
+     "title": "NN Хляб Добруджа нарязан 650 гр",
      "pack": "650 г",
-     "packPrice": 0.65
+     "packPrice": 0.64
     },
     "lentils": {
      "price": 1.39,
@@ -4418,16 +5256,16 @@
      "packPrice": 3.06
     },
     "chicken_fillet": {
-     "price": 5.69,
+     "price": 3.99,
      "title": "Пилешко филе от гърди",
      "pack": "на вагу",
-     "packPrice": 5.69
+     "packPrice": 3.99
     },
     "chicken_thigh": {
-     "price": 1.99,
+     "price": 1.65,
      "title": "Пилешко бутче с част от гърба",
      "pack": "на вагу",
-     "packPrice": 1.99
+     "packPrice": 1.65
     },
     "pork": {
      "price": 3.19,
@@ -4490,22 +5328,22 @@
      "packPrice": 0.88
     },
     "cabbage": {
-     "price": 0.45,
+     "price": 0.65,
      "title": "Зеле бяло кг",
      "pack": "на вагу",
-     "packPrice": 0.45
+     "packPrice": 0.65
     },
     "tomato": {
-     "price": 2.99,
+     "price": 1.75,
      "title": "Домати кг",
      "pack": "на вагу",
-     "packPrice": 2.99
+     "packPrice": 1.75
     },
     "cucumber": {
-     "price": 3.19,
+     "price": 2.89,
      "title": "Краставици кг",
      "pack": "на вагу",
-     "packPrice": 3.19
+     "packPrice": 2.89
     },
     "garlic": {
      "price": 2.99,
@@ -4514,10 +5352,10 @@
      "packPrice": 2.99
     },
     "mushrooms": {
-     "price": 3.58,
+     "price": 4.6,
      "title": "Гъби печурка кг",
      "pack": "на вагу",
-     "packPrice": 3.58
+     "packPrice": 4.6
     },
     "banana": {
      "price": 1.45,
@@ -4532,10 +5370,10 @@
      "packPrice": 0.79
     },
     "orange": {
-     "price": 1.95,
+     "price": 1.19,
      "title": "Портокали кг",
      "pack": "на вагу",
-     "packPrice": 1.95
+     "packPrice": 1.19
     },
     "lemon": {
      "price": 0.89,
@@ -4574,10 +5412,10 @@
      "packPrice": 1.15
     },
     "chicken_drumstick": {
-     "price": 1.99,
+     "price": 1.65,
      "title": "Пилешко бутче с част от гърба",
      "pack": "на вагу",
-     "packPrice": 1.99
+     "packPrice": 1.65
     },
     "sausages": {
      "price": 0.798,
@@ -4592,10 +5430,10 @@
      "packPrice": 2.39
     },
     "mackerel": {
-     "price": 3.69,
-     "title": "Primofish Замразена скумрия кг",
+     "price": 2.99,
+     "title": "Vedenemo Скумрия 100-125, кг",
      "pack": "на вагу",
-     "packPrice": 3.69
+     "packPrice": 2.99
     },
     "canned_beans": {
      "price": 1.671,
@@ -4640,12 +5478,6 @@
      "title": "Хляб Добруджа EXTRA LINE 650г",
      "pack": "650 г",
      "packPrice": 0.76
-    },
-    "chicken_fillet": {
-     "price": 11.24,
-     "title": "Пил.филе ROSO охл. тар.кг",
-     "pack": "на вагу",
-     "packPrice": 11.24
     },
     "eggs": {
      "price": 0.28,
@@ -4777,862 +5609,6 @@
      "price": 4.684,
      "title": "Бисквити РОДЕН КРАЙ обикновени 190г",
      "pack": "190 г",
-     "packPrice": 0.89
-    }
-   }
-  },
-  "ruse": {
-   "lidl": {
-    "rice": {
-     "price": 1.53,
-     "title": "Krina Български ориз, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "lentils": {
-     "price": 2.04,
-     "title": "Krina Леща, 1кг-опаковка",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "beans": {
-     "price": 2.3,
-     "title": "Krina Боб трапезен, 1кг-плик",
-     "pack": "1000 г",
-     "packPrice": 2.3
-    },
-    "chicken_fillet": {
-     "price": 2.645,
-     "title": "Пилешко филе около 2кг",
-     "pack": "2000 г",
-     "packPrice": 5.29
-    },
-    "chicken_thigh": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "pork": {
-     "price": 2.55,
-     "title": "Свинска плешка без кост",
-     "pack": "на вагу",
-     "packPrice": 2.55
-    },
-    "eggs": {
-     "price": 0.295,
-     "title": "Яйца 10 бр. L от под отгл селен",
-     "pack": "10 бр",
-     "packPrice": 2.95
-    },
-    "milk": {
-     "price": 1.35,
-     "title": "Bozhentsi Прясно мляко 3,6%, 1л",
-     "pack": "1000 мл",
-     "packPrice": 1.35
-    },
-    "cottage": {
-     "price": 1.53,
-     "title": "Извара 4,2% ",
-     "pack": "на вагу",
-     "packPrice": 1.53
-    },
-    "butter": {
-     "price": 14.8,
-     "title": "Lurpak Датско масло без сол 200 гр.",
-     "pack": "200 г",
-     "packPrice": 2.96
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Картофи, четкани на кг",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.79,
-     "title": "Моркови  в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "onion": {
-     "price": 0.78,
-     "title": "Лук на кг",
-     "pack": "на вагу",
-     "packPrice": 0.78
-    },
-    "cabbage": {
-     "price": 0.29,
-     "title": "Зеле на кг",
-     "pack": "на вагу",
-     "packPrice": 0.29
-    },
-    "tomato": {
-     "price": 1.79,
-     "title": "Домати на клонка на кг",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "Краставици на кг",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.11,
-     "title": "Чесън на кг",
-     "pack": "на вагу",
-     "packPrice": 5.11
-    },
-    "banana": {
-     "price": 1.25,
-     "title": "Банани на кг",
-     "pack": "на вагу",
-     "packPrice": 1.25
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Червени ябълки в мрежа",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 0.79,
-     "title": "Портокали на кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "lemon": {
-     "price": 1.59,
-     "title": "Лимони на кг",
-     "pack": "на вагу",
-     "packPrice": 1.59
-    },
-    "sunflower_oil": {
-     "price": 1.68,
-     "title": "Слънчогледово олио 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.68
-    },
-    "peas_canned": {
-     "price": 2.259,
-     "title": "Грах фин, консерва 425мл (OHT 280g)",
-     "pack": "425 г",
-     "packPrice": 0.96
-    },
-    "chicken_drumstick": {
-     "price": 1.69,
-     "title": "Прясно пилешко бутче XXL",
-     "pack": "на вагу",
-     "packPrice": 1.69
-    },
-    "boiled_sausage": {
-     "price": 2.76,
-     "title": "Sredets Лионски салам XXL SK1",
-     "pack": "на вагу",
-     "packPrice": 2.76
-    },
-    "mackerel": {
-     "price": 4.6,
-     "title": "Скумрия, изчистена, размразена",
-     "pack": "на вагу",
-     "packPrice": 4.6
-    },
-    "canned_beans": {
-     "price": 3.176,
-     "title": "Червен боб кидни (ОНТ 255 г)",
-     "pack": "255 г",
-     "packPrice": 0.81
-    },
-    "rye_bread": {
-     "price": 1.583,
-     "title": "Хляб Ръчен пълнозърнест 600 гр.",
-     "pack": "600 г",
-     "packPrice": 0.95
-    },
-    "brynza": {
-     "price": 8.557,
-     "title": "Sayana Краве сирене ЗНП, 700г",
-     "pack": "700 г",
-     "packPrice": 5.99
-    },
-    "oat_cookies": {
-     "price": 5.6,
-     "title": "Detstvo moe Детски бисквити, 200гр.",
-     "pack": "200 г",
-     "packPrice": 1.12
-    }
-   },
-   "cba": {
-    "rice": {
-     "price": 2.04,
-     "title": "ОРИЗ БЪЛГАРСКИ БИСЕРЕН ВКУСНО 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "pasta": {
-     "price": 1.65,
-     "title": "ФИДЕ АКЦЕНТ НАЧУПЕНО 400ГР",
-     "pack": "400 г",
-     "packPrice": 0.66
-    },
-    "flour": {
-     "price": 0.79,
-     "title": "БРАШНО МЕЛКО ТИП 500 1КГ",
-     "pack": "1000 г",
-     "packPrice": 0.79
-    },
-    "bread": {
-     "price": 1.246,
-     "title": "ХЛЯБ АКЦЕНТ ДОБРУДЖА НАРЯЗАН 650ГР",
-     "pack": "650 г",
-     "packPrice": 0.81
-    },
-    "lentils": {
-     "price": 2.79,
-     "title": "ЛЕЩА БЪЛГАРСКА КРИНА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.79
-    },
-    "beans": {
-     "price": 2.99,
-     "title": "БОБ КЛАСИК НАТУРА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 2.99
-    },
-    "chicken_fillet": {
-     "price": 4.99,
-     "title": "ФИЛЕ ПИЛЕШКО КРЕХКО ЗА ПЕЧЕНЕ",
-     "pack": "на вагу",
-     "packPrice": 4.99
-    },
-    "chicken_thigh": {
-     "price": 2.69,
-     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "pork": {
-     "price": 5.08,
-     "title": "БУТ СВИНСКИ БЕЗ КОСТ ОХЛАДЕН",
-     "pack": "на вагу",
-     "packPrice": 5.08
-    },
-    "eggs": {
-     "price": 0.283,
-     "title": "ЯЙЦА КОКОШИ АКВИЛОН РАЗМЕР М 6БР",
-     "pack": "6 бр",
-     "packPrice": 1.7
-    },
-    "milk": {
-     "price": 1.39,
-     "title": "ПРЯСНО МЛЯКО БАЛКАН 3% 1Л БУТИЛКА",
-     "pack": "1000 мл",
-     "packPrice": 1.39
-    },
-    "cottage": {
-     "price": 4.09,
-     "title": "ИЗВАРА МАДЖАРОВ НАСИПНА",
-     "pack": "на вагу",
-     "packPrice": 4.09
-    },
-    "cheese": {
-     "price": 9.983,
-     "title": "КАШКАВАЛ КРАВЕ САКАРЕЛА КРЪГЛА ПИТА 600ГР ВАКУУМ",
-     "pack": "600 г",
-     "packPrice": 5.99
-    },
-    "butter": {
-     "price": 8.95,
-     "title": "МАСЛО КРАВЕ БЕЛИИСА 200ГР",
-     "pack": "200 г",
-     "packPrice": 1.79
-    },
-    "potato": {
-     "price": 1.1,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 1.1
-    },
-    "carrot": {
-     "price": 1.49,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 1.49
-    },
-    "onion": {
-     "price": 1.15,
-     "title": "ЛУК КАБА",
-     "pack": "на вагу",
-     "packPrice": 1.15
-    },
-    "cabbage": {
-     "price": 1.09,
-     "title": "ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 1.09
-    },
-    "tomato": {
-     "price": 3.05,
-     "title": "ДОМАТИ",
-     "pack": "на вагу",
-     "packPrice": 3.05
-    },
-    "cucumber": {
-     "price": 4.35,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 4.35
-    },
-    "garlic": {
-     "price": 4.65,
-     "title": "ЧЕСЪН",
-     "pack": "на вагу",
-     "packPrice": 4.65
-    },
-    "mushrooms": {
-     "price": 5.25,
-     "title": "ГЪБИ ПЕЧУРКА БЯЛА КГ",
-     "pack": "на вагу",
-     "packPrice": 5.25
-    },
-    "banana": {
-     "price": 2.1,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 2.1
-    },
-    "apple": {
-     "price": 1.49,
-     "title": "ЯБЪЛКИ ШАРЕНИ",
-     "pack": "на вагу",
-     "packPrice": 1.49
-    },
-    "orange": {
-     "price": 2.29,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 2.29
-    },
-    "lemon": {
-     "price": 2.05,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 2.05
-    },
-    "sunflower_oil": {
-     "price": 2.09,
-     "title": "ОЛИО СЛЪНЧОГЛЕДОВО АКЦЕНТ 1Л",
-     "pack": "1000 мл",
-     "packPrice": 2.09
-    },
-    "sugar": {
-     "price": 1.04,
-     "title": "ЗАХАР РОЯЛ 1КГ",
-     "pack": "1000 г",
-     "packPrice": 1.04
-    },
-    "salt": {
-     "price": 0.43,
-     "title": "СОЛ ТРАПЕЗНА ПЕРЛА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 0.43
-    },
-    "peas_canned": {
-     "price": 1.725,
-     "title": "ГРАХ ЗЕЛЕН ФАМИЛЕКС 400ГР",
-     "pack": "400 г",
-     "packPrice": 0.69
-    },
-    "chicken_drumstick": {
-     "price": 2.69,
-     "title": "БУТЧЕТА ПИЛЕШКИ АМЕТА ОХЛАДЕНИ ТАРЕЛКА",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "sausages": {
-     "price": 2.49,
-     "title": "КРЕНВИРШИ СВИНСКИ ЛАКОМ ДОЛ ВАКУУМ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "mackerel": {
-     "price": 8.6,
-     "title": "СКУМРИЯ ЗАМРАЗЕНА 3/5 АКЦЕНТ ПАКЕТ",
-     "pack": "на вагу",
-     "packPrice": 8.6
-    },
-    "canned_beans": {
-     "price": 2.328,
-     "title": "БОБ МАСЛЕН БЯЛ ШАРЕНО КОТЛЕ 580ГР",
-     "pack": "580 г",
-     "packPrice": 1.35
-    },
-    "rye_bread": {
-     "price": 1.98,
-     "title": "ХЛЯБ РЪЖЕНО-ПШЕНИЧЕН СТРАЖИЦА 500ГР",
-     "pack": "500 г",
-     "packPrice": 0.99
-    },
-    "brynza": {
-     "price": 8.113,
-     "title": "СИРЕНЕ КРАВЕ ДОМАШНО ЕЛИТ 800ГР КУТИЯ",
-     "pack": "800 г",
-     "packPrice": 6.49
-    },
-    "oat_cookies": {
-     "price": 4.167,
-     "title": "БИСКВИТИ ВИНЧИНИ ОБИКНОВЕНИ 300ГР",
-     "pack": "300 г",
-     "packPrice": 1.25
-    }
-   },
-   "billa": {
-    "rice": {
-     "price": 2.38,
-     "title": "1КГ ОРИЗ БИСЕРЕН NATURA",
-     "pack": "1000 г",
-     "packPrice": 2.38
-    },
-    "pasta": {
-     "price": 1.22,
-     "title": "500ГР  СПАГЕТИ CLEVER",
-     "pack": "500 г",
-     "packPrice": 0.61
-    },
-    "flour": {
-     "price": 0.82,
-     "title": "1КГ БЯЛО БРАШНО ЕКСТРА СИМИД",
-     "pack": "1000 г",
-     "packPrice": 0.82
-    },
-    "bread": {
-     "price": 1.323,
-     "title": "ДОБ 650ГР ХЛЯБ БАЛИК ТИП ДОБРУДЖА",
-     "pack": "650 г",
-     "packPrice": 0.86
-    },
-    "lentils": {
-     "price": 3.45,
-     "title": "1КГ ЛЕЩА БЪЛГАР.ИМАЛО ЕДНО ВРЕМЕ KRINA",
-     "pack": "1000 г",
-     "packPrice": 3.45
-    },
-    "beans": {
-     "price": 2.04,
-     "title": "1КГ БОБ ТРАДИЦИОНЕН BORKONI",
-     "pack": "1000 г",
-     "packPrice": 2.04
-    },
-    "chicken_fillet": {
-     "price": 7.69,
-     "title": "LA PROVINCIA ПРЯСНО ФИЛЕ ОТ ПИЛЕ",
-     "pack": "на вагу",
-     "packPrice": 7.69
-    },
-    "chicken_thigh": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "pork": {
-     "price": 4.98,
-     "title": "177 MAP СВИНСКО МЕСО ЗА ГОТВЕНЕ",
-     "pack": "на вагу",
-     "packPrice": 4.98
-    },
-    "milk": {
-     "price": 1.29,
-     "title": "ПРЯСНО МЛЯКО 3% 1Л САЯНА",
-     "pack": "1000 мл",
-     "packPrice": 1.29
-    },
-    "cheese": {
-     "price": 7.15,
-     "title": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО CLEVER ЗА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 7.15
-    },
-    "butter": {
-     "price": 6.76,
-     "title": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
-     "pack": "250 г",
-     "packPrice": 1.69
-    },
-    "yogurt": {
-     "price": 1.225,
-     "title": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
-     "pack": "400 г",
-     "packPrice": 0.49
-    },
-    "potato": {
-     "price": 0.65,
-     "title": "КАРТОФИ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "МОРКОВИ",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.69,
-     "title": "КРОМИД ЛУК",
-     "pack": "на вагу",
-     "packPrice": 0.69
-    },
-    "cabbage": {
-     "price": 0.65,
-     "title": "БЯЛО ЗЕЛЕ",
-     "pack": "на вагу",
-     "packPrice": 0.65
-    },
-    "tomato": {
-     "price": 2.49,
-     "title": "ДОМАТИ ЧЕРВЕНИ",
-     "pack": "на вагу",
-     "packPrice": 2.49
-    },
-    "cucumber": {
-     "price": 2.69,
-     "title": "КРАСТАВИЦИ",
-     "pack": "на вагу",
-     "packPrice": 2.69
-    },
-    "garlic": {
-     "price": 5.99,
-     "title": "ЧЕСЪН СУХ КГ",
-     "pack": "на вагу",
-     "packPrice": 5.99
-    },
-    "banana": {
-     "price": 1.39,
-     "title": "БАНАНИ",
-     "pack": "на вагу",
-     "packPrice": 1.39
-    },
-    "apple": {
-     "price": 1.29,
-     "title": "ЯБЪЛКИ ГРЕНИ СМИТ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "orange": {
-     "price": 1.29,
-     "title": "ПОРТОКАЛИ",
-     "pack": "на вагу",
-     "packPrice": 1.29
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "ЛИМОНИ",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.64,
-     "title": "1Л ЗЛАТНО ДОБРУДЖАНСКО ОЛИО",
-     "pack": "1000 мл",
-     "packPrice": 1.64
-    },
-    "sugar": {
-     "price": 0.86,
-     "title": "1КГ ЗАХАР IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.86
-    },
-    "salt": {
-     "price": 0.33,
-     "title": "1КГ СОЛ ТРАПЕЗНА IZZI",
-     "pack": "1000 г",
-     "packPrice": 0.33
-    },
-    "tomato_paste": {
-     "price": 1.64,
-     "title": "500МЛ ДОМАТЕНО ПЮРЕ 7% PHILICON",
-     "pack": "500 г",
-     "packPrice": 0.82
-    },
-    "peas_canned": {
-     "price": 2.132,
-     "title": "680Г ГРАХ БУРКАН ОБИЧАМ",
-     "pack": "680 г",
-     "packPrice": 1.45
-    },
-    "chicken_drumstick": {
-     "price": 1.79,
-     "title": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-     "pack": "на вагу",
-     "packPrice": 1.79
-    },
-    "sausages": {
-     "price": 1.598,
-     "title": "БЕЛ КРЕНВИРШИ ЛЕКИ /2Х2,5КГ",
-     "pack": "5000 г",
-     "packPrice": 7.99
-    },
-    "boiled_sausage": {
-     "price": 1.344,
-     "title": "САЛАМ КАМЧИЯ ЖИТНИЦА 5.200КГ",
-     "pack": "5200 г",
-     "packPrice": 6.99
-    },
-    "canned_beans": {
-     "price": 2.204,
-     "title": "540Г БЯЛ БОБ CHEF IS",
-     "pack": "540 г",
-     "packPrice": 1.19
-    },
-    "brynza": {
-     "price": 4.79,
-     "title": "КРАВЕ СИРЕНЕ ТРАКИЙКА ЗА 1КГ",
-     "pack": "1000 г",
-     "packPrice": 4.79
-    },
-    "oat_cookies": {
-     "price": 3,
-     "title": "120ГР ОБИКНОВЕНИ БИСКВИТИ CLEVER",
-     "pack": "120 г",
-     "packPrice": 0.36
-    }
-   },
-   "kaufland": {
-    "rice": {
-     "price": 1.53,
-     "title": "KLC.кръглозърнест.ориз.1кг",
-     "pack": "1000 г",
-     "packPrice": 1.53
-    },
-    "pasta": {
-     "price": 0.78,
-     "title": "KLC Фусили от мека пшеница 500г",
-     "pack": "500 г",
-     "packPrice": 0.39
-    },
-    "flour": {
-     "price": 0.55,
-     "title": "Брей! Пшенично брашно тип 500 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.55
-    },
-    "bread": {
-     "price": 0.985,
-     "title": "NN Хляб Добруджа нарязан 650 г",
-     "pack": "650 г",
-     "packPrice": 0.64
-    },
-    "lentils": {
-     "price": 1.39,
-     "title": "Happy Agro Селска леща 1кг",
-     "pack": "1000 г",
-     "packPrice": 1.39
-    },
-    "beans": {
-     "price": 3.06,
-     "title": "Natura боб класик 1кг",
-     "pack": "1000 г",
-     "packPrice": 3.06
-    },
-    "chicken_fillet": {
-     "price": 5.69,
-     "title": "Пилешко филе от гърди",
-     "pack": "на вагу",
-     "packPrice": 5.69
-    },
-    "chicken_thigh": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "pork": {
-     "price": 3.69,
-     "title": "Свински бут без кост",
-     "pack": "на вагу",
-     "packPrice": 3.69
-    },
-    "eggs": {
-     "price": 0.272,
-     "title": "Мизия Кокоши яйца размер L 6 бр - подово",
-     "pack": "6 бр",
-     "packPrice": 1.63
-    },
-    "milk": {
-     "price": 1.22,
-     "title": "NN KLC Прясно мляко 3% 1л бутилка",
-     "pack": "1000 мл",
-     "packPrice": 1.22
-    },
-    "cottage": {
-     "price": 2.76,
-     "title": "Мое Твое Наше Извара 500г",
-     "pack": "500 г",
-     "packPrice": 1.38
-    },
-    "cheese": {
-     "price": 10.213,
-     "title": "KLC.Кашкавал.натурален 45% 750г",
-     "pack": "750 г",
-     "packPrice": 7.66
-    },
-    "butter": {
-     "price": 5.8,
-     "title": "KLC Масло 82% 250гр.",
-     "pack": "250 г",
-     "packPrice": 1.45
-    },
-    "yogurt": {
-     "price": 1.125,
-     "title": "Саяна Кисело мляко 2% 400г",
-     "pack": "400 г",
-     "packPrice": 0.45
-    },
-    "potato": {
-     "price": 0.49,
-     "title": "Картофи четкани кг",
-     "pack": "на вагу",
-     "packPrice": 0.49
-    },
-    "carrot": {
-     "price": 0.59,
-     "title": "Моркови кг",
-     "pack": "на вагу",
-     "packPrice": 0.59
-    },
-    "onion": {
-     "price": 0.88,
-     "title": "Лук жълт кг",
-     "pack": "на вагу",
-     "packPrice": 0.88
-    },
-    "cabbage": {
-     "price": 0.45,
-     "title": "Зеле бяло кг",
-     "pack": "на вагу",
-     "packPrice": 0.45
-    },
-    "tomato": {
-     "price": 3.29,
-     "title": "Домати на клонка кг",
-     "pack": "на вагу",
-     "packPrice": 3.29
-    },
-    "cucumber": {
-     "price": 3.19,
-     "title": "Краставици кг",
-     "pack": "на вагу",
-     "packPrice": 3.19
-    },
-    "mushrooms": {
-     "price": 3.58,
-     "title": "Гъби печурка кг",
-     "pack": "на вагу",
-     "packPrice": 3.58
-    },
-    "banana": {
-     "price": 1.45,
-     "title": "Банани кг",
-     "pack": "на вагу",
-     "packPrice": 1.45
-    },
-    "apple": {
-     "price": 0.79,
-     "title": "Ябълки Йонапринс кг",
-     "pack": "на вагу",
-     "packPrice": 0.79
-    },
-    "orange": {
-     "price": 1.95,
-     "title": "Портокали кг",
-     "pack": "на вагу",
-     "packPrice": 1.95
-    },
-    "lemon": {
-     "price": 0.89,
-     "title": "Лимони кг",
-     "pack": "на вагу",
-     "packPrice": 0.89
-    },
-    "sunflower_oil": {
-     "price": 1.42,
-     "title": "VO слънчогледово олио KL 1 л",
-     "pack": "1000 мл",
-     "packPrice": 1.42
-    },
-    "sugar": {
-     "price": 0.95,
-     "title": "ЗАХИРА захар 1 кг",
-     "pack": "1000 г",
-     "packPrice": 0.95
-    },
-    "salt": {
-     "price": 0.28,
-     "title": "KLC Йодирана трапезна сол 1кг",
-     "pack": "1000 г",
-     "packPrice": 0.28
-    },
-    "tomato_paste": {
-     "price": 3.286,
-     "title": "Pomi доматено пюре Рустика с босилек700г",
-     "pack": "700 г",
-     "packPrice": 2.3
-    },
-    "peas_canned": {
-     "price": 1.691,
-     "title": "Зелен грах 680гр.Каликонс",
-     "pack": "680 г",
-     "packPrice": 1.15
-    },
-    "chicken_drumstick": {
-     "price": 1.99,
-     "title": "Пилешко бутче с част от гърба",
-     "pack": "на вагу",
-     "packPrice": 1.99
-    },
-    "sausages": {
-     "price": 0.798,
-     "title": "Народен Кренвирш /~5 кг плик/ 1 кг",
-     "pack": "5000 г",
-     "packPrice": 3.99
-    },
-    "boiled_sausage": {
-     "price": 3.414,
-     "title": "Крали Марко Салам Телешки 700 г",
-     "pack": "700 г",
-     "packPrice": 2.39
-    },
-    "mackerel": {
-     "price": 3.69,
-     "title": "Primofish Замразена скумрия кг",
-     "pack": "на вагу",
-     "packPrice": 3.69
-    },
-    "canned_beans": {
-     "price": 1.671,
-     "title": "KLC Боб в чили сос 425мл/410 г",
-     "pack": "425 г",
-     "packPrice": 0.71
-    },
-    "rye_bread": {
-     "price": 1.65,
-     "title": "Ръжен хляб 600г",
-     "pack": "600 г",
-     "packPrice": 0.99
-    },
-    "brynza": {
-     "price": 6.15,
-     "title": "Рафтис Свежо сирене от краве мляко 600г",
-     "pack": "600 г",
-     "packPrice": 3.69
-    },
-    "oat_cookies": {
-     "price": 2.225,
-     "title": "Ежко Бежко обикновени бисквити 400г",
-     "pack": "400 г",
      "packPrice": 0.89
     }
    }
