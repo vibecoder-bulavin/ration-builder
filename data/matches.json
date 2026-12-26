@@ -1,7 +1,1055 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "matches": {
   "kiev": {
+   "novus": {
+    "rice": {
+     "price": 34.99,
+     "title": "Рис круглозернистий",
+     "pack": "на вагу",
+     "packPrice": 34.99
+    },
+    "buckwheat": {
+     "price": 72.99,
+     "title": "Крупа гречана ваг",
+     "pack": "на вагу",
+     "packPrice": 72.99
+    },
+    "millet": {
+     "price": 50.99,
+     "title": "Крупа пшоно Marka Promo 1кг",
+     "pack": "1000 г",
+     "packPrice": 50.99
+    },
+    "oats": {
+     "price": 46.98,
+     "title": "Пластівці вівсяні Marka Promo швидкого приготування 500г",
+     "pack": "500 г",
+     "packPrice": 23.49
+    },
+    "pasta": {
+     "price": 33.89,
+     "title": "Макаронні вироби Marka Promo спіраль 1кг",
+     "pack": "1000 г",
+     "packPrice": 33.89
+    },
+    "flour": {
+     "price": 19.99,
+     "title": "Борошно пшеничне 1 гатунку",
+     "pack": "на вагу",
+     "packPrice": 19.99
+    },
+    "lentils": {
+     "price": 133.98,
+     "title": "Сочевиця Legurme червона ціла 500г",
+     "pack": "500 г",
+     "packPrice": 66.99
+    },
+    "bread": {
+     "price": 63.76,
+     "title": "Батон Marka Promo Класичний 450г",
+     "pack": "450 г",
+     "packPrice": 28.69
+    },
+    "beans": {
+     "price": 103.1,
+     "title": "Квасоля Rio Делікатесна біла 480г",
+     "pack": "480 г",
+     "packPrice": 49.49
+    },
+    "chicken_fillet": {
+     "price": 229,
+     "title": "Філе куряче охолоджене",
+     "pack": "на вагу",
+     "packPrice": 229
+    },
+    "chicken_thigh": {
+     "price": 219,
+     "title": "Стегно куряче Соковите охолоджене",
+     "pack": "на вагу",
+     "packPrice": 219
+    },
+    "pork": {
+     "price": 239,
+     "title": "Лопатка свиняча на кістці охолоджена",
+     "pack": "на вагу",
+     "packPrice": 239
+    },
+    "chicken_liver": {
+     "price": 104,
+     "title": "Печінка куряча охолоджена",
+     "pack": "на вагу",
+     "packPrice": 104
+    },
+    "hake": {
+     "price": 269,
+     "title": "Хек філе зі шкірою свіжоморожений",
+     "pack": "на вагу",
+     "packPrice": 269
+    },
+    "herring": {
+     "price": 219,
+     "title": "Оселедець Norven нерозібраний заморожений",
+     "pack": "на вагу",
+     "packPrice": 219
+    },
+    "eggs": {
+     "price": 5.3,
+     "title": "Яйця курячі Від Доброї Курки Київська 10 С2 10шт",
+     "pack": "10 шт",
+     "packPrice": 52.99
+    },
+    "milk": {
+     "price": 50.33,
+     "title": "Молоко Бурьонка ультрапастеризоване 2,5% 1,5л",
+     "pack": "1500 мл",
+     "packPrice": 75.49
+    },
+    "kefir": {
+     "price": 51.1,
+     "title": "Кефір 2,5% 900г",
+     "pack": "900 мл",
+     "packPrice": 45.99
+    },
+    "cottage": {
+     "price": 242.39,
+     "title": "Сир кисломолочний Novus 5% 330г",
+     "pack": "330 г",
+     "packPrice": 79.99
+    },
+    "sour_cream": {
+     "price": 146.63,
+     "title": "Сметана Novus 15% 300г",
+     "pack": "300 г",
+     "packPrice": 43.99
+    },
+    "cheese": {
+     "price": 459,
+     "title": "Сир Новгород-Сіверський Лагідний твердий 45%",
+     "pack": "на вагу",
+     "packPrice": 459
+    },
+    "butter": {
+     "price": 388.83,
+     "title": "Масло Гармонія Екстра солодковершкове 82,5% 180г",
+     "pack": "180 г",
+     "packPrice": 69.99
+    },
+    "yogurt": {
+     "price": 188.85,
+     "title": "Йогурт На Здоров'я Skyr по-ісландськи натуральний 0,7% 270г",
+     "pack": "270 г",
+     "packPrice": 50.99
+    },
+    "potato": {
+     "price": 16.99,
+     "title": "Картопля біла",
+     "pack": "на вагу",
+     "packPrice": 16.99
+    },
+    "carrot": {
+     "price": 25.99,
+     "title": "Морква",
+     "pack": "на вагу",
+     "packPrice": 25.99
+    },
+    "onion": {
+     "price": 28.99,
+     "title": "Цибуля",
+     "pack": "на вагу",
+     "packPrice": 28.99
+    },
+    "cabbage": {
+     "price": 23.99,
+     "title": "Капуста",
+     "pack": "на вагу",
+     "packPrice": 23.99
+    },
+    "tomato": {
+     "price": 76.46,
+     "title": "Томати Грінвіль солені червоні 850г",
+     "pack": "850 г",
+     "packPrice": 64.99
+    },
+    "beet": {
+     "price": 10.29,
+     "title": "Буряк молодий",
+     "pack": "на вагу",
+     "packPrice": 10.29
+    },
+    "cucumber": {
+     "price": 127.84,
+     "title": "Огірки Дари Ланів 970г",
+     "pack": "970 г",
+     "packPrice": 124
+    },
+    "pepper": {
+     "price": 229.86,
+     "title": "Перець Верес солодкий 435г",
+     "pack": "435 г",
+     "packPrice": 99.99
+    },
+    "zucchini": {
+     "price": 129,
+     "title": "Кабачки барбекю",
+     "pack": "на вагу",
+     "packPrice": 129
+    },
+    "garlic": {
+     "price": 159,
+     "title": "Часник",
+     "pack": "на вагу",
+     "packPrice": 159
+    },
+    "dill": {
+     "price": 449.9,
+     "title": "Кріп та петрушка пучок 100г",
+     "pack": "100 г",
+     "packPrice": 44.99
+    },
+    "mushrooms": {
+     "price": 169,
+     "title": "Печериці",
+     "pack": "на вагу",
+     "packPrice": 169
+    },
+    "sauerkraut": {
+     "price": 143.33,
+     "title": "Капуста Marka Promo квашена 900г",
+     "pack": "900 г",
+     "packPrice": 129
+    },
+    "apple": {
+     "price": 21.99,
+     "title": "Яблуко Україна 60-70",
+     "pack": "на вагу",
+     "packPrice": 21.99
+    },
+    "orange": {
+     "price": 69.99,
+     "title": "Апельсин дрібний",
+     "pack": "на вагу",
+     "packPrice": 69.99
+    },
+    "lemon": {
+     "price": 84.99,
+     "title": "Лимон Майер",
+     "pack": "на вагу",
+     "packPrice": 84.99
+    },
+    "sunflower_oil": {
+     "price": 87.99,
+     "title": "Олія соняшникова Королівський Смак рафінована 1л",
+     "pack": "1000 мл",
+     "packPrice": 87.99
+    },
+    "salt": {
+     "price": 19.99,
+     "title": "Сіль Наш Агро Млин кухонна екстра 1кг",
+     "pack": "1000 г",
+     "packPrice": 19.99
+    },
+    "sugar": {
+     "price": 31.49,
+     "title": "Цукор Marka Promo білий кристалічний 1кг",
+     "pack": "1000 г",
+     "packPrice": 31.49
+    },
+    "honey": {
+     "price": 399.96,
+     "title": "Мед Novus липовий натуральний 250г",
+     "pack": "250 г",
+     "packPrice": 99.99
+    },
+    "tomato_paste": {
+     "price": 161.06,
+     "title": "Паста томатна Маленький Кухар 180г",
+     "pack": "180 г",
+     "packPrice": 28.99
+    },
+    "peas_canned": {
+     "price": 65.99,
+     "title": "Горошок зелений с/м ваг (Вир)",
+     "pack": "на вагу",
+     "packPrice": 65.99
+    },
+    "corn_canned": {
+     "price": 94.09,
+     "title": "Кукурудза Tip Top цукрова 425мл",
+     "pack": "425 г",
+     "packPrice": 39.99
+    },
+    "walnuts": {
+     "price": 499,
+     "title": "Волоський горіх чищений",
+     "pack": "на вагу",
+     "packPrice": 499
+    },
+    "chicken_drumstick": {
+     "price": 109,
+     "title": "Гомілка курчати-бройлера охолоджена",
+     "pack": "на вагу",
+     "packPrice": 109
+    },
+    "sausages": {
+     "price": 119,
+     "title": "Сосиски Ятрань Апетитні варені перший сорт",
+     "pack": "на вагу",
+     "packPrice": 119
+    },
+    "boiled_sausage": {
+     "price": 109,
+     "title": "Ковбаса Ятрань Вечірня варена другий сорт",
+     "pack": "на вагу",
+     "packPrice": 109
+    },
+    "mackerel": {
+     "price": 389,
+     "title": "Скумбрія свіжоморожена",
+     "pack": "на вагу",
+     "packPrice": 389
+    },
+    "pollock": {
+     "price": 219,
+     "title": "Минтай тушка свіжоморожений",
+     "pack": "на вагу",
+     "packPrice": 219
+    },
+    "canned_sardines": {
+     "price": 279.12,
+     "title": "Сардини Marka Promo натуральні з додаванням олії 240г",
+     "pack": "240 г",
+     "packPrice": 66.99
+    },
+    "crab_sticks": {
+     "price": 171.96,
+     "title": "Крабові палички Vici Продукт із сурімі заморожені 250г",
+     "pack": "250 г",
+     "packPrice": 42.99
+    },
+    "dumplings_potato": {
+     "price": 69.99,
+     "title": "Вареники EkoSmac з картоплею по-селянськи",
+     "pack": "на вагу",
+     "packPrice": 69.99
+    },
+    "barley": {
+     "price": 24.99,
+     "title": "Крупа перлова Marka Promo 1кг",
+     "pack": "1000 г",
+     "packPrice": 24.99
+    },
+    "pelmeni": {
+     "price": 93.74,
+     "title": "Пельмені Полісся Богатирські 800г",
+     "pack": "800 г",
+     "packPrice": 74.99
+    },
+    "semolina": {
+     "price": 28.74,
+     "title": "Крупа манна Marka Promo 800г",
+     "pack": "800 г",
+     "packPrice": 22.99
+    },
+    "corn_grits": {
+     "price": 24.99,
+     "title": "Крупа кукурудзяна Marka Promo 800г",
+     "pack": "800 г",
+     "packPrice": 19.99
+    },
+    "bulgur": {
+     "price": 76.66,
+     "title": "Булгур пшеничний Novus 900г",
+     "pack": "900 г",
+     "packPrice": 68.99
+    },
+    "split_peas": {
+     "price": 17.99,
+     "title": "Горох колотий",
+     "pack": "на вагу",
+     "packPrice": 17.99
+    },
+    "canned_beans": {
+     "price": 93.98,
+     "title": "Квасоля Novus Ніжна в білому соусі 500г",
+     "pack": "500 г",
+     "packPrice": 46.99
+    },
+    "chickpeas": {
+     "price": 99.98,
+     "title": "Нут Victoria 400г",
+     "pack": "400 г",
+     "packPrice": 39.99
+    },
+    "rye_bread": {
+     "price": 76.22,
+     "title": "Хліб Цар Хліб Житній Ризький половинка нарізаний 400г",
+     "pack": "400 г",
+     "packPrice": 30.49
+    },
+    "lavash": {
+     "price": 114.95,
+     "title": "Лаваш Novus Вірменський 200г",
+     "pack": "200 г",
+     "packPrice": 22.99
+    },
+    "ryazhenka": {
+     "price": 94.11,
+     "title": "Ряжанка Селянська 4% 850г",
+     "pack": "850 г",
+     "packPrice": 79.99
+    },
+    "brynza": {
+     "price": 496.3,
+     "title": "Бринза по-шопськи 270г",
+     "pack": "270 г",
+     "packPrice": 134
+    },
+    "mayonnaise": {
+     "price": 49.97,
+     "title": "Майонез Королівський смак Чудовий 50% 300г",
+     "pack": "300 г",
+     "packPrice": 14.99
+    },
+    "pickles": {
+     "price": 116.65,
+     "title": "Огірки Батальйон Смаку мариновані 540мл",
+     "pack": "540 г",
+     "packPrice": 62.99
+    },
+    "cauliflower": {
+     "price": 109,
+     "title": "Капуста цвітна графіті",
+     "pack": "на вагу",
+     "packPrice": 109
+    },
+    "broccoli": {
+     "price": 249.97,
+     "title": "Капуста броколі Vici заморожена 400г",
+     "pack": "400 г",
+     "packPrice": 99.99
+    },
+    "pumpkin": {
+     "price": 29.99,
+     "title": "Гарбуз Ромашка",
+     "pack": "на вагу",
+     "packPrice": 29.99
+    },
+    "frozen_veg_mix": {
+     "price": 137.48,
+     "title": "Суміш овочева Здоровий Продукт Мексиканська заморожена 400г",
+     "pack": "400 г",
+     "packPrice": 54.99
+    },
+    "eggplant": {
+     "price": 84.99,
+     "title": "Баклажан Графіті",
+     "pack": "на вагу",
+     "packPrice": 84.99
+    },
+    "parsley": {
+     "price": 479.8,
+     "title": "Петрушка пучок 50г",
+     "pack": "50 г",
+     "packPrice": 23.99
+    },
+    "green_onion": {
+     "price": 499.8,
+     "title": "Цибуля зелена пучок 50г",
+     "pack": "50 г",
+     "packPrice": 24.99
+    },
+    "pear": {
+     "price": 89.99,
+     "title": "Груша Ксенія",
+     "pack": "на вагу",
+     "packPrice": 89.99
+    },
+    "mandarin": {
+     "price": 79.99,
+     "title": "Мандарин Клементин",
+     "pack": "на вагу",
+     "packPrice": 79.99
+    },
+    "raisins": {
+     "price": 229,
+     "title": "Родзинки відбірні",
+     "pack": "на вагу",
+     "packPrice": 229
+    },
+    "oat_cookies": {
+     "price": 106.63,
+     "title": "Печиво Добрим Людям Класичне вівсяне 300г",
+     "pack": "300 г",
+     "packPrice": 31.99
+    },
+    "frozen_berries": {
+     "price": 169.97,
+     "title": "Полуниця Здоровий Продукт заморожена 300г",
+     "pack": "300 г",
+     "packPrice": 50.99
+    },
+    "syrnyky_frozen": {
+     "price": 309.97,
+     "title": "Сирники смажені Premium Макей 300г",
+     "pack": "300 г",
+     "packPrice": 92.99
+    },
+    "crepes_meat": {
+     "price": 98.47,
+     "title": "Млинці Полісся з курятиною 660г",
+     "pack": "660 г",
+     "packPrice": 64.99
+    },
+    "vareniki_cottage": {
+     "price": 212.47,
+     "title": "Вареники Геркулес з сиром солодкі 400г",
+     "pack": "400 г",
+     "packPrice": 84.99
+    },
+    "fish_fingers": {
+     "price": 199,
+     "title": "Палички рибні Vici заморожені",
+     "pack": "на вагу",
+     "packPrice": 199
+    },
+    "chicken_cutlets_frozen": {
+     "price": 414.58,
+     "title": "Котлети курячі Ходорівський МК заморожені 480г",
+     "pack": "480 г",
+     "packPrice": 199
+    },
+    "nuggets": {
+     "price": 109,
+     "title": "Нагетси Ситні заморожені",
+     "pack": "на вагу",
+     "packPrice": 109
+    },
+    "hummus": {
+     "price": 99.96,
+     "title": "Хумус Hungry Papa з заатаром 250г",
+     "pack": "250 г",
+     "packPrice": 24.99
+    },
+    "canned_tuna": {
+     "price": 284.74,
+     "title": "Тунець Аквамарин натуральний з додаванням олії 230г",
+     "pack": "230 г",
+     "packPrice": 65.49
+    },
+    "granola": {
+     "price": 233.3,
+     "title": "Гранола Sante Fit з горіхами та какао без цукру 300г",
+     "pack": "300 г",
+     "packPrice": 69.99
+    }
+   },
+   "silpo": {
+    "buckwheat": {
+     "price": 96.99,
+     "title": "Крупа гречана Ситий двір ядриця",
+     "pack": "на вагу",
+     "packPrice": 96.99
+    },
+    "rice": {
+     "price": 61.49,
+     "title": "Рис круглий Ситий двір шліфований",
+     "pack": "на вагу",
+     "packPrice": 61.49
+    },
+    "oats": {
+     "price": 102.98,
+     "title": "Пластівці вівсяні «Премія»® ніжні різані",
+     "pack": "500 г",
+     "packPrice": 51.49
+    },
+    "pasta": {
+     "price": 43.72,
+     "title": "Вироби макаронні «Повна Чаша»® Спіральки",
+     "pack": "400 г",
+     "packPrice": 17.49
+    },
+    "flour": {
+     "price": 22.99,
+     "title": "Борошно EuroMill пшеничне 1-й ґатунок",
+     "pack": "на вагу",
+     "packPrice": 22.99
+    },
+    "bread": {
+     "price": 61.13,
+     "title": "Батон Ситий двір Пшеничний нарізаний",
+     "pack": "400 г",
+     "packPrice": 24.45
+    },
+    "lentils": {
+     "price": 282.86,
+     "title": "Сочевиця червона сушена",
+     "pack": "350 г",
+     "packPrice": 99
+    },
+    "chicken_fillet": {
+     "price": 189,
+     "title": "Куряче філе",
+     "pack": "100 г",
+     "packPrice": 18.9
+    },
+    "chicken_thigh": {
+     "price": 174,
+     "title": "Стегно куряче Епікур охолоджене, малий лоток",
+     "pack": "100 г",
+     "packPrice": 17.4
+    },
+    "mince": {
+     "price": 229,
+     "title": "Фарш свинячий охолоджений ваговий",
+     "pack": "100 г",
+     "packPrice": 22.9
+    },
+    "pork": {
+     "price": 279.4,
+     "title": "Свинина, лопатка без кістки охолоджена",
+     "pack": "100 г",
+     "packPrice": 27.94
+    },
+    "beef": {
+     "price": 335,
+     "title": "Гриль-кебаб #ЦЕМ'ЯСО яловичо-свинячий охолоджений г/у",
+     "pack": "400 г",
+     "packPrice": 134
+    },
+    "chicken_liver": {
+     "price": 154,
+     "title": "Печінка куряча охолоджена",
+     "pack": "100 г",
+     "packPrice": 15.4
+    },
+    "hake": {
+     "price": 565,
+     "title": "Минтай Norven філе свіжоморожений без шкірки",
+     "pack": "600 г",
+     "packPrice": 339
+    },
+    "herring": {
+     "price": 219,
+     "title": "Оселедець Norsk Delikatesse норвезький молодий слабосолений",
+     "pack": "100 г",
+     "packPrice": 21.9
+    },
+    "eggs": {
+     "price": 7.81,
+     "title": "Яйця курячі Свіжак харчові столові C2",
+     "pack": "10 шт",
+     "packPrice": 78.1
+    },
+    "milk": {
+     "price": 41,
+     "title": "Молоко «Галичина» «З чистих Карпат» 2,5%",
+     "pack": "900 мл",
+     "packPrice": 36.9
+    },
+    "kefir": {
+     "price": 42.21,
+     "title": "Кефір «Повна Чаша»® 1%",
+     "pack": "900 мл",
+     "packPrice": 37.99
+    },
+    "cottage": {
+     "price": 176.44,
+     "title": "Сир кисломолочний «Премія»® 5% т/б",
+     "pack": "340 г",
+     "packPrice": 59.99
+    },
+    "sour_cream": {
+     "price": 111.4,
+     "title": "Сметана «Повна Чаша»® 15% плівка",
+     "pack": "350 г",
+     "packPrice": 38.99
+    },
+    "cheese": {
+     "price": 458,
+     "title": "Сир Deli Q Daily Гауда 48% слайси",
+     "pack": "500 г",
+     "packPrice": 229
+    },
+    "butter": {
+     "price": 388.83,
+     "title": "Масло солодковершкове «Яготинське» екстра 82,5%",
+     "pack": "180 г",
+     "packPrice": 69.99
+    },
+    "yogurt": {
+     "price": 119,
+     "title": "Йогурт Lekker по-грецьки білий натуральний 3%",
+     "pack": "на вагу",
+     "packPrice": 119
+    },
+    "potato": {
+     "price": 28,
+     "title": "Картопля Рів'єра біла для смаження та запікання",
+     "pack": "100 г",
+     "packPrice": 2.8
+    },
+    "carrot": {
+     "price": 29,
+     "title": "Морква",
+     "pack": "100 г",
+     "packPrice": 2.9
+    },
+    "onion": {
+     "price": 32,
+     "title": "Цибуля ріпчаста жовта",
+     "pack": "100 г",
+     "packPrice": 3.2
+    },
+    "cabbage": {
+     "price": 25,
+     "title": "Капуста білоголова",
+     "pack": "100 г",
+     "packPrice": 2.5
+    },
+    "beet": {
+     "price": 27,
+     "title": "Буряк",
+     "pack": "100 г",
+     "packPrice": 2.7
+    },
+    "tomato": {
+     "price": 129.97,
+     "title": "Томати «Повна Чаша»® цілі очищені пастеризовані",
+     "pack": "400 г",
+     "packPrice": 51.99
+    },
+    "cucumber": {
+     "price": 189,
+     "title": "Огірок",
+     "pack": "100 г",
+     "packPrice": 18.9
+    },
+    "pepper": {
+     "price": 194,
+     "title": "Перець червоний",
+     "pack": "100 г",
+     "packPrice": 19.4
+    },
+    "garlic": {
+     "price": 158.2,
+     "title": "Часник",
+     "pack": "100 г",
+     "packPrice": 15.82
+    },
+    "dill": {
+     "price": 674.29,
+     "title": "Кріп Зелена Країна пучок",
+     "pack": "70 г",
+     "packPrice": 47.2
+    },
+    "mushrooms": {
+     "price": 179,
+     "title": "Гриби печериці",
+     "pack": "100 г",
+     "packPrice": 17.9
+    },
+    "sauerkraut": {
+     "price": 126,
+     "title": "Капуста «Грінвіль» квашена з морквою",
+     "pack": "900 г",
+     "packPrice": 113.4
+    },
+    "banana": {
+     "price": 87.4,
+     "title": "Банан",
+     "pack": "100 г",
+     "packPrice": 8.74
+    },
+    "apple": {
+     "price": 21.6,
+     "title": "Яблуко Гала",
+     "pack": "100 г",
+     "packPrice": 2.16
+    },
+    "orange": {
+     "price": 89,
+     "title": "Апельсин",
+     "pack": "100 г",
+     "packPrice": 8.9
+    },
+    "lemon": {
+     "price": 76.3,
+     "title": "Лимон",
+     "pack": "100 г",
+     "packPrice": 7.63
+    },
+    "sunflower_oil": {
+     "price": 93,
+     "title": "Олія соняшникова «Повна Чаша»® рафінована",
+     "pack": "3000 мл",
+     "packPrice": 279
+    },
+    "sugar": {
+     "price": 39.99,
+     "title": "Цукор Diamant білий кристалічний",
+     "pack": "на вагу",
+     "packPrice": 39.99
+    },
+    "salt": {
+     "price": 25.49,
+     "title": "Сіль Саркара продукт кухонна харчова",
+     "pack": "на вагу",
+     "packPrice": 25.49
+    },
+    "tomato_paste": {
+     "price": 242.71,
+     "title": "Паста томатна «Премія»® 25% пірамідка",
+     "pack": "70 г",
+     "packPrice": 16.99
+    },
+    "honey": {
+     "price": 297.5,
+     "title": "Мед Beehive соняшниковий",
+     "pack": "400 г",
+     "packPrice": 119
+    },
+    "peas_canned": {
+     "price": 93.46,
+     "title": "Горошок зелений «Премія»® консервований",
+     "pack": "460 г",
+     "packPrice": 42.99
+    },
+    "corn_canned": {
+     "price": 126.44,
+     "title": "Кукурудза Сільпо цукрова консервована вакуумована",
+     "pack": "340 г",
+     "packPrice": 42.99
+    },
+    "walnuts": {
+     "price": 770,
+     "title": "Горіх волоський ядро екстра",
+     "pack": "200 г",
+     "packPrice": 154
+    },
+    "turkey_fillet": {
+     "price": 359,
+     "title": "Індиче філе",
+     "pack": "100 г",
+     "packPrice": 35.9
+    },
+    "sausages": {
+     "price": 254.51,
+     "title": "Сосиски «Глобино» «Нямські» з телятиною б/о в/ґ",
+     "pack": "275 г",
+     "packPrice": 69.99
+    },
+    "boiled_sausage": {
+     "price": 249,
+     "title": "Ковбаса «Алан» «Лікарська» варена н/о в/ґ, малий вакуум",
+     "pack": "100 г",
+     "packPrice": 24.9
+    },
+    "mackerel": {
+     "price": 259,
+     "title": "Скумбрія тихоокеанська с/м",
+     "pack": "100 г",
+     "packPrice": 25.9
+    },
+    "pollock": {
+     "price": 565,
+     "title": "Минтай Norven філе свіжоморожений без шкірки",
+     "pack": "600 г",
+     "packPrice": 339
+    },
+    "canned_sardines": {
+     "price": 560.87,
+     "title": "Сардина «Аквамарин» бланшована в олії",
+     "pack": "230 г",
+     "packPrice": 129
+    },
+    "crab_sticks": {
+     "price": 324,
+     "title": "Крабові палички вагові",
+     "pack": "100 г",
+     "packPrice": 32.4
+    },
+    "dumplings_potato": {
+     "price": 130,
+     "title": "Вареники Три ведмеді з картоплею та вершками",
+     "pack": "800 г",
+     "packPrice": 104
+    },
+    "pelmeni": {
+     "price": 186.25,
+     "title": "Пельмені Рудь Супер",
+     "pack": "800 г",
+     "packPrice": 149
+    },
+    "bulgur": {
+     "price": 99,
+     "title": "Булгур Attuale середній",
+     "pack": "на вагу",
+     "packPrice": 99
+    },
+    "chickpeas": {
+     "price": 219.97,
+     "title": "Нут Kwidzyn",
+     "pack": "400 г",
+     "packPrice": 87.99
+    },
+    "canned_beans": {
+     "price": 169.02,
+     "title": "Квасоля Сільпо Пасивно-Агресивні Боби червона",
+     "pack": "420 г",
+     "packPrice": 70.99
+    },
+    "rye_bread": {
+     "price": 72.93,
+     "title": "Хліб Київхліб Столичний житній нарізаний",
+     "pack": "475 г",
+     "packPrice": 34.64
+    },
+    "lavash": {
+     "price": 126.63,
+     "title": "Лаваш Ifood Піта",
+     "pack": "300 г",
+     "packPrice": 37.99
+    },
+    "ryazhenka": {
+     "price": 73.31,
+     "title": "Ряжанка «Селянська» 4%",
+     "pack": "450 г",
+     "packPrice": 32.99
+    },
+    "brynza": {
+     "price": 759,
+     "title": "Сир бринза «Старий Порицьк», 40%",
+     "pack": "100 г",
+     "packPrice": 75.9
+    },
+    "mayonnaise": {
+     "price": 129,
+     "title": "Майонез Оліс Столовий 67% д/п",
+     "pack": "1000 г",
+     "packPrice": 129
+    },
+    "pickles": {
+     "price": 114.81,
+     "title": "Огірки «Повна Чаша»® солоні",
+     "pack": "на вагу",
+     "packPrice": 114.81
+    },
+    "cauliflower": {
+     "price": 224,
+     "title": "Капуста цвітна імпорт",
+     "pack": "100 г",
+     "packPrice": 22.4
+    },
+    "broccoli": {
+     "price": 244,
+     "title": "Капуста броколі імпорт",
+     "pack": "100 г",
+     "packPrice": 24.4
+    },
+    "frozen_veg_mix": {
+     "price": 144.97,
+     "title": "Суміш овочів «Премія»® Овочі з шампіньйон швидкозам",
+     "pack": "400 г",
+     "packPrice": 57.99
+    },
+    "pumpkin": {
+     "price": 23.2,
+     "title": "Гарбуз Хоккайдо",
+     "pack": "100 г",
+     "packPrice": 2.32
+    },
+    "eggplant": {
+     "price": 194.7,
+     "title": "Баклажан особливий",
+     "pack": "100 г",
+     "packPrice": 19.47
+    },
+    "parsley": {
+     "price": 649.86,
+     "title": "Петрушка Зелена Країна пучок",
+     "pack": "70 г",
+     "packPrice": 45.49
+    },
+    "green_onion": {
+     "price": 635.57,
+     "title": "Цибуля Зелена Країна зелена пучок",
+     "pack": "70 г",
+     "packPrice": 44.49
+    },
+    "pear": {
+     "price": 62.8,
+     "title": "Груша",
+     "pack": "100 г",
+     "packPrice": 6.28
+    },
+    "mandarin": {
+     "price": 93,
+     "title": "Мандарин Нова",
+     "pack": "100 г",
+     "packPrice": 9.3
+    },
+    "raisins": {
+     "price": 361.15,
+     "title": "Родзинки темні «Премія»®",
+     "pack": "200 г",
+     "packPrice": 72.23
+    },
+    "frozen_berries": {
+     "price": 347.5,
+     "title": "Полуниця Yarofruit заморожена",
+     "pack": "400 г",
+     "packPrice": 139
+    },
+    "syrnyky_frozen": {
+     "price": 298,
+     "title": "Сирники Ситий Двір заморожені",
+     "pack": "500 г",
+     "packPrice": 149
+    },
+    "crepes_meat": {
+     "price": 264.48,
+     "title": "Млинці «Левада» з курячим м'ясом",
+     "pack": "310 г",
+     "packPrice": 81.99
+    },
+    "chicken_cutlets_frozen": {
+     "price": 618,
+     "title": "Котлета BeFoodie для бургера куряча в кукурудзяному паніруванні",
+     "pack": "500 г",
+     "packPrice": 309
+    },
+    "nuggets": {
+     "price": 345.45,
+     "title": "Нагетси Ласунка курячі заморожені",
+     "pack": "330 г",
+     "packPrice": 114
+    },
+    "canned_tuna": {
+     "price": 296.84,
+     "title": "Тунець Nixe з горошком",
+     "pack": "320 г",
+     "packPrice": 94.99
+    },
+    "hummus": {
+     "price": 251.96,
+     "title": "Хумус Yofi! з бобових з грибами",
+     "pack": "250 г",
+     "packPrice": 62.99
+    },
+    "tortilla": {
+     "price": 249.96,
+     "title": "Тортилья «Премія»® пшенична",
+     "pack": "240 г",
+     "packPrice": 59.99
+    },
+    "granola": {
+     "price": 366.67,
+     "title": "Гранола AXA хрустка з полуницею",
+     "pack": "330 г",
+     "packPrice": 121
+    }
+   },
    "fora": {
     "buckwheat": {
      "price": 97.9,
@@ -17,7 +1065,7 @@
     },
     "oats": {
      "price": 144.22,
-     "title": "Пластівці вівсяні AXA цільнозернові",
+     "title": "Пластівці вівсяні AXA Express",
      "pack": "450 г",
      "packPrice": 64.9
     },
@@ -178,16 +1226,16 @@
      "packPrice": 24.9
     },
     "tomato": {
-     "price": 165,
+     "price": 174.9,
      "title": "Томат",
      "pack": "на вагу",
-     "packPrice": 165
+     "packPrice": 174.9
     },
     "cucumber": {
-     "price": 185,
+     "price": 189,
      "title": "Огірок",
      "pack": "на вагу",
-     "packPrice": 185
+     "packPrice": 189
     },
     "pepper": {
      "price": 249,
@@ -521,1057 +1569,9 @@
     },
     "granola": {
      "price": 242.12,
-     "title": "Гранола AXA хрустка з лісовими ягодами",
+     "title": "Гранола AXA хрустка з тропічними фруктами",
      "pack": "330 г",
      "packPrice": 79.9
-    }
-   },
-   "novus": {
-    "buckwheat": {
-     "price": 72.99,
-     "title": "Крупа гречана ваг",
-     "pack": "на вагу",
-     "packPrice": 72.99
-    },
-    "rice": {
-     "price": 34.99,
-     "title": "Рис круглозернистий",
-     "pack": "на вагу",
-     "packPrice": 34.99
-    },
-    "millet": {
-     "price": 50.99,
-     "title": "Крупа пшоно Marka Promo 1кг",
-     "pack": "1000 г",
-     "packPrice": 50.99
-    },
-    "oats": {
-     "price": 46.98,
-     "title": "Пластівці вівсяні Marka Promo швидкого приготування 500г",
-     "pack": "500 г",
-     "packPrice": 23.49
-    },
-    "pasta": {
-     "price": 33.89,
-     "title": "Макаронні вироби Marka Promo спіраль 1кг",
-     "pack": "1000 г",
-     "packPrice": 33.89
-    },
-    "flour": {
-     "price": 19.99,
-     "title": "Борошно пшеничне 1 гатунку",
-     "pack": "на вагу",
-     "packPrice": 19.99
-    },
-    "lentils": {
-     "price": 133.98,
-     "title": "Сочевиця Legurme червона ціла 500г",
-     "pack": "500 г",
-     "packPrice": 66.99
-    },
-    "bread": {
-     "price": 63.76,
-     "title": "Батон Marka Promo Класичний 450г",
-     "pack": "450 г",
-     "packPrice": 28.69
-    },
-    "beans": {
-     "price": 103.1,
-     "title": "Квасоля Rio Делікатесна біла 480г",
-     "pack": "480 г",
-     "packPrice": 49.49
-    },
-    "chicken_fillet": {
-     "price": 229,
-     "title": "Філе куряче охолоджене",
-     "pack": "на вагу",
-     "packPrice": 229
-    },
-    "chicken_thigh": {
-     "price": 219,
-     "title": "Стегно куряче Соковите охолоджене",
-     "pack": "на вагу",
-     "packPrice": 219
-    },
-    "pork": {
-     "price": 239,
-     "title": "Лопатка свиняча на кістці охолоджена",
-     "pack": "на вагу",
-     "packPrice": 239
-    },
-    "chicken_liver": {
-     "price": 104,
-     "title": "Печінка куряча охолоджена",
-     "pack": "на вагу",
-     "packPrice": 104
-    },
-    "hake": {
-     "price": 269,
-     "title": "Хек філе зі шкірою свіжоморожений",
-     "pack": "на вагу",
-     "packPrice": 269
-    },
-    "eggs": {
-     "price": 5.3,
-     "title": "Яйця курячі Від Доброї Курки Київська 10 С2 10шт",
-     "pack": "10 шт",
-     "packPrice": 52.99
-    },
-    "herring": {
-     "price": 219,
-     "title": "Оселедець Norven нерозібраний заморожений",
-     "pack": "на вагу",
-     "packPrice": 219
-    },
-    "milk": {
-     "price": 50.33,
-     "title": "Молоко Бурьонка ультрапастеризоване 2,5% 1,5л",
-     "pack": "1500 мл",
-     "packPrice": 75.49
-    },
-    "kefir": {
-     "price": 51.1,
-     "title": "Кефір 2,5% 900г",
-     "pack": "900 мл",
-     "packPrice": 45.99
-    },
-    "sour_cream": {
-     "price": 146.63,
-     "title": "Сметана Novus 15% 300г",
-     "pack": "300 г",
-     "packPrice": 43.99
-    },
-    "cheese": {
-     "price": 459,
-     "title": "Сир Новгород-Сіверський Лагідний твердий 45%",
-     "pack": "на вагу",
-     "packPrice": 459
-    },
-    "butter": {
-     "price": 388.83,
-     "title": "Масло Гармонія Екстра солодковершкове 82,5% 180г",
-     "pack": "180 г",
-     "packPrice": 69.99
-    },
-    "cottage": {
-     "price": 242.39,
-     "title": "Сир кисломолочний Novus 5% 330г",
-     "pack": "330 г",
-     "packPrice": 79.99
-    },
-    "yogurt": {
-     "price": 188.85,
-     "title": "Йогурт На Здоров'я Skyr по-ісландськи натуральний 0,7% 270г",
-     "pack": "270 г",
-     "packPrice": 50.99
-    },
-    "potato": {
-     "price": 16.99,
-     "title": "Картопля біла",
-     "pack": "на вагу",
-     "packPrice": 16.99
-    },
-    "carrot": {
-     "price": 25.99,
-     "title": "Морква",
-     "pack": "на вагу",
-     "packPrice": 25.99
-    },
-    "onion": {
-     "price": 28.99,
-     "title": "Цибуля",
-     "pack": "на вагу",
-     "packPrice": 28.99
-    },
-    "cabbage": {
-     "price": 23.99,
-     "title": "Капуста",
-     "pack": "на вагу",
-     "packPrice": 23.99
-    },
-    "beet": {
-     "price": 10.29,
-     "title": "Буряк молодий",
-     "pack": "на вагу",
-     "packPrice": 10.29
-    },
-    "tomato": {
-     "price": 76.46,
-     "title": "Томати Грінвіль солені червоні 850г",
-     "pack": "850 г",
-     "packPrice": 64.99
-    },
-    "cucumber": {
-     "price": 127.84,
-     "title": "Огірки Дари Ланів 970г",
-     "pack": "970 г",
-     "packPrice": 124
-    },
-    "pepper": {
-     "price": 229.86,
-     "title": "Перець Верес солодкий 435г",
-     "pack": "435 г",
-     "packPrice": 99.99
-    },
-    "zucchini": {
-     "price": 129,
-     "title": "Кабачки барбекю",
-     "pack": "на вагу",
-     "packPrice": 129
-    },
-    "garlic": {
-     "price": 159,
-     "title": "Часник",
-     "pack": "на вагу",
-     "packPrice": 159
-    },
-    "dill": {
-     "price": 449.9,
-     "title": "Кріп та петрушка пучок 100г",
-     "pack": "100 г",
-     "packPrice": 44.99
-    },
-    "mushrooms": {
-     "price": 154,
-     "title": "Печериці",
-     "pack": "на вагу",
-     "packPrice": 154
-    },
-    "sauerkraut": {
-     "price": 143.33,
-     "title": "Капуста Marka Promo квашена 900г",
-     "pack": "900 г",
-     "packPrice": 129
-    },
-    "banana": {
-     "price": 79.99,
-     "title": "Банан",
-     "pack": "на вагу",
-     "packPrice": 79.99
-    },
-    "apple": {
-     "price": 21.99,
-     "title": "Яблуко Україна 60-70",
-     "pack": "на вагу",
-     "packPrice": 21.99
-    },
-    "orange": {
-     "price": 69.99,
-     "title": "Апельсин дрібний",
-     "pack": "на вагу",
-     "packPrice": 69.99
-    },
-    "lemon": {
-     "price": 84.99,
-     "title": "Лимон Майер",
-     "pack": "на вагу",
-     "packPrice": 84.99
-    },
-    "sunflower_oil": {
-     "price": 87.99,
-     "title": "Олія соняшникова Королівський Смак рафінована 1л",
-     "pack": "1000 мл",
-     "packPrice": 87.99
-    },
-    "sugar": {
-     "price": 31.49,
-     "title": "Цукор Marka Promo білий кристалічний 1кг",
-     "pack": "1000 г",
-     "packPrice": 31.49
-    },
-    "salt": {
-     "price": 19.99,
-     "title": "Сіль Наш Агро Млин кухонна екстра 1кг",
-     "pack": "1000 г",
-     "packPrice": 19.99
-    },
-    "tomato_paste": {
-     "price": 161.06,
-     "title": "Паста томатна Маленький Кухар 180г",
-     "pack": "180 г",
-     "packPrice": 28.99
-    },
-    "peas_canned": {
-     "price": 65.99,
-     "title": "Горошок зелений с/м ваг (Вир)",
-     "pack": "на вагу",
-     "packPrice": 65.99
-    },
-    "corn_canned": {
-     "price": 94.09,
-     "title": "Кукурудза Tip Top цукрова 425мл",
-     "pack": "425 г",
-     "packPrice": 39.99
-    },
-    "honey": {
-     "price": 399.96,
-     "title": "Мед Novus липовий натуральний 250г",
-     "pack": "250 г",
-     "packPrice": 99.99
-    },
-    "walnuts": {
-     "price": 499,
-     "title": "Волоський горіх чищений",
-     "pack": "на вагу",
-     "packPrice": 499
-    },
-    "sausages": {
-     "price": 119,
-     "title": "Сосиски Ятрань Апетитні варені перший сорт",
-     "pack": "на вагу",
-     "packPrice": 119
-    },
-    "chicken_drumstick": {
-     "price": 109,
-     "title": "Гомілка курчати-бройлера охолоджена",
-     "pack": "на вагу",
-     "packPrice": 109
-    },
-    "boiled_sausage": {
-     "price": 109,
-     "title": "Ковбаса Ятрань Вечірня варена другий сорт",
-     "pack": "на вагу",
-     "packPrice": 109
-    },
-    "mackerel": {
-     "price": 389,
-     "title": "Скумбрія свіжоморожена",
-     "pack": "на вагу",
-     "packPrice": 389
-    },
-    "pollock": {
-     "price": 219,
-     "title": "Минтай тушка свіжоморожений",
-     "pack": "на вагу",
-     "packPrice": 219
-    },
-    "canned_sardines": {
-     "price": 279.12,
-     "title": "Сардини Marka Promo натуральні з додаванням олії 240г",
-     "pack": "240 г",
-     "packPrice": 66.99
-    },
-    "crab_sticks": {
-     "price": 171.96,
-     "title": "Крабові палички Vici Продукт із сурімі заморожені 250г",
-     "pack": "250 г",
-     "packPrice": 42.99
-    },
-    "dumplings_potato": {
-     "price": 69.99,
-     "title": "Вареники EkoSmac з картоплею по-селянськи",
-     "pack": "на вагу",
-     "packPrice": 69.99
-    },
-    "barley": {
-     "price": 24.99,
-     "title": "Крупа перлова Marka Promo 1кг",
-     "pack": "1000 г",
-     "packPrice": 24.99
-    },
-    "pelmeni": {
-     "price": 93.74,
-     "title": "Пельмені Полісся Богатирські 800г",
-     "pack": "800 г",
-     "packPrice": 74.99
-    },
-    "semolina": {
-     "price": 28.74,
-     "title": "Крупа манна Marka Promo 800г",
-     "pack": "800 г",
-     "packPrice": 22.99
-    },
-    "corn_grits": {
-     "price": 24.99,
-     "title": "Крупа кукурудзяна Marka Promo 800г",
-     "pack": "800 г",
-     "packPrice": 19.99
-    },
-    "bulgur": {
-     "price": 76.66,
-     "title": "Булгур пшеничний Novus 900г",
-     "pack": "900 г",
-     "packPrice": 68.99
-    },
-    "split_peas": {
-     "price": 17.99,
-     "title": "Горох колотий",
-     "pack": "на вагу",
-     "packPrice": 17.99
-    },
-    "chickpeas": {
-     "price": 99.98,
-     "title": "Нут Victoria 400г",
-     "pack": "400 г",
-     "packPrice": 39.99
-    },
-    "canned_beans": {
-     "price": 93.98,
-     "title": "Квасоля Novus Ніжна в білому соусі 500г",
-     "pack": "500 г",
-     "packPrice": 46.99
-    },
-    "rye_bread": {
-     "price": 76.22,
-     "title": "Хліб Цар Хліб Житній Ризький половинка нарізаний 400г",
-     "pack": "400 г",
-     "packPrice": 30.49
-    },
-    "lavash": {
-     "price": 114.95,
-     "title": "Лаваш Novus Вірменський 200г",
-     "pack": "200 г",
-     "packPrice": 22.99
-    },
-    "ryazhenka": {
-     "price": 94.11,
-     "title": "Ряжанка Селянська 4% 850г",
-     "pack": "850 г",
-     "packPrice": 79.99
-    },
-    "brynza": {
-     "price": 496.3,
-     "title": "Бринза по-шопськи 270г",
-     "pack": "270 г",
-     "packPrice": 134
-    },
-    "pickles": {
-     "price": 88.63,
-     "title": "Огірки Хуторок мариновані 880г",
-     "pack": "880 г",
-     "packPrice": 77.99
-    },
-    "mayonnaise": {
-     "price": 49.97,
-     "title": "Майонез Королівський смак Чудовий 50% 300г",
-     "pack": "300 г",
-     "packPrice": 14.99
-    },
-    "cauliflower": {
-     "price": 109,
-     "title": "Капуста цвітна графіті",
-     "pack": "на вагу",
-     "packPrice": 109
-    },
-    "broccoli": {
-     "price": 249.97,
-     "title": "Капуста броколі Vici заморожена 400г",
-     "pack": "400 г",
-     "packPrice": 99.99
-    },
-    "frozen_veg_mix": {
-     "price": 137.48,
-     "title": "Суміш овочева Здоровий Продукт Мексиканська заморожена 400г",
-     "pack": "400 г",
-     "packPrice": 54.99
-    },
-    "pumpkin": {
-     "price": 29.99,
-     "title": "Гарбуз Ромашка",
-     "pack": "на вагу",
-     "packPrice": 29.99
-    },
-    "eggplant": {
-     "price": 84.99,
-     "title": "Баклажан Графіті",
-     "pack": "на вагу",
-     "packPrice": 84.99
-    },
-    "parsley": {
-     "price": 479.8,
-     "title": "Петрушка пучок 50г",
-     "pack": "50 г",
-     "packPrice": 23.99
-    },
-    "green_onion": {
-     "price": 499.8,
-     "title": "Цибуля зелена пучок 50г",
-     "pack": "50 г",
-     "packPrice": 24.99
-    },
-    "pear": {
-     "price": 119,
-     "title": "Груша Ксенія",
-     "pack": "на вагу",
-     "packPrice": 119
-    },
-    "mandarin": {
-     "price": 79.99,
-     "title": "Мандарин Клементин",
-     "pack": "на вагу",
-     "packPrice": 79.99
-    },
-    "raisins": {
-     "price": 229,
-     "title": "Родзинки відбірні",
-     "pack": "на вагу",
-     "packPrice": 229
-    },
-    "oat_cookies": {
-     "price": 106.63,
-     "title": "Печиво Добрим Людям Класичне вівсяне 300г",
-     "pack": "300 г",
-     "packPrice": 31.99
-    },
-    "syrnyky_frozen": {
-     "price": 309.97,
-     "title": "Сирники смажені Premium Макей 300г",
-     "pack": "300 г",
-     "packPrice": 92.99
-    },
-    "frozen_berries": {
-     "price": 169.97,
-     "title": "Полуниця Здоровий Продукт заморожена 300г",
-     "pack": "300 г",
-     "packPrice": 50.99
-    },
-    "vareniki_cottage": {
-     "price": 212.47,
-     "title": "Вареники Геркулес з сиром солодкі 400г",
-     "pack": "400 г",
-     "packPrice": 84.99
-    },
-    "crepes_meat": {
-     "price": 98.47,
-     "title": "Млинці Полісся з курятиною 660г",
-     "pack": "660 г",
-     "packPrice": 64.99
-    },
-    "fish_fingers": {
-     "price": 199,
-     "title": "Палички рибні Vici заморожені",
-     "pack": "на вагу",
-     "packPrice": 199
-    },
-    "chicken_cutlets_frozen": {
-     "price": 414.58,
-     "title": "Котлети курячі Ходорівський МК заморожені 480г",
-     "pack": "480 г",
-     "packPrice": 199
-    },
-    "canned_tuna": {
-     "price": 284.74,
-     "title": "Тунець Аквамарин натуральний з додаванням олії 230г",
-     "pack": "230 г",
-     "packPrice": 65.49
-    },
-    "hummus": {
-     "price": 239.96,
-     "title": "Хумус Hungry Papa з заатаром 250г",
-     "pack": "250 г",
-     "packPrice": 59.99
-    },
-    "granola": {
-     "price": 233.3,
-     "title": "Гранола Sante Fit з горіхами та какао без цукру 300г",
-     "pack": "300 г",
-     "packPrice": 69.99
-    }
-   },
-   "silpo": {
-    "buckwheat": {
-     "price": 96.99,
-     "title": "Крупа гречана Ситий двір ядриця",
-     "pack": "на вагу",
-     "packPrice": 96.99
-    },
-    "rice": {
-     "price": 61.49,
-     "title": "Рис круглий Ситий двір шліфований",
-     "pack": "на вагу",
-     "packPrice": 61.49
-    },
-    "oats": {
-     "price": 102.98,
-     "title": "Пластівці вівсяні «Премія»® ніжні різані",
-     "pack": "500 г",
-     "packPrice": 51.49
-    },
-    "pasta": {
-     "price": 50.99,
-     "title": "Вироби макаронні Ситий двір Ріжки",
-     "pack": "на вагу",
-     "packPrice": 50.99
-    },
-    "flour": {
-     "price": 29,
-     "title": "Борошно Zernari Select пшеничне відбірне в/ґ",
-     "pack": "2000 г",
-     "packPrice": 57.99
-    },
-    "bread": {
-     "price": 61.13,
-     "title": "Батон Ситий двір Пшеничний нарізаний",
-     "pack": "400 г",
-     "packPrice": 24.45
-    },
-    "lentils": {
-     "price": 282.86,
-     "title": "Сочевиця червона сушена",
-     "pack": "350 г",
-     "packPrice": 99
-    },
-    "chicken_fillet": {
-     "price": 189,
-     "title": "Куряче філе",
-     "pack": "100 г",
-     "packPrice": 18.9
-    },
-    "chicken_thigh": {
-     "price": 174,
-     "title": "Стегно куряче Епікур охолоджене, малий лоток",
-     "pack": "100 г",
-     "packPrice": 17.4
-    },
-    "mince": {
-     "price": 229,
-     "title": "Фарш свинячий охолоджений ваговий",
-     "pack": "100 г",
-     "packPrice": 22.9
-    },
-    "pork": {
-     "price": 279.4,
-     "title": "Свинина, лопатка без кістки охолоджена",
-     "pack": "100 г",
-     "packPrice": 27.94
-    },
-    "beef": {
-     "price": 335,
-     "title": "Гриль-кебаб #ЦЕМ'ЯСО яловичо-свинячий охолоджений г/у",
-     "pack": "400 г",
-     "packPrice": 134
-    },
-    "hake": {
-     "price": 565,
-     "title": "Минтай Norven філе свіжоморожений без шкірки",
-     "pack": "600 г",
-     "packPrice": 339
-    },
-    "herring": {
-     "price": 219,
-     "title": "Оселедець Norsk Delikatesse норвезький молодий слабосолений",
-     "pack": "100 г",
-     "packPrice": 21.9
-    },
-    "eggs": {
-     "price": 7.81,
-     "title": "Яйця курячі Свіжак харчові столові C2",
-     "pack": "10 шт",
-     "packPrice": 78.1
-    },
-    "milk": {
-     "price": 41,
-     "title": "Молоко «Галичина» «З чистих Карпат» 2,5%",
-     "pack": "900 мл",
-     "packPrice": 36.9
-    },
-    "kefir": {
-     "price": 42.21,
-     "title": "Кефір «Повна Чаша»® 1%",
-     "pack": "900 мл",
-     "packPrice": 37.99
-    },
-    "cottage": {
-     "price": 176.44,
-     "title": "Сир кисломолочний «Премія»® 5% т/б",
-     "pack": "340 г",
-     "packPrice": 59.99
-    },
-    "sour_cream": {
-     "price": 111.4,
-     "title": "Сметана «Повна Чаша»® 15% плівка",
-     "pack": "350 г",
-     "packPrice": 38.99
-    },
-    "cheese": {
-     "price": 458,
-     "title": "Сир Deli Q Daily Гауда 48% слайси",
-     "pack": "500 г",
-     "packPrice": 229
-    },
-    "butter": {
-     "price": 388.83,
-     "title": "Масло солодковершкове «Яготинське» екстра 82,5%",
-     "pack": "180 г",
-     "packPrice": 69.99
-    },
-    "yogurt": {
-     "price": 119,
-     "title": "Йогурт Lekker по-грецьки білий натуральний 3%",
-     "pack": "на вагу",
-     "packPrice": 119
-    },
-    "potato": {
-     "price": 28,
-     "title": "Картопля Рів'єра біла для смаження та запікання",
-     "pack": "100 г",
-     "packPrice": 2.8
-    },
-    "carrot": {
-     "price": 29,
-     "title": "Морква",
-     "pack": "100 г",
-     "packPrice": 2.9
-    },
-    "onion": {
-     "price": 32,
-     "title": "Цибуля ріпчаста жовта",
-     "pack": "100 г",
-     "packPrice": 3.2
-    },
-    "cabbage": {
-     "price": 25,
-     "title": "Капуста білоголова",
-     "pack": "100 г",
-     "packPrice": 2.5
-    },
-    "beet": {
-     "price": 27,
-     "title": "Буряк",
-     "pack": "100 г",
-     "packPrice": 2.7
-    },
-    "tomato": {
-     "price": 129.97,
-     "title": "Томати «Повна Чаша»® цілі очищені пастеризовані",
-     "pack": "400 г",
-     "packPrice": 51.99
-    },
-    "cucumber": {
-     "price": 189,
-     "title": "Огірок",
-     "pack": "100 г",
-     "packPrice": 18.9
-    },
-    "pepper": {
-     "price": 194,
-     "title": "Перець червоний",
-     "pack": "100 г",
-     "packPrice": 19.4
-    },
-    "garlic": {
-     "price": 158.2,
-     "title": "Часник",
-     "pack": "100 г",
-     "packPrice": 15.82
-    },
-    "dill": {
-     "price": 674.29,
-     "title": "Кріп Зелена Країна пучок",
-     "pack": "70 г",
-     "packPrice": 47.2
-    },
-    "mushrooms": {
-     "price": 179,
-     "title": "Гриби печериці",
-     "pack": "100 г",
-     "packPrice": 17.9
-    },
-    "sauerkraut": {
-     "price": 126,
-     "title": "Капуста «Грінвіль» квашена з морквою",
-     "pack": "900 г",
-     "packPrice": 113.4
-    },
-    "banana": {
-     "price": 87.4,
-     "title": "Банан",
-     "pack": "100 г",
-     "packPrice": 8.74
-    },
-    "apple": {
-     "price": 21.6,
-     "title": "Яблуко Гала",
-     "pack": "100 г",
-     "packPrice": 2.16
-    },
-    "orange": {
-     "price": 89,
-     "title": "Апельсин",
-     "pack": "100 г",
-     "packPrice": 8.9
-    },
-    "lemon": {
-     "price": 76.3,
-     "title": "Лимон",
-     "pack": "100 г",
-     "packPrice": 7.63
-    },
-    "sunflower_oil": {
-     "price": 93,
-     "title": "Олія соняшникова «Повна Чаша»® рафінована",
-     "pack": "3000 мл",
-     "packPrice": 279
-    },
-    "sugar": {
-     "price": 39.99,
-     "title": "Цукор Diamant білий кристалічний",
-     "pack": "на вагу",
-     "packPrice": 39.99
-    },
-    "salt": {
-     "price": 25.49,
-     "title": "Сіль Саркара продукт кухонна харчова",
-     "pack": "на вагу",
-     "packPrice": 25.49
-    },
-    "tomato_paste": {
-     "price": 216.63,
-     "title": "Паста томатна «Премія»® стерилізована 25%",
-     "pack": "300 г",
-     "packPrice": 64.99
-    },
-    "honey": {
-     "price": 297.5,
-     "title": "Мед Beehive соняшниковий",
-     "pack": "400 г",
-     "packPrice": 119
-    },
-    "peas_canned": {
-     "price": 93.46,
-     "title": "Горошок зелений «Премія»® консервований",
-     "pack": "460 г",
-     "packPrice": 42.99
-    },
-    "corn_canned": {
-     "price": 126.44,
-     "title": "Кукурудза Сільпо цукрова консервована вакуумована",
-     "pack": "340 г",
-     "packPrice": 42.99
-    },
-    "walnuts": {
-     "price": 770,
-     "title": "Горіх волоський ядро екстра",
-     "pack": "200 г",
-     "packPrice": 154
-    },
-    "turkey_fillet": {
-     "price": 359,
-     "title": "Індиче філе",
-     "pack": "100 г",
-     "packPrice": 35.9
-    },
-    "sausages": {
-     "price": 269,
-     "title": "Сосиски Ситий двір Філейки 1 ґ",
-     "pack": "100 г",
-     "packPrice": 26.9
-    },
-    "boiled_sausage": {
-     "price": 249,
-     "title": "Ковбаса «Алан» «Лікарська» варена н/о в/ґ, малий вакуум",
-     "pack": "100 г",
-     "packPrice": 24.9
-    },
-    "mackerel": {
-     "price": 259,
-     "title": "Скумбрія тихоокеанська с/м",
-     "pack": "100 г",
-     "packPrice": 25.9
-    },
-    "pollock": {
-     "price": 565,
-     "title": "Минтай Norven філе свіжоморожений без шкірки",
-     "pack": "600 г",
-     "packPrice": 339
-    },
-    "canned_sardines": {
-     "price": 560.87,
-     "title": "Сардина «Аквамарин» бланшована в олії",
-     "pack": "230 г",
-     "packPrice": 129
-    },
-    "crab_sticks": {
-     "price": 324,
-     "title": "Крабові палички вагові",
-     "pack": "100 г",
-     "packPrice": 32.4
-    },
-    "dumplings_potato": {
-     "price": 130,
-     "title": "Вареники Три ведмеді з картоплею та вершками",
-     "pack": "800 г",
-     "packPrice": 104
-    },
-    "pelmeni": {
-     "price": 186.25,
-     "title": "Пельмені Рудь Супер",
-     "pack": "800 г",
-     "packPrice": 149
-    },
-    "bulgur": {
-     "price": 99,
-     "title": "Булгур Attuale середній",
-     "pack": "на вагу",
-     "packPrice": 99
-    },
-    "chickpeas": {
-     "price": 219.97,
-     "title": "Нут Kwidzyn",
-     "pack": "400 г",
-     "packPrice": 87.99
-    },
-    "canned_beans": {
-     "price": 169.02,
-     "title": "Квасоля Сільпо Пасивно-Агресивні Боби червона",
-     "pack": "420 г",
-     "packPrice": 70.99
-    },
-    "rye_bread": {
-     "price": 72.93,
-     "title": "Хліб Київхліб Столичний житній нарізаний",
-     "pack": "475 г",
-     "packPrice": 34.64
-    },
-    "lavash": {
-     "price": 126.63,
-     "title": "Лаваш Ifood Піта",
-     "pack": "300 г",
-     "packPrice": 37.99
-    },
-    "ryazhenka": {
-     "price": 62.47,
-     "title": "Ряжанка «Повна Чаша»® 4% п/е",
-     "pack": "400 г",
-     "packPrice": 24.99
-    },
-    "brynza": {
-     "price": 759,
-     "title": "Сир бринза «Старий Порицьк», 40%",
-     "pack": "100 г",
-     "packPrice": 75.9
-    },
-    "mayonnaise": {
-     "price": 129,
-     "title": "Майонез Оліс Столовий 67% д/п",
-     "pack": "1000 г",
-     "packPrice": 129
-    },
-    "pickles": {
-     "price": 114.81,
-     "title": "Огірки «Повна Чаша»® солоні",
-     "pack": "на вагу",
-     "packPrice": 114.81
-    },
-    "cauliflower": {
-     "price": 224,
-     "title": "Капуста цвітна імпорт",
-     "pack": "100 г",
-     "packPrice": 22.4
-    },
-    "broccoli": {
-     "price": 244,
-     "title": "Капуста броколі імпорт",
-     "pack": "100 г",
-     "packPrice": 24.4
-    },
-    "frozen_veg_mix": {
-     "price": 144.97,
-     "title": "Суміш овочів «Премія»® Овочі з шампіньйон швидкозам",
-     "pack": "400 г",
-     "packPrice": 57.99
-    },
-    "pumpkin": {
-     "price": 23.2,
-     "title": "Гарбуз Хоккайдо",
-     "pack": "100 г",
-     "packPrice": 2.32
-    },
-    "eggplant": {
-     "price": 194.7,
-     "title": "Баклажан особливий",
-     "pack": "100 г",
-     "packPrice": 19.47
-    },
-    "parsley": {
-     "price": 649.86,
-     "title": "Петрушка Зелена Країна пучок",
-     "pack": "70 г",
-     "packPrice": 45.49
-    },
-    "green_onion": {
-     "price": 635.57,
-     "title": "Цибуля Зелена Країна зелена пучок",
-     "pack": "70 г",
-     "packPrice": 44.49
-    },
-    "pear": {
-     "price": 62.8,
-     "title": "Груша",
-     "pack": "100 г",
-     "packPrice": 6.28
-    },
-    "mandarin": {
-     "price": 93,
-     "title": "Мандарин Нова",
-     "pack": "100 г",
-     "packPrice": 9.3
-    },
-    "raisins": {
-     "price": 361.15,
-     "title": "Родзинки темні «Премія»®",
-     "pack": "200 г",
-     "packPrice": 72.23
-    },
-    "frozen_berries": {
-     "price": 347.5,
-     "title": "Полуниця Yarofruit заморожена",
-     "pack": "400 г",
-     "packPrice": 139
-    },
-    "oat_cookies": {
-     "price": 159,
-     "title": "Печиво Богуславна вівсяне з насінням льону",
-     "pack": "на вагу",
-     "packPrice": 159
-    },
-    "syrnyky_frozen": {
-     "price": 298,
-     "title": "Сирники Ситий Двір заморожені",
-     "pack": "500 г",
-     "packPrice": 149
-    },
-    "crepes_meat": {
-     "price": 264.48,
-     "title": "Млинці «Левада» з курячим м'ясом",
-     "pack": "310 г",
-     "packPrice": 81.99
-    },
-    "chicken_cutlets_frozen": {
-     "price": 618,
-     "title": "Котлета BeFoodie для бургера куряча в кукурудзяному паніруванні",
-     "pack": "500 г",
-     "packPrice": 309
-    },
-    "nuggets": {
-     "price": 345.45,
-     "title": "Нагетси Ласунка курячі заморожені",
-     "pack": "330 г",
-     "packPrice": 114
-    },
-    "canned_tuna": {
-     "price": 296.84,
-     "title": "Тунець Nixe з горошком",
-     "pack": "320 г",
-     "packPrice": 94.99
-    },
-    "hummus": {
-     "price": 251.96,
-     "title": "Хумус Yofi! з бобових з грибами",
-     "pack": "250 г",
-     "packPrice": 62.99
-    },
-    "tortilla": {
-     "price": 249.96,
-     "title": "Тортилья «Премія»® пшенична",
-     "pack": "240 г",
-     "packPrice": 59.99
-    },
-    "granola": {
-     "price": 366.67,
-     "title": "Гранола AXA хрустка з полуницею",
-     "pack": "330 г",
-     "packPrice": 121
     }
    },
    "metro": {
@@ -1599,29 +1599,29 @@
      "pack": "1000 г",
      "packPrice": 51
     },
-    "flour": {
-     "price": 20.2,
-     "title": "Борошно Aro пшеничне вищий сорт 5кг",
-     "pack": "5000 г",
-     "packPrice": 101
-    },
     "pasta": {
      "price": 33,
      "title": "Макаронні вироби Aro Спіральки 5кг",
      "pack": "5000 г",
      "packPrice": 165
     },
-    "lentils": {
-     "price": 122,
-     "title": "Сочевиця Metro Chef червона 500г",
-     "pack": "500 г",
-     "packPrice": 61
+    "flour": {
+     "price": 20.2,
+     "title": "Борошно Aro пшеничне вищий сорт 5кг",
+     "pack": "5000 г",
+     "packPrice": 101
     },
     "bread": {
      "price": 56.32,
      "title": "Батон Київхліб Золотистий нарізаний 380г",
      "pack": "380 г",
      "packPrice": 21.4
+    },
+    "lentils": {
+     "price": 122,
+     "title": "Сочевиця Metro Chef червона 500г",
+     "pack": "500 г",
+     "packPrice": 61
     },
     "beans": {
      "price": 147.6,
@@ -1630,22 +1630,22 @@
      "packPrice": 369
     },
     "chicken_fillet": {
-     "price": 189,
+     "price": 199,
      "title": "Філе куряче Наша Ряба охолоджене ~1кг",
      "pack": "на вагу",
-     "packPrice": 189
-    },
-    "chicken_thigh": {
-     "price": 150.8,
-     "title": "Стегно куряче Чебатурочка охолоджене 4кг",
-     "pack": "на вагу",
-     "packPrice": 150.8
+     "packPrice": 199
     },
     "mince": {
      "price": 369,
      "title": "Фарш свино-яловичий Metro Chef Український охолоджений ~1кг",
      "pack": "на вагу",
      "packPrice": 369
+    },
+    "chicken_thigh": {
+     "price": 150.8,
+     "title": "Стегно куряче Чебатурочка охолоджене 4кг",
+     "pack": "на вагу",
+     "packPrice": 150.8
     },
     "pork": {
      "price": 139.32,
@@ -1659,17 +1659,17 @@
      "pack": "на вагу",
      "packPrice": 538.92
     },
-    "chicken_liver": {
-     "price": 121.89,
-     "title": "Печінка куряча Українське Курча заморожена 0,7кг",
-     "pack": "700 г",
-     "packPrice": 85.32
-    },
     "hake": {
      "price": 401.74,
      "title": "Філе хека Norven без шкіри глазуроване заморожене",
      "pack": "на вагу",
      "packPrice": 401.74
+    },
+    "chicken_liver": {
+     "price": 121.89,
+     "title": "Печінка куряча Українське Курча заморожена 0,7кг",
+     "pack": "700 г",
+     "packPrice": 85.32
     },
     "herring": {
      "price": 253.34,
@@ -1683,17 +1683,17 @@
      "pack": "360 шт",
      "packPrice": 1526.4
     },
-    "milk": {
-     "price": 46.11,
-     "title": "Молоко Весела Бурьонка ультрапастеризоване 2,5% 900г",
-     "pack": "900 мл",
-     "packPrice": 41.5
-    },
     "kefir": {
      "price": 70.49,
      "title": "Кефір ГаличанськиЙ 2,5% 900г",
      "pack": "900 мл",
      "packPrice": 63.44
+    },
+    "milk": {
+     "price": 46.11,
+     "title": "Молоко Весела Бурьонка ультрапастеризоване 2,5% 900г",
+     "pack": "900 мл",
+     "packPrice": 41.5
     },
     "cottage": {
      "price": 213,
@@ -1707,17 +1707,17 @@
      "pack": "300 г",
      "packPrice": 46.7
     },
-    "butter": {
-     "price": 283.56,
-     "title": "Масло Селянське Екстра солодковершкове 82% 180г",
-     "pack": "180 г",
-     "packPrice": 51.04
-    },
     "cheese": {
      "price": 478.4,
      "title": "Сир Ферма Сметанковий твердий 45% 150г",
      "pack": "150 г",
      "packPrice": 71.76
+    },
+    "butter": {
+     "price": 283.56,
+     "title": "Масло Селянське Екстра солодковершкове 82% 180г",
+     "pack": "180 г",
+     "packPrice": 51.04
     },
     "yogurt": {
      "price": 119,
@@ -1767,17 +1767,17 @@
      "pack": "2500 г",
      "packPrice": 579
     },
-    "garlic": {
-     "price": 206.96,
-     "title": "Часник",
-     "pack": "на вагу",
-     "packPrice": 206.96
-    },
     "zucchini": {
      "price": 89,
      "title": "Кабачок",
      "pack": "на вагу",
      "packPrice": 89
+    },
+    "garlic": {
+     "price": 206.96,
+     "title": "Часник",
+     "pack": "на вагу",
+     "packPrice": 206.96
     },
     "dill": {
      "price": 640,
@@ -1804,10 +1804,10 @@
      "packPrice": 79.9
     },
     "apple": {
-     "price": 24,
+     "price": 26,
      "title": "Яблуко українське",
      "pack": "на вагу",
-     "packPrice": 24
+     "packPrice": 26
     },
     "orange": {
      "price": 82.16,
@@ -1845,17 +1845,17 @@
      "pack": "5000 г",
      "packPrice": 399
     },
-    "peas_canned": {
-     "price": 108.67,
-     "title": "Горошок зелений Fine Life 450г",
-     "pack": "450 г",
-     "packPrice": 48.9
-    },
     "corn_canned": {
      "price": 118.81,
      "title": "Кукурудза Aro цукрова 420г",
      "pack": "420 г",
      "packPrice": 49.9
+    },
+    "peas_canned": {
+     "price": 108.67,
+     "title": "Горошок зелений Fine Life 450г",
+     "pack": "450 г",
+     "packPrice": 48.9
     },
     "walnuts": {
      "price": 556.54,
@@ -1863,17 +1863,17 @@
      "pack": "185 г",
      "packPrice": 102.96
     },
-    "chicken_drumstick": {
-     "price": 101.92,
-     "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
-     "pack": "на вагу",
-     "packPrice": 101.92
-    },
     "sausages": {
      "price": 125,
      "title": "Сосиски Aro Пікантні перший сорт ~1,5кг",
      "pack": "на вагу",
      "packPrice": 125
+    },
+    "chicken_drumstick": {
+     "price": 101.92,
+     "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
+     "pack": "на вагу",
+     "packPrice": 101.92
     },
     "boiled_sausage": {
      "price": 234.36,
@@ -1905,17 +1905,17 @@
      "pack": "800 г",
      "packPrice": 79.5
     },
-    "barley": {
-     "price": 27.1,
-     "title": "Крупа Aro перлова 1кг",
-     "pack": "1000 г",
-     "packPrice": 27.1
-    },
     "pelmeni": {
      "price": 152.38,
      "title": "Пельмені Левада Філейні 800г",
      "pack": "800 г",
      "packPrice": 121.9
+    },
+    "barley": {
+     "price": 27.1,
+     "title": "Крупа Aro перлова 1кг",
+     "pack": "1000 г",
+     "packPrice": 27.1
     },
     "semolina": {
      "price": 28.62,
@@ -1983,17 +1983,17 @@
      "pack": "980 г",
      "packPrice": 62.51
     },
-    "broccoli": {
-     "price": 213.78,
-     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
-     "pack": "2250 г",
-     "packPrice": 481
-    },
     "cauliflower": {
      "price": 165.36,
      "title": "Капуста цвітна",
      "pack": "на вагу",
      "packPrice": 165.36
+    },
+    "broccoli": {
+     "price": 213.78,
+     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
+     "pack": "2250 г",
+     "packPrice": 481
     },
     "frozen_veg_mix": {
      "price": 140.4,
@@ -2026,10 +2026,10 @@
      "packPrice": 60
     },
     "pear": {
-     "price": 82.16,
+     "price": 76.96,
      "title": "Груша",
      "pack": "на вагу",
-     "packPrice": 82.16
+     "packPrice": 76.96
     },
     "mandarin": {
      "price": 68.99,
@@ -2080,22 +2080,22 @@
      "packPrice": 379
     },
     "nuggets": {
-     "price": 339,
-     "title": "Нагетси курячі Metro Chef заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 339
-    },
-    "canned_tuna": {
-     "price": 286.49,
-     "title": "Тунець смугастий Aro подрібнений у розсолі 185г",
-     "pack": "185 г",
-     "packPrice": 53
+     "price": 239.5,
+     "title": "ARO НАГЕТСИ КУРЯЧІ 2КГ",
+     "pack": "2000 г",
+     "packPrice": 479
     },
     "hummus": {
      "price": 316,
      "title": "Хумус Fine Life Традиційний 250г",
      "pack": "250 г",
      "packPrice": 79
+    },
+    "canned_tuna": {
+     "price": 286.49,
+     "title": "Тунець смугастий Aro подрібнений у розсолі 185г",
+     "pack": "185 г",
+     "packPrice": 53
     },
     "tortilla": {
      "price": 223.64,
@@ -2135,17 +2135,17 @@
      "pack": "400 г",
      "packPrice": 19.4
     },
-    "pasta": {
-     "price": 33.2,
-     "title": "Макаронні вироби Ріжки",
-     "pack": "на вагу",
-     "packPrice": 33.2
-    },
     "flour": {
      "price": 19.52,
      "title": "Борошно Auchan пшеничне вищий сорт 5кг",
      "pack": "5000 г",
      "packPrice": 97.6
+    },
+    "pasta": {
+     "price": 33.2,
+     "title": "Макаронні вироби Ріжки",
+     "pack": "на вагу",
+     "packPrice": 33.2
     },
     "lentils": {
      "price": 129,
@@ -2201,17 +2201,23 @@
      "pack": "на вагу",
      "packPrice": 259.4
     },
-    "eggs": {
-     "price": 5.52,
-     "title": "Яйця курячі Auchan столові С1 30шт",
-     "pack": "30 шт",
-     "packPrice": 165.5
-    },
     "herring": {
      "price": 213.3,
      "title": "Оселедець свіжоморожений 300+",
      "pack": "на вагу",
      "packPrice": 213.3
+    },
+    "milk": {
+     "price": 44.33,
+     "title": "Молоко Житомирський Молочний Завод ультрапастеризоване 2,5% 900г",
+     "pack": "900 мл",
+     "packPrice": 39.9
+    },
+    "eggs": {
+     "price": 5.52,
+     "title": "Яйця курячі Auchan столові С1 30шт",
+     "pack": "30 шт",
+     "packPrice": 165.5
     },
     "kefir": {
      "price": 41,
@@ -2225,11 +2231,11 @@
      "pack": "200 г",
      "packPrice": 38.9
     },
-    "milk": {
-     "price": 44.33,
-     "title": "Молоко Житомирський Молочний Завод ультрапастеризоване 2,5% 900г",
-     "pack": "900 мл",
-     "packPrice": 39.9
+    "sour_cream": {
+     "price": 122.25,
+     "title": "Сметана Auchan 15% 400г",
+     "pack": "400 г",
+     "packPrice": 48.9
     },
     "cheese": {
      "price": 399,
@@ -2237,23 +2243,17 @@
      "pack": "на вагу",
      "packPrice": 399
     },
-    "sour_cream": {
-     "price": 126.33,
-     "title": "Сметана Auchan 15% 300г",
-     "pack": "300 г",
-     "packPrice": 37.9
+    "butter": {
+     "price": 388.33,
+     "title": "Масло Щедрий вечір Екстра солодковершкове 82% 180г",
+     "pack": "180 г",
+     "packPrice": 69.9
     },
     "yogurt": {
      "price": 152.6,
      "title": "Йогурт Mlekovita натуральний 3% 1кг",
      "pack": "1000 г",
      "packPrice": 152.6
-    },
-    "butter": {
-     "price": 388.33,
-     "title": "Масло Щедрий вечір Екстра солодковершкове 82% 180г",
-     "pack": "180 г",
-     "packPrice": 69.9
     },
     "potato": {
      "price": 17.9,
@@ -2267,17 +2267,17 @@
      "pack": "на вагу",
      "packPrice": 28.1
     },
-    "cabbage": {
-     "price": 22,
-     "title": "Капуста білокачанна",
-     "pack": "на вагу",
-     "packPrice": 22
-    },
     "onion": {
      "price": 29.3,
      "title": "Цибуля ріпчаста",
      "pack": "на вагу",
      "packPrice": 29.3
+    },
+    "cabbage": {
+     "price": 22,
+     "title": "Капуста білокачанна",
+     "pack": "на вагу",
+     "packPrice": 22
     },
     "beet": {
      "price": 26.9,
@@ -2291,17 +2291,17 @@
      "pack": "850 г",
      "packPrice": 74.5
     },
-    "pepper": {
-     "price": 224.5,
-     "title": "Перець солодкий Auchan різаний швидкозаморожений 400г",
-     "pack": "400 г",
-     "packPrice": 89.8
-    },
     "cucumber": {
      "price": 96.97,
      "title": "Огірки Дари Ланів 3кг",
      "pack": "3000 г",
      "packPrice": 290.9
+    },
+    "pepper": {
+     "price": 224.5,
+     "title": "Перець солодкий Auchan різаний швидкозаморожений 400г",
+     "pack": "400 г",
+     "packPrice": 89.8
     },
     "garlic": {
      "price": 149.9,
@@ -2315,17 +2315,17 @@
      "pack": "на вагу",
      "packPrice": 75.4
     },
-    "mushrooms": {
-     "price": 169.9,
-     "title": "Печериці",
-     "pack": "на вагу",
-     "packPrice": 169.9
-    },
     "dill": {
      "price": 738,
      "title": "Кріп Auchan пучок 50г",
      "pack": "50 г",
      "packPrice": 36.9
+    },
+    "mushrooms": {
+     "price": 169.9,
+     "title": "Печериці",
+     "pack": "на вагу",
+     "packPrice": 169.9
     },
     "sauerkraut": {
      "price": 143.33,
@@ -2333,17 +2333,17 @@
      "pack": "900 г",
      "packPrice": 129
     },
-    "banana": {
-     "price": 79.9,
-     "title": "Банан",
-     "pack": "на вагу",
-     "packPrice": 79.9
-    },
     "apple": {
      "price": 24,
      "title": "Яблуко Україна",
      "pack": "на вагу",
      "packPrice": 24
+    },
+    "banana": {
+     "price": 79.9,
+     "title": "Банан",
+     "pack": "на вагу",
+     "packPrice": 79.9
     },
     "orange": {
      "price": 78.9,
@@ -2357,17 +2357,17 @@
      "pack": "на вагу",
      "packPrice": 84
     },
-    "sunflower_oil": {
-     "price": 90.56,
-     "title": "Олія соняшникова Auchan рафінована 5л",
-     "pack": "5000 мл",
-     "packPrice": 452.8
-    },
     "sugar": {
      "price": 34.49,
      "title": "Цукор Auchan білий кристалічний 10кг",
      "pack": "10000 г",
      "packPrice": 344.9
+    },
+    "sunflower_oil": {
+     "price": 90.56,
+     "title": "Олія соняшникова Auchan рафінована 5л",
+     "pack": "5000 мл",
+     "packPrice": 452.8
     },
     "salt": {
      "price": 17.9,
@@ -2400,10 +2400,10 @@
      "packPrice": 49.9
     },
     "walnuts": {
-     "price": 453.2,
-     "title": "Сир Lemberg Cheese Панір з волоським горіхом ваговий",
-     "pack": "на вагу",
-     "packPrice": 453.2
+     "price": 226.97,
+     "title": "Плетенка Auchan з маковою начинкою та волоськими горіхами 330г",
+     "pack": "330 г",
+     "packPrice": 74.9
     },
     "sausages": {
      "price": 119,
@@ -2423,17 +2423,17 @@
      "pack": "400 г",
      "packPrice": 50.9
     },
-    "pollock": {
-     "price": 285,
-     "title": "Минтай філе свіжоморожене",
-     "pack": "на вагу",
-     "packPrice": 285
-    },
     "mackerel": {
      "price": 489,
      "title": "Скумбрія атлантична свіжоморожена",
      "pack": "на вагу",
      "packPrice": 489
+    },
+    "pollock": {
+     "price": 285,
+     "title": "Минтай філе свіжоморожене",
+     "pack": "на вагу",
+     "packPrice": 285
     },
     "canned_sardines": {
      "price": 230.87,
@@ -2471,6 +2471,12 @@
      "pack": "1000 г",
      "packPrice": 28.8
     },
+    "corn_grits": {
+     "price": 28.9,
+     "title": "Крупа кукурудзяна Auchan шліфована 1кг",
+     "pack": "1000 г",
+     "packPrice": 28.9
+    },
     "bulgur": {
      "price": 59.9,
      "title": "Булгур Auchan 1кг",
@@ -2482,12 +2488,6 @@
      "title": "Горох Auchan колотий першого гатунку 1кг",
      "pack": "1000 г",
      "packPrice": 27.5
-    },
-    "corn_grits": {
-     "price": 28.9,
-     "title": "Крупа кукурудзяна Auchan шліфована 1кг",
-     "pack": "1000 г",
-     "packPrice": 28.9
     },
     "chickpeas": {
      "price": 90.4,
@@ -2525,21 +2525,21 @@
      "pack": "720 г",
      "packPrice": 86.2
     },
-    "cauliflower": {
-     "price": 119,
-     "title": "Капуста цвітна різнокольорова",
-     "pack": "на вагу",
-     "packPrice": 119
-    },
     "broccoli": {
      "price": 331,
      "title": "Капуста броколі Spela заморожена 300г",
      "pack": "300 г",
      "packPrice": 99.3
     },
+    "cauliflower": {
+     "price": 119,
+     "title": "Капуста цвітна різнокольорова",
+     "pack": "на вагу",
+     "packPrice": 119
+    },
     "frozen_veg_mix": {
      "price": 162.38,
-     "title": "Суміш овочева Auchan Гавайська заморожена 800г",
+     "title": "Суміш овочева Auchan Італійська заморожена 800г",
      "pack": "800 г",
      "packPrice": 129.9
     },
@@ -2549,17 +2549,17 @@
      "pack": "на вагу",
      "packPrice": 28.7
     },
-    "eggplant": {
-     "price": 104.1,
-     "title": "Баклажан Геліос",
-     "pack": "на вагу",
-     "packPrice": 104.1
-    },
     "green_onion": {
      "price": 625.33,
      "title": "Цибуля зелена Auchan пучок 75г",
      "pack": "75 г",
      "packPrice": 46.9
+    },
+    "eggplant": {
+     "price": 104.1,
+     "title": "Баклажан Геліос",
+     "pack": "на вагу",
+     "packPrice": 104.1
     },
     "pear": {
      "price": 73,
@@ -2568,10 +2568,10 @@
      "packPrice": 73
     },
     "mandarin": {
-     "price": 79.9,
-     "title": "Мандарин Нова",
+     "price": 62.9,
+     "title": "Мандарин Туреччина",
      "pack": "на вагу",
-     "packPrice": 79.9
+     "packPrice": 62.9
     },
     "raisins": {
      "price": 229,
@@ -2579,17 +2579,17 @@
      "pack": "на вагу",
      "packPrice": 229
     },
-    "oat_cookies": {
-     "price": 129.9,
-     "title": "Печиво Auchan вівсяне",
-     "pack": "на вагу",
-     "packPrice": 129.9
-    },
     "frozen_berries": {
      "price": 199.5,
      "title": "Суміш фруктово-ягідна Auchan Компотна швидкозаморожена 400г",
      "pack": "400 г",
      "packPrice": 79.8
+    },
+    "oat_cookies": {
+     "price": 129.9,
+     "title": "Печиво Auchan вівсяне",
+     "pack": "на вагу",
+     "packPrice": 129.9
     },
     "syrnyky_frozen": {
      "price": 379.77,
@@ -2598,10 +2598,10 @@
      "packPrice": 167.1
     },
     "crepes_meat": {
-     "price": 238.92,
-     "title": "Млинці Хуторок Французькі з куркою 370г",
+     "price": 240.54,
+     "title": "Млинці Laska Ма-ню-ням з курячим м'ясом 370г",
      "pack": "370 г",
-     "packPrice": 88.4
+     "packPrice": 89
     },
     "vareniki_cottage": {
      "price": 170.86,
@@ -2627,17 +2627,17 @@
      "pack": "500 г",
      "packPrice": 79.9
     },
-    "hummus": {
-     "price": 203,
-     "title": "Хумус Fimtad консервований 400г",
-     "pack": "400 г",
-     "packPrice": 81.2
-    },
     "canned_tuna": {
      "price": 291.25,
      "title": "Тунець Auchan натуральний 240г",
      "pack": "240 г",
      "packPrice": 69.9
+    },
+    "hummus": {
+     "price": 203,
+     "title": "Хумус Fimtad консервований 400г",
+     "pack": "400 г",
+     "packPrice": 81.2
     },
     "tortilla": {
      "price": 87.29,
@@ -2679,7 +2679,7 @@
     },
     "pasta": {
      "price": 62.5,
-     "title": "Макаронні вироби Хуторок Мушлі 800г",
+     "title": "Макаронні вироби Хуторок Спіралі 800г",
      "pack": "800 г",
      "packPrice": 50
     },
@@ -2688,6 +2688,12 @@
      "title": "Борошно пшеничне Краще вищий сорт 1,8кг",
      "pack": "1800 г",
      "packPrice": 48.5
+    },
+    "bread": {
+     "price": 73.68,
+     "title": "Батон Київхліб Золотистий нарізаний 380г",
+     "pack": "380 г",
+     "packPrice": 28
     },
     "lentils": {
      "price": 155.71,
@@ -2701,23 +2707,17 @@
      "pack": "500 г",
      "packPrice": 82
     },
-    "bread": {
-     "price": 73.68,
-     "title": "Батон Київхліб Золотистий нарізаний 380г",
-     "pack": "380 г",
-     "packPrice": 28
+    "chicken_fillet": {
+     "price": 249,
+     "title": "Філе куряче охолоджене",
+     "pack": "на вагу",
+     "packPrice": 249
     },
     "chicken_thigh": {
      "price": 139,
      "title": "Стегно куряче охолоджене",
      "pack": "на вагу",
      "packPrice": 139
-    },
-    "chicken_fillet": {
-     "price": 249,
-     "title": "Філе куряче охолоджене",
-     "pack": "на вагу",
-     "packPrice": 249
     },
     "pork": {
      "price": 234,
@@ -2798,10 +2798,10 @@
      "packPrice": 58.5
     },
     "potato": {
-     "price": 27,
-     "title": "Картопля",
+     "price": 28.5,
+     "title": "Картопля фасовка",
      "pack": "на вагу",
-     "packPrice": 27
+     "packPrice": 28.5
     },
     "carrot": {
      "price": 35.5,
@@ -2833,29 +2833,29 @@
      "pack": "850 г",
      "packPrice": 79
     },
-    "cucumber": {
-     "price": 88.33,
-     "title": "Огірки Дари Ланів 3кг",
-     "pack": "3000 г",
-     "packPrice": 265
-    },
     "pepper": {
      "price": 239.08,
      "title": "Перець Верес солодкий 435г",
      "pack": "435 г",
      "packPrice": 104
     },
-    "zucchini": {
-     "price": 106,
-     "title": "Кабачок + цукіні",
-     "pack": "на вагу",
-     "packPrice": 106
+    "cucumber": {
+     "price": 88.33,
+     "title": "Огірки Дари Ланів 3кг",
+     "pack": "3000 г",
+     "packPrice": 265
     },
     "garlic": {
      "price": 187.5,
      "title": "Часник",
      "pack": "на вагу",
      "packPrice": 187.5
+    },
+    "zucchini": {
+     "price": 106,
+     "title": "Кабачок + цукіні",
+     "pack": "на вагу",
+     "packPrice": 106
     },
     "dill": {
      "price": 407.14,
@@ -2864,10 +2864,10 @@
      "packPrice": 28.5
     },
     "mushrooms": {
-     "price": 219,
+     "price": 227.5,
      "title": "Печериці",
      "pack": "на вагу",
-     "packPrice": 219
+     "packPrice": 227.5
     },
     "sauerkraut": {
      "price": 145,
@@ -2876,10 +2876,10 @@
      "packPrice": 130.5
     },
     "banana": {
-     "price": 79.5,
+     "price": 85.5,
      "title": "Банан",
      "pack": "на вагу",
-     "packPrice": 79.5
+     "packPrice": 85.5
     },
     "apple": {
      "price": 34.5,
@@ -2899,17 +2899,17 @@
      "pack": "на вагу",
      "packPrice": 121.5
     },
-    "sugar": {
-     "price": 45.9,
-     "title": "Цукор Саркара продукт білий кристалічний 5кг",
-     "pack": "5000 г",
-     "packPrice": 229.5
-    },
     "sunflower_oil": {
      "price": 113.6,
      "title": "Олія соняшникова Олейна Традиційна рафінована 5л",
      "pack": "5000 мл",
      "packPrice": 568
+    },
+    "sugar": {
+     "price": 45.9,
+     "title": "Цукор Саркара продукт білий кристалічний 5кг",
+     "pack": "5000 г",
+     "packPrice": 229.5
     },
     "tomato_paste": {
      "price": 171.43,
@@ -2959,17 +2959,17 @@
      "pack": "на вагу",
      "packPrice": 180
     },
-    "pollock": {
-     "price": 276,
-     "title": "Минтай тушка без голови свіжоморожений",
-     "pack": "на вагу",
-     "packPrice": 276
-    },
     "mackerel": {
      "price": 277.5,
      "title": "Скумбрія Альбакор Тихоокеанська тушка з головою свіжоморожена",
      "pack": "на вагу",
      "packPrice": 277.5
+    },
+    "pollock": {
+     "price": 276,
+     "title": "Минтай тушка без голови свіжоморожений",
+     "pack": "на вагу",
+     "packPrice": 276
     },
     "canned_sardines": {
      "price": 318.75,
@@ -2989,17 +2989,17 @@
      "pack": "800 г",
      "packPrice": 116.5
     },
+    "pelmeni": {
+     "price": 138.33,
+     "title": "Пельмені Levada Кожум'яка 600г",
+     "pack": "600 г",
+     "packPrice": 83
+    },
     "barley": {
      "price": 43,
      "title": "Крупа Зерновита перлова 1кг",
      "pack": "1000 г",
      "packPrice": 43
-    },
-    "pelmeni": {
-     "price": 138.33,
-     "title": "Пельмені Levada Козак Мамай 600г",
-     "pack": "600 г",
-     "packPrice": 83
     },
     "semolina": {
      "price": 38.5,
@@ -3025,6 +3025,12 @@
      "pack": "400 г",
      "packPrice": 47
     },
+    "canned_beans": {
+     "price": 217.5,
+     "title": "Квасоля червона Casa Rinaldi Red Kidney 400г",
+     "pack": "400 г",
+     "packPrice": 87
+    },
     "split_peas": {
      "price": 30,
      "title": "Крупа Саркара продукт горох колотий 1кг",
@@ -3037,11 +3043,11 @@
      "pack": "475 г",
      "packPrice": 39
     },
-    "canned_beans": {
-     "price": 217.5,
-     "title": "Квасоля червона Casa Rinaldi Red Kidney 400г",
-     "pack": "400 г",
-     "packPrice": 87
+    "lavash": {
+     "price": 118.57,
+     "title": "Лаваш грузинський 350г",
+     "pack": "350 г",
+     "packPrice": 41.5
     },
     "ryazhenka": {
      "price": 57.14,
@@ -3049,11 +3055,11 @@
      "pack": "840 г",
      "packPrice": 48
     },
-    "lavash": {
-     "price": 118.57,
-     "title": "Лаваш грузинський 350г",
-     "pack": "350 г",
-     "packPrice": 41.5
+    "pickles": {
+     "price": 100.69,
+     "title": "Огірки та помідори Eko'ol мариновані асорті 720мл",
+     "pack": "720 г",
+     "packPrice": 72.5
     },
     "mayonnaise": {
      "price": 140,
@@ -3061,29 +3067,23 @@
      "pack": "200 г",
      "packPrice": 28
     },
-    "pickles": {
-     "price": 100.69,
-     "title": "Огірки та помідори Eko'ol мариновані асорті 720мл",
-     "pack": "720 г",
-     "packPrice": 72.5
-    },
     "cauliflower": {
      "price": 124,
      "title": "Капуста цвітна Poltino свіжоморожена",
      "pack": "на вагу",
      "packPrice": 124
     },
-    "frozen_veg_mix": {
-     "price": 85.5,
-     "title": "Суміш овочева Гавайська Хорека Групп заморожена",
-     "pack": "на вагу",
-     "packPrice": 85.5
-    },
     "broccoli": {
      "price": 308.75,
      "title": "Капуста броколі Vici заморожена 400г",
      "pack": "400 г",
      "packPrice": 123.5
+    },
+    "frozen_veg_mix": {
+     "price": 85.5,
+     "title": "Суміш овочева Гавайська Хорека Групп заморожена",
+     "pack": "на вагу",
+     "packPrice": 85.5
     },
     "pumpkin": {
      "price": 34.5,
@@ -3098,16 +3098,16 @@
      "packPrice": 35.5
     },
     "parsley": {
-     "price": 656.5,
+     "price": 802,
      "title": "Петрушка листова фасовка",
      "pack": "на вагу",
-     "packPrice": 656.5
+     "packPrice": 802
     },
     "green_onion": {
-     "price": 624,
+     "price": 802,
      "title": "Цибуля зелена фасовка",
      "pack": "на вагу",
-     "packPrice": 624
+     "packPrice": 802
     },
     "pear": {
      "price": 103,
@@ -3157,17 +3157,17 @@
      "pack": "400 г",
      "packPrice": 85
     },
-    "fish_fingers": {
-     "price": 298.5,
-     "title": "Палички рибні Vici в паніровці заморожені",
-     "pack": "на вагу",
-     "packPrice": 298.5
-    },
     "chicken_cutlets_frozen": {
      "price": 274.29,
      "title": "Котлета куряча Пан Ситник заморожена 350г",
      "pack": "350 г",
      "packPrice": 96
+    },
+    "fish_fingers": {
+     "price": 298.5,
+     "title": "Палички рибні Vici в паніровці заморожені",
+     "pack": "на вагу",
+     "packPrice": 298.5
     },
     "nuggets": {
      "price": 270.59,
@@ -3175,29 +3175,29 @@
      "pack": "340 г",
      "packPrice": 92
     },
+    "canned_tuna": {
+     "price": 525,
+     "title": "Тунець Oscar у власному соку 140г",
+     "pack": "140 г",
+     "packPrice": 73.5
+    },
     "hummus": {
      "price": 288.64,
-     "title": "Хумус Kochubey's Oaks з грибами 220г",
+     "title": "Хумус Kochubey's Oaks з томатами і базиліком 220г",
      "pack": "220 г",
      "packPrice": 63.5
-    },
-    "canned_tuna": {
-     "price": 408.82,
-     "title": "Тунець Tropic Life подрібнений у рослинній олії 170г",
-     "pack": "170 г",
-     "packPrice": 69.5
-    },
-    "granola": {
-     "price": 284.85,
-     "title": "Гранола AXA з шоколадом і бананом 330г",
-     "pack": "330 г",
-     "packPrice": 94
     },
     "tortilla": {
      "price": 227.5,
      "title": "Тортилья Київхліб Tia Tortilla Olive оливкова з чіа та льоном 200г",
      "pack": "200 г",
      "packPrice": 45.5
+    },
+    "granola": {
+     "price": 284.85,
+     "title": "Гранола AXA з шоколадом і бананом 330г",
+     "pack": "330 г",
+     "packPrice": 94
     }
    },
    "ultramarket": {
@@ -3233,7 +3233,7 @@
     },
     "pasta": {
      "price": 62.5,
-     "title": "Макаронні вироби Хуторок Пера 800г",
+     "title": "Макаронні вироби Хуторок Мушлі 800г",
      "pack": "800 г",
      "packPrice": 50
     },
@@ -3333,23 +3333,23 @@
      "pack": "на вагу",
      "packPrice": 472.5
     },
-    "butter": {
-     "price": 455.56,
-     "title": "Масло Burynko солодковершкове 72,5% 180г",
-     "pack": "180 г",
-     "packPrice": 82
-    },
     "yogurt": {
      "price": 146.25,
      "title": "Йогурт Mlekovita Грецький натуральний 10% 400г",
      "pack": "400 г",
      "packPrice": 58.5
     },
+    "butter": {
+     "price": 455.56,
+     "title": "Масло Burynko солодковершкове 72,5% 180г",
+     "pack": "180 г",
+     "packPrice": 82
+    },
     "potato": {
-     "price": 27,
-     "title": "Картопля",
+     "price": 28.5,
+     "title": "Картопля фасовка",
      "pack": "на вагу",
-     "packPrice": 27
+     "packPrice": 28.5
     },
     "carrot": {
      "price": 35.5,
@@ -3357,17 +3357,17 @@
      "pack": "на вагу",
      "packPrice": 35.5
     },
-    "cabbage": {
-     "price": 36,
-     "title": "Капуста молода",
-     "pack": "на вагу",
-     "packPrice": 36
-    },
     "onion": {
      "price": 37.5,
      "title": "Цибуля",
      "pack": "на вагу",
      "packPrice": 37.5
+    },
+    "cabbage": {
+     "price": 36,
+     "title": "Капуста молода",
+     "pack": "на вагу",
+     "packPrice": 36
     },
     "beet": {
      "price": 23.5,
@@ -3381,23 +3381,17 @@
      "pack": "850 г",
      "packPrice": 79
     },
-    "pepper": {
-     "price": 239.08,
-     "title": "Перець Верес солодкий 435г",
-     "pack": "435 г",
-     "packPrice": 104
-    },
     "cucumber": {
      "price": 88.33,
      "title": "Огірки Дари Ланів 3кг",
      "pack": "3000 г",
      "packPrice": 265
     },
-    "zucchini": {
-     "price": 106,
-     "title": "Кабачок + цукіні",
-     "pack": "на вагу",
-     "packPrice": 106
+    "pepper": {
+     "price": 239.08,
+     "title": "Перець Верес солодкий 435г",
+     "pack": "435 г",
+     "packPrice": 104
     },
     "garlic": {
      "price": 187.5,
@@ -3405,11 +3399,11 @@
      "pack": "на вагу",
      "packPrice": 187.5
     },
-    "mushrooms": {
-     "price": 219,
-     "title": "Печериці",
+    "zucchini": {
+     "price": 106,
+     "title": "Кабачок + цукіні",
      "pack": "на вагу",
-     "packPrice": 219
+     "packPrice": 106
     },
     "dill": {
      "price": 407.14,
@@ -3417,17 +3411,23 @@
      "pack": "70 г",
      "packPrice": 28.5
     },
+    "mushrooms": {
+     "price": 227.5,
+     "title": "Печериці",
+     "pack": "на вагу",
+     "packPrice": 227.5
+    },
+    "banana": {
+     "price": 85.5,
+     "title": "Банан",
+     "pack": "на вагу",
+     "packPrice": 85.5
+    },
     "sauerkraut": {
      "price": 145,
      "title": "Капуста квашена Грінвіль з морквою 900г",
      "pack": "900 г",
      "packPrice": 130.5
-    },
-    "banana": {
-     "price": 79.5,
-     "title": "Банан",
-     "pack": "на вагу",
-     "packPrice": 79.5
     },
     "apple": {
      "price": 34.5,
@@ -3489,17 +3489,17 @@
      "pack": "250 г",
      "packPrice": 117
     },
-    "chicken_drumstick": {
-     "price": 98,
-     "title": "Гомілка куряча охолоджена",
-     "pack": "на вагу",
-     "packPrice": 98
-    },
     "sausages": {
      "price": 133.33,
      "title": "Сосиски Ятрань Студентські варені перший сорт 435г",
      "pack": "435 г",
      "packPrice": 58
+    },
+    "chicken_drumstick": {
+     "price": 98,
+     "title": "Гомілка куряча охолоджена",
+     "pack": "на вагу",
+     "packPrice": 98
     },
     "boiled_sausage": {
      "price": 180,
@@ -3507,17 +3507,17 @@
      "pack": "на вагу",
      "packPrice": 180
     },
-    "mackerel": {
-     "price": 277.5,
-     "title": "Скумбрія Альбакор Тихоокеанська тушка з головою свіжоморожена",
-     "pack": "на вагу",
-     "packPrice": 277.5
-    },
     "pollock": {
      "price": 276,
      "title": "Минтай тушка без голови свіжоморожений",
      "pack": "на вагу",
      "packPrice": 276
+    },
+    "mackerel": {
+     "price": 277.5,
+     "title": "Скумбрія Альбакор Тихоокеанська тушка з головою свіжоморожена",
+     "pack": "на вагу",
+     "packPrice": 277.5
     },
     "canned_sardines": {
      "price": 318.75,
@@ -3531,12 +3531,6 @@
      "pack": "на вагу",
      "packPrice": 269.5
     },
-    "pelmeni": {
-     "price": 138.33,
-     "title": "Пельмені Levada Козак Мамай 600г",
-     "pack": "600 г",
-     "packPrice": 83
-    },
     "dumplings_potato": {
      "price": 145.63,
      "title": "Вареники Левада з картоплею та грибами 800г",
@@ -3548,6 +3542,12 @@
      "title": "Крупа Зерновита перлова 1кг",
      "pack": "1000 г",
      "packPrice": 43
+    },
+    "pelmeni": {
+     "price": 138.33,
+     "title": "Пельмені Levada Козак Мамай 600г",
+     "pack": "600 г",
+     "packPrice": 83
     },
     "semolina": {
      "price": 38.5,
@@ -3579,29 +3579,29 @@
      "pack": "1000 г",
      "packPrice": 30
     },
-    "canned_beans": {
-     "price": 276.25,
-     "title": "Квасоля Bonduelle біла консервована 400г",
-     "pack": "400 г",
-     "packPrice": 110.5
-    },
     "rye_bread": {
      "price": 82.11,
      "title": "Хліб Київхліб Литовський житній половинка нарізка 475г",
      "pack": "475 г",
      "packPrice": 39
     },
-    "lavash": {
-     "price": 118.57,
-     "title": "Лаваш грузинський 350г",
-     "pack": "350 г",
-     "packPrice": 41.5
+    "canned_beans": {
+     "price": 276.25,
+     "title": "Квасоля Bonduelle біла консервована 400г",
+     "pack": "400 г",
+     "packPrice": 110.5
     },
     "ryazhenka": {
      "price": 57.14,
      "title": "Ряжанка Ферма 3,2% 840г",
      "pack": "840 г",
      "packPrice": 48
+    },
+    "lavash": {
+     "price": 118.57,
+     "title": "Лаваш грузинський 350г",
+     "pack": "350 г",
+     "packPrice": 41.5
     },
     "mayonnaise": {
      "price": 140,
@@ -3646,22 +3646,16 @@
      "packPrice": 113.5
     },
     "parsley": {
-     "price": 656.5,
+     "price": 802,
      "title": "Петрушка листова фасовка",
      "pack": "на вагу",
-     "packPrice": 656.5
+     "packPrice": 802
     },
     "green_onion": {
-     "price": 624,
+     "price": 802,
      "title": "Цибуля зелена фасовка",
      "pack": "на вагу",
-     "packPrice": 624
-    },
-    "pear": {
-     "price": 103,
-     "title": "Груша Українська",
-     "pack": "на вагу",
-     "packPrice": 103
+     "packPrice": 802
     },
     "mandarin": {
      "price": 100,
@@ -3675,17 +3669,29 @@
      "pack": "на вагу",
      "packPrice": 250
     },
-    "frozen_berries": {
-     "price": 127,
-     "title": "Полуниця Хорека Групп швидкозаморожена",
+    "pear": {
+     "price": 103,
+     "title": "Груша Українська",
      "pack": "на вагу",
-     "packPrice": 127
+     "packPrice": 103
     },
     "oat_cookies": {
      "price": 181.25,
      "title": "Печиво Союз-Кондитер Вівсяне класичне 400г",
      "pack": "400 г",
      "packPrice": 72.5
+    },
+    "frozen_berries": {
+     "price": 127,
+     "title": "Полуниця Хорека Групп швидкозаморожена",
+     "pack": "на вагу",
+     "packPrice": 127
+    },
+    "crepes_meat": {
+     "price": 204.05,
+     "title": "Млинці Хуторок Французькі з куркою 370г",
+     "pack": "370 г",
+     "packPrice": 75.5
     },
     "syrnyky_frozen": {
      "price": 358.75,
@@ -3698,12 +3704,6 @@
      "title": "Вареники Левада з солодким сиром 400г",
      "pack": "400 г",
      "packPrice": 85
-    },
-    "crepes_meat": {
-     "price": 204.05,
-     "title": "Млинці Хуторок Французькі з куркою 370г",
-     "pack": "370 г",
-     "packPrice": 75.5
     },
     "fish_fingers": {
      "price": 298.5,
@@ -3729,17 +3729,17 @@
      "pack": "170 г",
      "packPrice": 69.5
     },
+    "hummus": {
+     "price": 288.64,
+     "title": "Хумус Kochubey's Oaks з томатами і базиліком 220г",
+     "pack": "220 г",
+     "packPrice": 63.5
+    },
     "tortilla": {
      "price": 227.5,
      "title": "Тортилья Київхліб Tia Tortilla Olive оливкова з чіа та льоном 200г",
      "pack": "200 г",
      "packPrice": 45.5
-    },
-    "hummus": {
-     "price": 288.64,
-     "title": "Хумус Kochubey's Oaks з грибами 220г",
-     "pack": "220 г",
-     "packPrice": 63.5
     },
     "granola": {
      "price": 284.85,
@@ -3785,17 +3785,17 @@
      "pack": "2000 г",
      "packPrice": 40.6
     },
-    "lentils": {
-     "price": 144.4,
-     "title": "Сочевиця Art Foods червона 500г",
-     "pack": "500 г",
-     "packPrice": 72.2
-    },
     "bread": {
      "price": 62.89,
      "title": "Батон Формула Смаку Домашній нарізаний 450г",
      "pack": "450 г",
      "packPrice": 28.3
+    },
+    "lentils": {
+     "price": 144.4,
+     "title": "Сочевиця Art Foods червона 500г",
+     "pack": "500 г",
+     "packPrice": 72.2
     },
     "beans": {
      "price": 129,
@@ -3815,17 +3815,17 @@
      "pack": "на вагу",
      "packPrice": 109.9
     },
-    "beef": {
-     "price": 429,
-     "title": "Лопатка яловича охолоджена",
-     "pack": "на вагу",
-     "packPrice": 429
-    },
     "pork": {
      "price": 189,
      "title": "Лопатка свиняча охолоджена",
      "pack": "на вагу",
      "packPrice": 189
+    },
+    "beef": {
+     "price": 429,
+     "title": "Лопатка яловича охолоджена",
+     "pack": "на вагу",
+     "packPrice": 429
     },
     "chicken_liver": {
      "price": 134,
@@ -3851,23 +3851,17 @@
      "pack": "10 шт",
      "packPrice": 54.9
     },
-    "milk": {
-     "price": 48.7,
-     "title": "Молоко пастеризоване 2,5% 500г",
-     "pack": "500 мл",
-     "packPrice": 24.35
-    },
     "kefir": {
      "price": 58.88,
      "title": "Кефір Перший Ряд 2,5% 900г",
      "pack": "900 мл",
      "packPrice": 52.99
     },
-    "cottage": {
-     "price": 248.29,
-     "title": "Сир кисломолочний Молокія 5% 350г",
-     "pack": "350 г",
-     "packPrice": 86.9
+    "milk": {
+     "price": 48.7,
+     "title": "Молоко пастеризоване 2,5% 500г",
+     "pack": "500 мл",
+     "packPrice": 24.35
     },
     "sour_cream": {
      "price": 142.83,
@@ -3875,23 +3869,29 @@
      "pack": "350 г",
      "packPrice": 49.99
     },
+    "cottage": {
+     "price": 248.29,
+     "title": "Сир кисломолочний Молокія 5% 350г",
+     "pack": "350 г",
+     "packPrice": 86.9
+    },
     "cheese": {
      "price": 429.1,
-     "title": "Сир Вись Традиційний твердий 50%",
+     "title": "Сир Вись Сметанковий твердий 50%",
      "pack": "на вагу",
      "packPrice": 429.1
-    },
-    "butter": {
-     "price": 499.94,
-     "title": "Масло Галичина Селянське солодковершкове 72,6% 180г",
-     "pack": "180 г",
-     "packPrice": 89.99
     },
     "yogurt": {
      "price": 176.25,
      "title": "Йогурт Mlekovita Грецький натуральний 10% 400г",
      "pack": "400 г",
      "packPrice": 70.5
+    },
+    "butter": {
+     "price": 499.94,
+     "title": "Масло Галичина Селянське солодковершкове 72,6% 180г",
+     "pack": "180 г",
+     "packPrice": 89.99
     },
     "potato": {
      "price": 17.9,
@@ -3923,29 +3923,29 @@
      "pack": "700 г",
      "packPrice": 114.1
     },
-    "pepper": {
-     "price": 239.9,
-     "title": "Перець Капія Червоний солодкий",
-     "pack": "на вагу",
-     "packPrice": 239.9
-    },
     "cucumber": {
      "price": 169.9,
      "title": "Огірок колючий",
      "pack": "на вагу",
      "packPrice": 169.9
     },
-    "garlic": {
-     "price": 139.9,
-     "title": "Часник молодий",
+    "pepper": {
+     "price": 239.9,
+     "title": "Перець Капія Червоний солодкий",
      "pack": "на вагу",
-     "packPrice": 139.9
+     "packPrice": 239.9
     },
     "zucchini": {
      "price": 39.9,
      "title": "Кабачок Цукіні",
      "pack": "на вагу",
      "packPrice": 39.9
+    },
+    "garlic": {
+     "price": 139.9,
+     "title": "Часник молодий",
+     "pack": "на вагу",
+     "packPrice": 139.9
     },
     "mushrooms": {
      "price": 169.9,
@@ -3983,17 +3983,17 @@
      "pack": "на вагу",
      "packPrice": 79.9
     },
-    "sugar": {
-     "price": 29.9,
-     "title": "Цукор білий",
-     "pack": "на вагу",
-     "packPrice": 29.9
-    },
     "sunflower_oil": {
      "price": 94,
      "title": "Олія соняшникова Еко Маркет рафінована 850мл",
      "pack": "850 мл",
      "packPrice": 79.9
+    },
+    "sugar": {
+     "price": 29.9,
+     "title": "Цукор білий",
+     "pack": "на вагу",
+     "packPrice": 29.9
     },
     "salt": {
      "price": 25.7,
@@ -4229,17 +4229,17 @@
      "pack": "333 г",
      "packPrice": 134.7
     },
-    "canned_tuna": {
-     "price": 487.5,
-     "title": "Тунець Tropic Life Great Ocean подрібнений у власносу соку 160мл",
-     "pack": "160 г",
-     "packPrice": 78
-    },
     "hummus": {
      "price": 272.68,
      "title": "Хумус Kochubey's Oaks з грибами 220г",
      "pack": "220 г",
      "packPrice": 59.99
+    },
+    "canned_tuna": {
+     "price": 487.5,
+     "title": "Тунець Tropic Life Great Ocean подрібнений у власносу соку 160мл",
+     "pack": "160 г",
+     "packPrice": 78
     },
     "tortilla": {
      "price": 387.08,
@@ -4294,10 +4294,10 @@
      "packPrice": 22.99
     },
     "bread": {
-     "price": 67.17,
-     "title": "Батон Цар-Хліб Нива нарізаний",
+     "price": 54.97,
+     "title": "Батон Цар-Хліб Традиційний",
      "pack": "400 г",
-     "packPrice": 26.87
+     "packPrice": 21.99
     },
     "chicken_fillet": {
      "price": 189,
@@ -4354,10 +4354,10 @@
      "packPrice": 77.99
     },
     "milk": {
-     "price": 48.88,
-     "title": "Молоко «Селянське» питне ультрапастеризоване 2,5%",
+     "price": 41,
+     "title": "Молоко «Галичина» «З чистих Карпат» 2,5%",
      "pack": "900 мл",
-     "packPrice": 43.99
+     "packPrice": 36.9
     },
     "kefir": {
      "price": 58.81,
@@ -4479,6 +4479,12 @@
      "pack": "100 г",
      "packPrice": 8.9
     },
+    "lemon": {
+     "price": 76.3,
+     "title": "Лимон",
+     "pack": "100 г",
+     "packPrice": 7.63
+    },
     "sunflower_oil": {
      "price": 93,
      "title": "Олія соняшникова «Повна Чаша»® рафінована",
@@ -4552,10 +4558,10 @@
      "packPrice": 339
     },
     "crab_sticks": {
-     "price": 347.5,
-     "title": "Палички крабові Адміральські заморожені",
-     "pack": "400 г",
-     "packPrice": 139
+     "price": 328,
+     "title": "Палички крабові Aqua Vita охолоджені",
+     "pack": "200 г",
+     "packPrice": 65.6
     },
     "dumplings_potato": {
      "price": 221.22,
@@ -4577,7 +4583,7 @@
     },
     "bulgur": {
      "price": 99,
-     "title": "Булгур Attuale крупний",
+     "title": "Булгур Attuale середній",
      "pack": "на вагу",
      "packPrice": 99
     },
@@ -4648,10 +4654,10 @@
      "packPrice": 62.99
     },
     "pumpkin": {
-     "price": 42,
-     "title": "Гарбуз Джамбук",
+     "price": 31,
+     "title": "Гарбуз",
      "pack": "100 г",
-     "packPrice": 4.2
+     "packPrice": 3.1
     },
     "eggplant": {
      "price": 194.7,
@@ -4666,10 +4672,10 @@
      "packPrice": 44.49
     },
     "green_onion": {
-     "price": 621.29,
+     "price": 714.14,
      "title": "Цибуля зелена пучок",
      "pack": "70 г",
-     "packPrice": 43.49
+     "packPrice": 49.99
     },
     "pear": {
      "price": 139.4,
@@ -4678,10 +4684,10 @@
      "packPrice": 13.94
     },
     "mandarin": {
-     "price": 93,
-     "title": "Мандарин Нова",
+     "price": 86,
+     "title": "Мандарин Сатсума",
      "pack": "100 г",
-     "packPrice": 9.3
+     "packPrice": 8.6
     },
     "raisins": {
      "price": 361.15,
@@ -4707,12 +4713,6 @@
      "pack": "на вагу",
      "packPrice": 199
     },
-    "crepes_meat": {
-     "price": 264.48,
-     "title": "Млинці «Левада» з курячим м'ясом",
-     "pack": "310 г",
-     "packPrice": 81.99
-    },
     "chicken_cutlets_frozen": {
      "price": 511.2,
      "title": "Курячі котлети",
@@ -4732,10 +4732,10 @@
      "packPrice": 94.99
     },
     "hummus": {
-     "price": 251.96,
-     "title": "Хумус Yofi! з бобових з грибами",
+     "price": 309.56,
+     "title": "Хумус YoFi! зі смаженим часником",
      "pack": "250 г",
-     "packPrice": 62.99
+     "packPrice": 77.39
     },
     "tortilla": {
      "price": 249.96,
@@ -4763,17 +4763,17 @@
      "pack": "1000 г",
      "packPrice": 52.99
     },
-    "millet": {
-     "price": 50.99,
-     "title": "Крупа пшоно Marka Promo 1кг",
-     "pack": "1000 г",
-     "packPrice": 50.99
-    },
     "oats": {
      "price": 46.98,
      "title": "Пластівці вівсяні Marka Promo швидкого приготування 500г",
      "pack": "500 г",
      "packPrice": 23.49
+    },
+    "millet": {
+     "price": 50.99,
+     "title": "Крупа пшоно Marka Promo 1кг",
+     "pack": "1000 г",
+     "packPrice": 50.99
     },
     "flour": {
      "price": 20.55,
@@ -4866,16 +4866,16 @@
      "packPrice": 43.99
     },
     "cottage": {
-     "price": 199.97,
-     "title": "Сир кисломолочний РадиМо 9% 350г",
+     "price": 197.11,
+     "title": "Сир кисломолочний Молочний Острів Зернистий 5% 350г",
      "pack": "350 г",
-     "packPrice": 69.99
+     "packPrice": 68.99
     },
     "sour_cream": {
-     "price": 134.98,
-     "title": "Сметана Молочне Диво 15% 400г",
-     "pack": "400 г",
-     "packPrice": 53.99
+     "price": 137.11,
+     "title": "Сметана 15% 350г",
+     "pack": "350 г",
+     "packPrice": 47.99
     },
     "cheese": {
      "price": 459,
@@ -4937,17 +4937,17 @@
      "pack": "на вагу",
      "packPrice": 69.99
     },
-    "garlic": {
-     "price": 154,
-     "title": "Часник",
-     "pack": "на вагу",
-     "packPrice": 154
-    },
     "zucchini": {
      "price": 129,
      "title": "Кабачки барбекю",
      "pack": "на вагу",
      "packPrice": 129
+    },
+    "garlic": {
+     "price": 154,
+     "title": "Часник",
+     "pack": "на вагу",
+     "packPrice": 154
     },
     "dill": {
      "price": 649.9,
@@ -4979,17 +4979,17 @@
      "pack": "на вагу",
      "packPrice": 59.99
     },
+    "lemon": {
+     "price": 89.99,
+     "title": "Лимон",
+     "pack": "на вагу",
+     "packPrice": 89.99
+    },
     "sunflower_oil": {
      "price": 70.2,
      "title": "Олія соняшникова Оліяр рафінована 1л",
      "pack": "1000 мл",
      "packPrice": 70.2
-    },
-    "lemon": {
-     "price": 99,
-     "title": "Лимон",
-     "pack": "на вагу",
-     "packPrice": 99
     },
     "sugar": {
      "price": 31.49,
@@ -5033,17 +5033,17 @@
      "pack": "на вагу",
      "packPrice": 499
     },
-    "sausages": {
-     "price": 119,
-     "title": "Сосиски Ятрань Апетитні варені перший сорт",
-     "pack": "на вагу",
-     "packPrice": 119
-    },
     "chicken_drumstick": {
      "price": 99.99,
      "title": "Гомілка курчати-бройлера охолоджена",
      "pack": "на вагу",
      "packPrice": 99.99
+    },
+    "sausages": {
+     "price": 119,
+     "title": "Сосиски Ятрань Апетитні варені перший сорт",
+     "pack": "на вагу",
+     "packPrice": 119
     },
     "boiled_sausage": {
      "price": 114,
@@ -5069,17 +5069,17 @@
      "pack": "240 г",
      "packPrice": 59.99
     },
-    "dumplings_potato": {
-     "price": 117.64,
-     "title": "Вареники Лімо з картоплею та цибулею 850г",
-     "pack": "850 г",
-     "packPrice": 99.99
-    },
     "crab_sticks": {
      "price": 284,
      "title": "Палички крабові заморожені",
      "pack": "на вагу",
      "packPrice": 284
+    },
+    "dumplings_potato": {
+     "price": 117.64,
+     "title": "Вареники Лімо з картоплею та цибулею 850г",
+     "pack": "850 г",
+     "packPrice": 99.99
     },
     "barley": {
      "price": 24.99,
@@ -5111,29 +5111,29 @@
      "pack": "900 г",
      "packPrice": 68.99
     },
-    "chickpeas": {
-     "price": 99.98,
-     "title": "Нут Victoria 400г",
-     "pack": "400 г",
-     "packPrice": 39.99
-    },
     "split_peas": {
      "price": 27.49,
      "title": "Горох Marka Promo колотий 1кг",
      "pack": "1000 г",
      "packPrice": 27.49
     },
-    "canned_beans": {
-     "price": 93.98,
-     "title": "Квасоля Novus Ніжна в білому соусі 500г",
-     "pack": "500 г",
-     "packPrice": 46.99
+    "chickpeas": {
+     "price": 99.98,
+     "title": "Нут Victoria 400г",
+     "pack": "400 г",
+     "packPrice": 39.99
     },
     "rye_bread": {
      "price": 70.75,
      "title": "Хліб Agrola Народний пшенично-житній нарізаний 650г",
      "pack": "650 г",
      "packPrice": 45.99
+    },
+    "canned_beans": {
+     "price": 93.98,
+     "title": "Квасоля Novus Ніжна в білому соусі 500г",
+     "pack": "500 г",
+     "packPrice": 46.99
     },
     "lavash": {
      "price": 107.96,
@@ -5177,12 +5177,6 @@
      "pack": "400 г",
      "packPrice": 68.99
     },
-    "eggplant": {
-     "price": 84.99,
-     "title": "Баклажан Графіті",
-     "pack": "на вагу",
-     "packPrice": 84.99
-    },
     "pumpkin": {
      "price": 35.99,
      "title": "Гарбуз Батернат",
@@ -5195,23 +5189,29 @@
      "pack": "50 г",
      "packPrice": 37.99
     },
+    "eggplant": {
+     "price": 84.99,
+     "title": "Баклажан Графіті",
+     "pack": "на вагу",
+     "packPrice": 84.99
+    },
     "green_onion": {
      "price": 599.9,
      "title": "Цибуля зелена пучок 100г",
      "pack": "100 г",
      "packPrice": 59.99
     },
-    "mandarin": {
-     "price": 79.99,
-     "title": "Мандарин Клементин",
-     "pack": "на вагу",
-     "packPrice": 79.99
-    },
     "pear": {
      "price": 66.99,
      "title": "Груша Лукас",
      "pack": "на вагу",
      "packPrice": 66.99
+    },
+    "mandarin": {
+     "price": 79.99,
+     "title": "Мандарин Клементин",
+     "pack": "на вагу",
+     "packPrice": 79.99
     },
     "raisins": {
      "price": 219,
@@ -5261,17 +5261,17 @@
      "pack": "300 г",
      "packPrice": 119
     },
-    "canned_tuna": {
-     "price": 345.89,
-     "title": "Тунець Marka Promo подрібнений в олії 185г",
-     "pack": "185 г",
-     "packPrice": 63.99
-    },
     "hummus": {
      "price": 251.96,
      "title": "Хумус Yofi! Класичний 250г",
      "pack": "250 г",
      "packPrice": 62.99
+    },
+    "canned_tuna": {
+     "price": 345.89,
+     "title": "Тунець Marka Promo подрібнений в олії 185г",
+     "pack": "185 г",
+     "packPrice": 63.99
     },
     "granola": {
      "price": 215.69,
@@ -5305,29 +5305,29 @@
      "pack": "1000 г",
      "packPrice": 51
     },
-    "pasta": {
-     "price": 33.8,
-     "title": "Макаронні вироби Aro Спіральки 5кг",
-     "pack": "5000 г",
-     "packPrice": 169
-    },
     "flour": {
      "price": 20.2,
      "title": "Борошно Aro пшеничне вищий сорт 5кг",
      "pack": "5000 г",
      "packPrice": 101
     },
-    "bread": {
-     "price": 56.32,
-     "title": "Батон Київхліб Золотистий нарізаний 380г",
-     "pack": "380 г",
-     "packPrice": 21.4
+    "pasta": {
+     "price": 33.8,
+     "title": "Макаронні вироби Aro Спіральки 5кг",
+     "pack": "5000 г",
+     "packPrice": 169
     },
     "lentils": {
      "price": 126,
      "title": "Сочевиця Metro Chef червона 500г",
      "pack": "500 г",
      "packPrice": 63
+    },
+    "bread": {
+     "price": 56.32,
+     "title": "Батон Київхліб Золотистий нарізаний 380г",
+     "pack": "380 г",
+     "packPrice": 21.4
     },
     "beans": {
      "price": 147.6,
@@ -5336,10 +5336,10 @@
      "packPrice": 369
     },
     "chicken_fillet": {
-     "price": 286,
-     "title": "Філе куряче Наша Ряба охолоджене ~4кг",
+     "price": 199,
+     "title": "Філе куряче Наша Ряба охолоджене ~1кг",
      "pack": "на вагу",
-     "packPrice": 286
+     "packPrice": 199
     },
     "chicken_thigh": {
      "price": 148.62,
@@ -5365,17 +5365,17 @@
      "pack": "на вагу",
      "packPrice": 399.62
     },
-    "eggs": {
-     "price": 6,
-     "title": "Яйця курячі Ясенсвіт С2 30шт",
-     "pack": "30 шт",
-     "packPrice": 179.92
-    },
     "herring": {
      "price": 263,
      "title": "Оселедець Metro Chef атлантичний слабосолений з головою",
      "pack": "на вагу",
      "packPrice": 263
+    },
+    "eggs": {
+     "price": 5.3,
+     "title": "Яйця курячі Від Доброї Курки Київська 30 С1 30шт",
+     "pack": "30 шт",
+     "packPrice": 159
     },
     "milk": {
      "price": 46.11,
@@ -5389,12 +5389,6 @@
      "pack": "900 мл",
      "packPrice": 63.96
     },
-    "sour_cream": {
-     "price": 155.67,
-     "title": "Сметана Ферма 15% 300г",
-     "pack": "300 г",
-     "packPrice": 46.7
-    },
     "cottage": {
      "price": 213,
      "title": "Сир кисломолочний Metro Chef 5% 3кг",
@@ -5407,11 +5401,11 @@
      "pack": "150 г",
      "packPrice": 71.76
     },
-    "butter": {
-     "price": 469.8,
-     "title": "Масло Metro Chef Селянське солодковершкове 73% 5кг",
-     "pack": "5000 г",
-     "packPrice": 2349
+    "sour_cream": {
+     "price": 155.67,
+     "title": "Сметана Ферма 15% 300г",
+     "pack": "300 г",
+     "packPrice": 46.7
     },
     "yogurt": {
      "price": 119,
@@ -5419,23 +5413,29 @@
      "pack": "1000 г",
      "packPrice": 119
     },
+    "butter": {
+     "price": 469.8,
+     "title": "Масло Metro Chef Селянське солодковершкове 73% 5кг",
+     "pack": "5000 г",
+     "packPrice": 2349
+    },
     "potato": {
      "price": 27.8,
      "title": "Картопля Metro Chef сітка 5кг",
      "pack": "5000 г",
      "packPrice": 139
     },
-    "onion": {
-     "price": 25.9,
-     "title": "Цибуля ріпчаста молода ~20кг",
-     "pack": "на вагу",
-     "packPrice": 25.9
-    },
     "carrot": {
      "price": 15.9,
      "title": "Морква",
      "pack": "на вагу",
      "packPrice": 15.9
+    },
+    "onion": {
+     "price": 25.9,
+     "title": "Цибуля ріпчаста молода ~20кг",
+     "pack": "на вагу",
+     "packPrice": 25.9
     },
     "cabbage": {
      "price": 19.7,
@@ -5498,10 +5498,10 @@
      "packPrice": 79.9
     },
     "apple": {
-     "price": 24,
+     "price": 26,
      "title": "Яблуко українське",
      "pack": "на вагу",
-     "packPrice": 24
+     "packPrice": 26
     },
     "orange": {
      "price": 79,
@@ -5521,17 +5521,17 @@
      "pack": "5000 мл",
      "packPrice": 439
     },
-    "sugar": {
-     "price": 32.5,
-     "title": "Цукор Aro білий кристалічний 10кг",
-     "pack": "10000 г",
-     "packPrice": 325
-    },
     "salt": {
      "price": 20.9,
      "title": "Сіль Aro кухонна кам'яна 1кг",
      "pack": "1000 г",
      "packPrice": 20.9
+    },
+    "sugar": {
+     "price": 32.5,
+     "title": "Цукор Aro білий кристалічний 10кг",
+     "pack": "10000 г",
+     "packPrice": 325
     },
     "tomato_paste": {
      "price": 79.8,
@@ -5557,17 +5557,17 @@
      "pack": "185 г",
      "packPrice": 102.96
     },
-    "sausages": {
-     "price": 125,
-     "title": "Сосиски Aro Пікантні перший сорт ~1,5кг",
-     "pack": "на вагу",
-     "packPrice": 125
-    },
     "chicken_drumstick": {
      "price": 97.66,
      "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
      "pack": "на вагу",
      "packPrice": 97.66
+    },
+    "sausages": {
+     "price": 125,
+     "title": "Сосиски Aro Пікантні перший сорт ~1,5кг",
+     "pack": "на вагу",
+     "packPrice": 125
     },
     "boiled_sausage": {
      "price": 234.36,
@@ -5599,17 +5599,17 @@
      "pack": "1000 г",
      "packPrice": 99
     },
-    "pelmeni": {
-     "price": 152.38,
-     "title": "Пельмені Левада Філейні 800г",
-     "pack": "800 г",
-     "packPrice": 121.9
-    },
     "barley": {
      "price": 27.2,
      "title": "Крупа Aro перлова 1кг",
      "pack": "1000 г",
      "packPrice": 27.2
+    },
+    "pelmeni": {
+     "price": 152.38,
+     "title": "Пельмені Левада Філейні 800г",
+     "pack": "800 г",
+     "packPrice": 121.9
     },
     "semolina": {
      "price": 25.38,
@@ -5629,17 +5629,17 @@
      "pack": "1000 г",
      "packPrice": 59.5
     },
-    "chickpeas": {
-     "price": 131.11,
-     "title": "Нут Metro Chef 900г",
-     "pack": "900 г",
-     "packPrice": 118
-    },
     "split_peas": {
      "price": 27.5,
      "title": "Горох Aro колотий шліфований 1кг",
      "pack": "1000 г",
      "packPrice": 27.5
+    },
+    "chickpeas": {
+     "price": 131.11,
+     "title": "Нут Metro Chef 900г",
+     "pack": "900 г",
+     "packPrice": 118
     },
     "canned_beans": {
      "price": 227.5,
@@ -5665,29 +5665,29 @@
      "pack": "850 г",
      "packPrice": 76.96
     },
-    "pickles": {
-     "price": 63.79,
-     "title": "Огірки Metro Chef Пікантні мариновані 980г",
-     "pack": "980 г",
-     "packPrice": 62.51
-    },
     "mayonnaise": {
      "price": 121.06,
      "title": "Майонез Metro Chef Справжній 67% 4,7кг",
      "pack": "4700 г",
      "packPrice": 569
     },
-    "broccoli": {
-     "price": 214.67,
-     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
-     "pack": "2250 г",
-     "packPrice": 483
+    "pickles": {
+     "price": 63.79,
+     "title": "Огірки Metro Chef Пікантні мариновані 980г",
+     "pack": "980 г",
+     "packPrice": 62.51
     },
     "cauliflower": {
      "price": 165.36,
      "title": "Капуста цвітна",
      "pack": "на вагу",
      "packPrice": 165.36
+    },
+    "broccoli": {
+     "price": 214.67,
+     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
+     "pack": "2250 г",
+     "packPrice": 483
     },
     "frozen_veg_mix": {
      "price": 140.4,
@@ -5719,17 +5719,17 @@
      "pack": "100 г",
      "packPrice": 60
     },
+    "pear": {
+     "price": 76.96,
+     "title": "Груша",
+     "pack": "на вагу",
+     "packPrice": 76.96
+    },
     "mandarin": {
      "price": 68.99,
      "title": "Мандарин ящик 3кг",
      "pack": "3000 г",
      "packPrice": 206.96
-    },
-    "pear": {
-     "price": 82.16,
-     "title": "Груша",
-     "pack": "на вагу",
-     "packPrice": 82.16
     },
     "raisins": {
      "price": 455,
@@ -5755,17 +5755,17 @@
      "pack": "1000 г",
      "packPrice": 299
     },
-    "crepes_meat": {
-     "price": 179,
-     "title": "Млинці Aro з курячим м’ясом заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 179
-    },
     "vareniki_cottage": {
      "price": 159,
      "title": "Вареники Fine Life з солодким сиром 1кг",
      "pack": "1000 г",
      "packPrice": 159
+    },
+    "crepes_meat": {
+     "price": 179,
+     "title": "Млинці Aro з курячим м’ясом заморожені 1кг",
+     "pack": "1000 г",
+     "packPrice": 179
     },
     "fish_fingers": {
      "price": 379,
@@ -5780,10 +5780,10 @@
      "packPrice": 240.62
     },
     "nuggets": {
-     "price": 339,
-     "title": "Нагетси курячі Metro Chef заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 339
+     "price": 239.5,
+     "title": "ARO НАГЕТСИ КУРЯЧІ 2КГ",
+     "pack": "2000 г",
+     "packPrice": 479
     },
     "hummus": {
      "price": 316,
@@ -5817,17 +5817,17 @@
      "pack": "700 г",
      "packPrice": 37.8
     },
-    "oats": {
-     "price": 48.5,
-     "title": "Пластівці вівсяні Auchan Екстра 400г",
-     "pack": "400 г",
-     "packPrice": 19.4
-    },
     "rice": {
      "price": 56.3,
      "title": "Рис Auchan круглозернистий 3кг",
      "pack": "3000 г",
      "packPrice": 168.9
+    },
+    "oats": {
+     "price": 48.5,
+     "title": "Пластівці вівсяні Auchan Екстра 400г",
+     "pack": "400 г",
+     "packPrice": 19.4
     },
     "millet": {
      "price": 50.9,
@@ -5835,17 +5835,17 @@
      "pack": "1000 г",
      "packPrice": 50.9
     },
-    "flour": {
-     "price": 19.52,
-     "title": "Борошно Auchan пшеничне вищий сорт 5кг",
-     "pack": "5000 г",
-     "packPrice": 97.6
-    },
     "pasta": {
      "price": 39.9,
      "title": "Макаронні вироби Auchan спіральки 1кг",
      "pack": "1000 г",
      "packPrice": 39.9
+    },
+    "flour": {
+     "price": 19.52,
+     "title": "Борошно Auchan пшеничне вищий сорт 5кг",
+     "pack": "5000 г",
+     "packPrice": 97.6
     },
     "lentils": {
      "price": 88.8,
@@ -5920,10 +5920,10 @@
      "packPrice": 36.9
     },
     "cottage": {
-     "price": 245.43,
-     "title": "Сир кисломолочний Auchan 5% 350г",
+     "price": 234,
+     "title": "Сир кисломолочний Auchan нежирний 0% 350г",
      "pack": "350 г",
-     "packPrice": 85.9
+     "packPrice": 81.9
     },
     "sour_cream": {
      "price": 122.25,
@@ -5956,22 +5956,22 @@
      "packPrice": 17.9
     },
     "carrot": {
-     "price": 27.9,
+     "price": 28.1,
      "title": "Морква",
      "pack": "на вагу",
-     "packPrice": 27.9
-    },
-    "onion": {
-     "price": 29.3,
-     "title": "Цибуля ріпчаста",
-     "pack": "на вагу",
-     "packPrice": 29.3
+     "packPrice": 28.1
     },
     "cabbage": {
      "price": 22,
      "title": "Капуста білокачанна",
      "pack": "на вагу",
      "packPrice": 22
+    },
+    "onion": {
+     "price": 29.3,
+     "title": "Цибуля ріпчаста",
+     "pack": "на вагу",
+     "packPrice": 29.3
     },
     "beet": {
      "price": 24.5,
@@ -6063,29 +6063,29 @@
      "pack": "1000 г",
      "packPrice": 17.9
     },
-    "honey": {
-     "price": 371.8,
-     "title": "Мед Nectar d'Or Різнотрав'я натуральний 500г",
-     "pack": "500 г",
-     "packPrice": 185.9
-    },
     "tomato_paste": {
      "price": 148.04,
      "title": "Паста томатна Рідний край 15% 485г",
      "pack": "485 г",
      "packPrice": 71.8
     },
-    "corn_canned": {
-     "price": 118.81,
-     "title": "Кукурудза Auchan цукрова 420г",
-     "pack": "420 г",
-     "packPrice": 49.9
+    "honey": {
+     "price": 371.8,
+     "title": "Мед Nectar d'Or Різнотрав'я натуральний 500г",
+     "pack": "500 г",
+     "packPrice": 185.9
     },
     "peas_canned": {
      "price": 91.96,
      "title": "Горошок Auchan зелений особливий 510г",
      "pack": "510 г",
      "packPrice": 46.9
+    },
+    "corn_canned": {
+     "price": 118.81,
+     "title": "Кукурудза Auchan цукрова 420г",
+     "pack": "420 г",
+     "packPrice": 49.9
     },
     "walnuts": {
      "price": 226.97,
@@ -6123,17 +6123,17 @@
      "pack": "на вагу",
      "packPrice": 175.3
     },
-    "crab_sticks": {
-     "price": 192.1,
-     "title": "Крабові палички свіжоморожені",
-     "pack": "на вагу",
-     "packPrice": 192.1
-    },
     "canned_sardines": {
      "price": 290.87,
      "title": "Сардини Auchan натуральні з додаванням олії 230г",
      "pack": "230 г",
      "packPrice": 66.9
+    },
+    "crab_sticks": {
+     "price": 192.1,
+     "title": "Крабові палички свіжоморожені",
+     "pack": "на вагу",
+     "packPrice": 192.1
     },
     "dumplings_potato": {
      "price": 111,
@@ -6141,17 +6141,17 @@
      "pack": "900 г",
      "packPrice": 99.9
     },
-    "pelmeni": {
-     "price": 156.5,
-     "title": "Пельмені Levada Котигорошко 600г",
-     "pack": "600 г",
-     "packPrice": 93.9
-    },
     "barley": {
      "price": 26.9,
      "title": "Крупа Auchan ячмінна перлова 1кг",
      "pack": "1000 г",
      "packPrice": 26.9
+    },
+    "pelmeni": {
+     "price": 156.5,
+     "title": "Пельмені Levada Котигорошко 600г",
+     "pack": "600 г",
+     "packPrice": 93.9
     },
     "semolina": {
      "price": 28.8,
@@ -6201,17 +6201,17 @@
      "pack": "850 г",
      "packPrice": 59
     },
-    "pickles": {
-     "price": 120.97,
-     "title": "Огірки Marinado мариновані 720мл",
-     "pack": "720 г",
-     "packPrice": 87.1
-    },
     "mayonnaise": {
      "price": 141.07,
      "title": "Майонез Auchan Провансаль 67% 375г",
      "pack": "375 г",
      "packPrice": 52.9
+    },
+    "pickles": {
+     "price": 120.97,
+     "title": "Огірки Marinado мариновані 720мл",
+     "pack": "720 г",
+     "packPrice": 87.1
     },
     "cauliflower": {
      "price": 134.2,
@@ -6227,7 +6227,7 @@
     },
     "frozen_veg_mix": {
      "price": 162.38,
-     "title": "Суміш овочева Auchan Гавайська заморожена 800г",
+     "title": "Суміш овочева Auchan Італійська заморожена 800г",
      "pack": "800 г",
      "packPrice": 129.9
     },
@@ -6315,17 +6315,17 @@
      "pack": "480 г",
      "packPrice": 216.1
     },
-    "canned_tuna": {
-     "price": 291.25,
-     "title": "Тунець Auchan натуральний 240г",
-     "pack": "240 г",
-     "packPrice": 69.9
-    },
     "nuggets": {
      "price": 166.8,
      "title": "Нагетси Ситні фігурні заморожені 500г",
      "pack": "500 г",
      "packPrice": 83.4
+    },
+    "canned_tuna": {
+     "price": 291.25,
+     "title": "Тунець Auchan натуральний 240г",
+     "pack": "240 г",
+     "packPrice": 69.9
     },
     "hummus": {
      "price": 199,
@@ -6536,10 +6536,10 @@
      "packPrice": 73.99
     },
     "dill": {
-     "price": 999.8,
+     "price": 799.8,
      "title": "Кріп пучок",
      "pack": "50 г",
-     "packPrice": 49.99
+     "packPrice": 39.99
     },
     "mushrooms": {
      "price": 179,
@@ -6589,6 +6589,12 @@
      "pack": "на вагу",
      "packPrice": 39.99
     },
+    "salt": {
+     "price": 25.49,
+     "title": "Сіль Саркара продукт кухонна харчова",
+     "pack": "на вагу",
+     "packPrice": 25.49
+    },
     "tomato_paste": {
      "price": 216.63,
      "title": "Паста томатна «Премія»® стерилізована 25%",
@@ -6596,10 +6602,10 @@
      "packPrice": 64.99
     },
     "honey": {
-     "price": 297.5,
-     "title": "Мед Beehive соняшниковий",
-     "pack": "400 г",
-     "packPrice": 119
+     "price": 396,
+     "title": "Мед натуральний «Премія»® квітковий соняшниковий",
+     "pack": "250 г",
+     "packPrice": 99
     },
     "peas_canned": {
      "price": 93.46,
@@ -6698,10 +6704,10 @@
      "packPrice": 58.49
     },
     "canned_beans": {
-     "price": 181.22,
-     "title": "Квасоля «Верес» червона",
-     "pack": "400 г",
-     "packPrice": 72.49
+     "price": 125.98,
+     "title": "Квасоля Аромікс біла п/е",
+     "pack": "500 г",
+     "packPrice": 62.99
     },
     "rye_bread": {
      "price": 72.93,
@@ -6740,10 +6746,10 @@
      "packPrice": 84.49
     },
     "broccoli": {
-     "price": 224.97,
-     "title": "Капуста броколі «Премія»® заморожена",
+     "price": 335,
+     "title": "Капуста броколі Vici",
      "pack": "400 г",
-     "packPrice": 89.99
+     "packPrice": 134
     },
     "frozen_veg_mix": {
      "price": 144.97,
@@ -6764,16 +6770,16 @@
      "packPrice": 19.47
     },
     "parsley": {
-     "price": 889.8,
+     "price": 739.8,
      "title": "Петрушка пучок",
      "pack": "50 г",
-     "packPrice": 44.49
+     "packPrice": 36.99
     },
     "green_onion": {
-     "price": 621.29,
+     "price": 714.14,
      "title": "Цибуля зелена пучок",
      "pack": "70 г",
-     "packPrice": 43.49
+     "packPrice": 49.99
     },
     "pear": {
      "price": 95,
@@ -6824,10 +6830,10 @@
      "packPrice": 39.4
     },
     "nuggets": {
-     "price": 428,
-     "title": "Нагетси Їзі курячі в паніровці заморожені",
-     "pack": "500 г",
-     "packPrice": 214
+     "price": 345.45,
+     "title": "Нагетси Ласунка курячі заморожені",
+     "pack": "330 г",
+     "packPrice": 114
     },
     "canned_tuna": {
      "price": 296.84,
@@ -6891,17 +6897,17 @@
      "pack": "5000 г",
      "packPrice": 101
     },
-    "bread": {
-     "price": 56.32,
-     "title": "Батон Київхліб Золотистий нарізаний 380г",
-     "pack": "380 г",
-     "packPrice": 21.4
-    },
     "lentils": {
      "price": 126,
      "title": "Сочевиця Metro Chef червона 500г",
      "pack": "500 г",
      "packPrice": 63
+    },
+    "bread": {
+     "price": 56.32,
+     "title": "Батон Київхліб Золотистий нарізаний 380г",
+     "pack": "380 г",
+     "packPrice": 21.4
     },
     "beans": {
      "price": 147.6,
@@ -6910,10 +6916,10 @@
      "packPrice": 369
     },
     "chicken_fillet": {
-     "price": 277,
+     "price": 199,
      "title": "Філе куряче Наша Ряба охолоджене ~1кг",
      "pack": "на вагу",
-     "packPrice": 277
+     "packPrice": 199
     },
     "chicken_thigh": {
      "price": 150.8,
@@ -6945,29 +6951,29 @@
      "pack": "на вагу",
      "packPrice": 263
     },
-    "eggs": {
-     "price": 4.24,
-     "title": "Яйця курячі Авангард С1 12х30шт 360шт",
-     "pack": "360 шт",
-     "packPrice": 1526.4
-    },
     "milk": {
      "price": 46.11,
      "title": "Молоко Весела Бурьонка ультрапастеризоване 2,5% 900г",
      "pack": "900 мл",
      "packPrice": 41.5
     },
-    "kefir": {
-     "price": 66.44,
-     "title": "Кефір ГаличанськиЙ 2,5% 900г",
-     "pack": "900 мл",
-     "packPrice": 59.8
+    "eggs": {
+     "price": 4.24,
+     "title": "Яйця курячі Авангард С1 12х30шт 360шт",
+     "pack": "360 шт",
+     "packPrice": 1526.4
     },
     "cottage": {
      "price": 213,
      "title": "Сир кисломолочний Metro Chef 5% 3кг",
      "pack": "3000 г",
      "packPrice": 639
+    },
+    "kefir": {
+     "price": 66.44,
+     "title": "Кефір ГаличанськиЙ 2,5% 900г",
+     "pack": "900 мл",
+     "packPrice": 59.8
     },
     "sour_cream": {
      "price": 164.43,
@@ -6982,10 +6988,10 @@
      "packPrice": 71.76
     },
     "butter": {
-     "price": 207.79,
-     "title": "Масло Біло Екстра солодковершкове 82% 5кг",
+     "price": 469.8,
+     "title": "Масло Metro Chef Селянське солодковершкове 73% 5кг",
      "pack": "5000 г",
-     "packPrice": 1038.96
+     "packPrice": 2349
     },
     "yogurt": {
      "price": 119,
@@ -7005,12 +7011,6 @@
      "pack": "на вагу",
      "packPrice": 15.9
     },
-    "onion": {
-     "price": 20.28,
-     "title": "Цибуля ріпчаста молода ~20кг",
-     "pack": "на вагу",
-     "packPrice": 20.28
-    },
     "cabbage": {
      "price": 21.9,
      "title": "Капуста",
@@ -7022,6 +7022,12 @@
      "title": "Буряк",
      "pack": "на вагу",
      "packPrice": 14.4
+    },
+    "onion": {
+     "price": 20.28,
+     "title": "Цибуля ріпчаста молода ~20кг",
+     "pack": "на вагу",
+     "packPrice": 20.28
     },
     "cucumber": {
      "price": 206.96,
@@ -7041,17 +7047,17 @@
      "pack": "2500 г",
      "packPrice": 579
     },
-    "zucchini": {
-     "price": 79,
-     "title": "Кабачок",
-     "pack": "на вагу",
-     "packPrice": 79
-    },
     "garlic": {
      "price": 206.96,
      "title": "Часник",
      "pack": "на вагу",
      "packPrice": 206.96
+    },
+    "zucchini": {
+     "price": 79,
+     "title": "Кабачок",
+     "pack": "на вагу",
+     "packPrice": 79
     },
     "dill": {
      "price": 640,
@@ -7078,10 +7084,10 @@
      "packPrice": 79.9
     },
     "apple": {
-     "price": 24,
+     "price": 26,
      "title": "Яблуко українське",
      "pack": "на вагу",
-     "packPrice": 24
+     "packPrice": 26
     },
     "orange": {
      "price": 79,
@@ -7101,17 +7107,17 @@
      "pack": "5000 мл",
      "packPrice": 427
     },
-    "salt": {
-     "price": 20.9,
-     "title": "Сіль Aro кухонна кам'яна 1кг",
-     "pack": "1000 г",
-     "packPrice": 20.9
-    },
     "sugar": {
      "price": 32.5,
      "title": "Цукор Aro білий кристалічний 10кг",
      "pack": "10000 г",
      "packPrice": 325
+    },
+    "salt": {
+     "price": 20.9,
+     "title": "Сіль Aro кухонна кам'яна 1кг",
+     "pack": "1000 г",
+     "packPrice": 20.9
     },
     "tomato_paste": {
      "price": 79.8,
@@ -7137,17 +7143,17 @@
      "pack": "185 г",
      "packPrice": 102.96
     },
-    "chicken_drumstick": {
-     "price": 101.92,
-     "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
-     "pack": "на вагу",
-     "packPrice": 101.92
-    },
     "sausages": {
      "price": 125,
      "title": "Сосиски Aro Пікантні перший сорт ~1,5кг",
      "pack": "на вагу",
      "packPrice": 125
+    },
+    "chicken_drumstick": {
+     "price": 101.92,
+     "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
+     "pack": "на вагу",
+     "packPrice": 101.92
     },
     "boiled_sausage": {
      "price": 234.36,
@@ -7209,17 +7215,17 @@
      "pack": "1000 г",
      "packPrice": 59.5
     },
-    "chickpeas": {
-     "price": 119.08,
-     "title": "Нут Сто Пудів турецький горох 400г",
-     "pack": "400 г",
-     "packPrice": 47.63
-    },
     "split_peas": {
      "price": 27.5,
      "title": "Горох Aro колотий шліфований 1кг",
      "pack": "1000 г",
      "packPrice": 27.5
+    },
+    "chickpeas": {
+     "price": 119.08,
+     "title": "Нут Сто Пудів турецький горох 400г",
+     "pack": "400 г",
+     "packPrice": 47.63
     },
     "canned_beans": {
      "price": 227.5,
@@ -7257,17 +7263,17 @@
      "pack": "980 г",
      "packPrice": 62.51
     },
-    "broccoli": {
-     "price": 214.67,
-     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
-     "pack": "2250 г",
-     "packPrice": 483
-    },
     "cauliflower": {
      "price": 165.36,
      "title": "Капуста цвітна",
      "pack": "на вагу",
      "packPrice": 165.36
+    },
+    "broccoli": {
+     "price": 214.67,
+     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
+     "pack": "2250 г",
+     "packPrice": 483
     },
     "frozen_veg_mix": {
      "price": 140.4,
@@ -7281,17 +7287,17 @@
      "pack": "на вагу",
      "packPrice": 20.7
     },
-    "parsley": {
-     "price": 665.6,
-     "title": "Петрушка пучок 100г",
-     "pack": "100 г",
-     "packPrice": 66.56
-    },
     "eggplant": {
      "price": 69,
      "title": "Баклажан Графіті",
      "pack": "на вагу",
      "packPrice": 69
+    },
+    "parsley": {
+     "price": 665.6,
+     "title": "Петрушка пучок 100г",
+     "pack": "100 г",
+     "packPrice": 66.56
     },
     "green_onion": {
      "price": 440,
@@ -7300,10 +7306,10 @@
      "packPrice": 110
     },
     "pear": {
-     "price": 82.16,
+     "price": 76.96,
      "title": "Груша",
      "pack": "на вагу",
-     "packPrice": 82.16
+     "packPrice": 76.96
     },
     "mandarin": {
      "price": 66.33,
@@ -7360,10 +7366,10 @@
      "packPrice": 240.62
     },
     "nuggets": {
-     "price": 339,
-     "title": "Нагетси курячі Metro Chef заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 339
+     "price": 239.5,
+     "title": "ARO НАГЕТСИ КУРЯЧІ 2КГ",
+     "pack": "2000 г",
+     "packPrice": 479
     },
     "canned_tuna": {
      "price": 286.49,
@@ -7397,17 +7403,17 @@
      "pack": "на вагу",
      "packPrice": 51.4
     },
-    "millet": {
-     "price": 40.9,
-     "title": "Крупа пшоно",
-     "pack": "на вагу",
-     "packPrice": 40.9
-    },
     "oats": {
      "price": 32.5,
      "title": "Пластівці вівсяні",
      "pack": "на вагу",
      "packPrice": 32.5
+    },
+    "millet": {
+     "price": 40.9,
+     "title": "Крупа пшоно",
+     "pack": "на вагу",
+     "packPrice": 40.9
     },
     "pasta": {
      "price": 39.25,
@@ -7421,17 +7427,17 @@
      "pack": "на вагу",
      "packPrice": 17.8
     },
+    "bread": {
+     "price": 49.43,
+     "title": "Батон Одеський Хлібозавод №4 Таврійський 350г",
+     "pack": "350 г",
+     "packPrice": 17.3
+    },
     "lentils": {
      "price": 125.25,
      "title": "Крупа Дід Василь Сочевиця червона 400г",
      "pack": "400 г",
      "packPrice": 50.1
-    },
-    "bread": {
-     "price": 55.71,
-     "title": "Батон Одеський Хлібозавод №4 Аркадійський 350г",
-     "pack": "350 г",
-     "packPrice": 19.5
     },
     "beans": {
      "price": 85.37,
@@ -7475,17 +7481,17 @@
      "pack": "на вагу",
      "packPrice": 283.9
     },
-    "herring": {
-     "price": 262.5,
-     "title": "Оселедець Українська Зірка слабосолоний 350+",
-     "pack": "на вагу",
-     "packPrice": 262.5
-    },
     "eggs": {
      "price": 5.73,
      "title": "Яйця курячі 7 С2 10шт",
      "pack": "10 шт",
      "packPrice": 57.3
+    },
+    "herring": {
+     "price": 262.5,
+     "title": "Оселедець Українська Зірка слабосолоний 350+",
+     "pack": "на вагу",
+     "packPrice": 262.5
     },
     "milk": {
      "price": 51.22,
@@ -7506,10 +7512,10 @@
      "packPrice": 46.8
     },
     "sour_cream": {
-     "price": 141.5,
-     "title": "Сметана 7 15% 400г",
-     "pack": "400 г",
-     "packPrice": 56.6
+     "price": 124.57,
+     "title": "Сметана Українська Зірка 15% 350г",
+     "pack": "350 г",
+     "packPrice": 43.6
     },
     "cheese": {
      "price": 461.9,
@@ -7529,23 +7535,23 @@
      "pack": "1000 г",
      "packPrice": 120.7
     },
+    "carrot": {
+     "price": 27.2,
+     "title": "Морква Україна",
+     "pack": "на вагу",
+     "packPrice": 27.2
+    },
     "potato": {
      "price": 18.8,
      "title": "Картопля другий сорт",
      "pack": "на вагу",
      "packPrice": 18.8
     },
-    "carrot": {
-     "price": 30.4,
-     "title": "Морква Україна",
-     "pack": "на вагу",
-     "packPrice": 30.4
-    },
     "onion": {
-     "price": 30.4,
+     "price": 28.3,
      "title": "Цибуля",
      "pack": "на вагу",
-     "packPrice": 30.4
+     "packPrice": 28.3
     },
     "cabbage": {
      "price": 47.2,
@@ -7589,17 +7595,17 @@
      "pack": "на вагу",
      "packPrice": 52.4
     },
+    "mushrooms": {
+     "price": 183.76,
+     "title": "Конс Гриби LORADO 314 мл Печериці різані И039 (Китай)",
+     "pack": "314 г",
+     "packPrice": 57.7
+    },
     "dill": {
-     "price": 1153.33,
+     "price": 1223.33,
      "title": "Кріп пучок 30г",
      "pack": "30 г",
-     "packPrice": 34.6
-    },
-    "mushrooms": {
-     "price": 192.2,
-     "title": "Печериці",
-     "pack": "на вагу",
-     "packPrice": 192.2
+     "packPrice": 36.7
     },
     "sauerkraut": {
      "price": 146,
@@ -7613,29 +7619,29 @@
      "pack": "на вагу",
      "packPrice": 83.9
     },
-    "apple": {
-     "price": 23,
-     "title": "Яблуко Шкільне",
-     "pack": "на вагу",
-     "packPrice": 23
-    },
     "orange": {
      "price": 91.9,
      "title": "Апельсин Туреччина",
      "pack": "на вагу",
      "packPrice": 91.9
     },
-    "lemon": {
-     "price": 87.1,
-     "title": "Лимон Туреччина",
+    "apple": {
+     "price": 20.9,
+     "title": "Яблуко Шкільне",
      "pack": "на вагу",
-     "packPrice": 87.1
+     "packPrice": 20.9
     },
     "sunflower_oil": {
      "price": 97.16,
      "title": "Олія соняшникова Українська Зірка рафінована 0,81л",
      "pack": "810 мл",
      "packPrice": 78.7
+    },
+    "lemon": {
+     "price": 88.1,
+     "title": "Лимон Туреччина",
+     "pack": "на вагу",
+     "packPrice": 88.1
     },
     "sugar": {
      "price": 41.27,
@@ -7649,17 +7655,17 @@
      "pack": "1000 г",
      "packPrice": 14.6
     },
-    "tomato_paste": {
-     "price": 145.71,
-     "title": "Паста томатна 7 Традиційна 25% 70г",
-     "pack": "70 г",
-     "packPrice": 10.2
-    },
     "honey": {
      "price": 489.75,
      "title": "Мед Пасіка різнотрав'я натуральний 400г",
      "pack": "400 г",
      "packPrice": 195.9
+    },
+    "tomato_paste": {
+     "price": 145.71,
+     "title": "Паста томатна 7 Традиційна 25% 70г",
+     "pack": "70 г",
+     "packPrice": 10.2
     },
     "peas_canned": {
      "price": 66.89,
@@ -7668,10 +7674,10 @@
      "packPrice": 30.1
     },
     "corn_canned": {
-     "price": 111.06,
-     "title": "Кукурудза Natur Bravo цукрова 425мл",
+     "price": 98.59,
+     "title": "Конс Кукурудза цукрова Eurogroup 425 г з/б /755",
      "pack": "425 г",
-     "packPrice": 47.2
+     "packPrice": 41.9
     },
     "walnuts": {
      "price": 334.4,
@@ -7679,23 +7685,23 @@
      "pack": "500 г",
      "packPrice": 167.2
     },
-    "sausages": {
-     "price": 184,
-     "title": "Сосиски Богодухівський М'ясокомбінат Ароматні перший сорт 300г",
-     "pack": "300 г",
-     "packPrice": 55.2
-    },
     "chicken_drumstick": {
      "price": 78.8,
      "title": "Гомілка куряча с/м",
      "pack": "на вагу",
      "packPrice": 78.8
     },
+    "sausages": {
+     "price": 160,
+     "title": "Сосиски Гармаш Курячі з м'яса птиці 350г",
+     "pack": "350 г",
+     "packPrice": 56
+    },
     "boiled_sausage": {
-     "price": 112.86,
+     "price": 120.82,
      "title": "Ковбаса Соколівські Смачна варена перший сорт 490г",
      "pack": "490 г",
-     "packPrice": 55.3
+     "packPrice": 59.2
     },
     "mackerel": {
      "price": 130.8,
@@ -7727,12 +7733,6 @@
      "pack": "на вагу",
      "packPrice": 62.9
     },
-    "barley": {
-     "price": 16,
-     "title": "Крупа перлова",
-     "pack": "на вагу",
-     "packPrice": 16
-    },
     "pelmeni": {
      "price": 69.2,
      "title": "Пельмені Українська Зірка Сімейні",
@@ -7744,6 +7744,12 @@
      "title": "Крупа манна Українська Зірка 800г",
      "pack": "800 г",
      "packPrice": 26.2
+    },
+    "barley": {
+     "price": 16,
+     "title": "Крупа перлова",
+     "pack": "на вагу",
+     "packPrice": 16
     },
     "corn_grits": {
      "price": 23,
@@ -7757,17 +7763,17 @@
      "pack": "на вагу",
      "packPrice": 46.2
     },
-    "split_peas": {
-     "price": 41.5,
-     "title": "Горох Комірка колотий 1кг",
-     "pack": "1000 г",
-     "packPrice": 41.5
-    },
     "chickpeas": {
      "price": 73.4,
      "title": "Нут Українська Зірка 500г",
      "pack": "500 г",
      "packPrice": 36.7
+    },
+    "split_peas": {
+     "price": 41.5,
+     "title": "Горох Комірка колотий 1кг",
+     "pack": "1000 г",
+     "packPrice": 41.5
     },
     "canned_beans": {
      "price": 91.8,
@@ -7799,17 +7805,17 @@
      "pack": "на вагу",
      "packPrice": 314.5
     },
-    "pickles": {
-     "price": 98.17,
-     "title": "Огірки Green Prod мариновані 3кг",
-     "pack": "3000 г",
-     "packPrice": 294.5
-    },
     "mayonnaise": {
      "price": 115.33,
      "title": "Майонез ТОРЧИН® Домашній 50% 300г",
      "pack": "300 г",
      "packPrice": 34.6
+    },
+    "pickles": {
+     "price": 98.17,
+     "title": "Огірки Green Prod мариновані 3кг",
+     "pack": "3000 г",
+     "packPrice": 294.5
     },
     "cauliflower": {
      "price": 73.4,
@@ -7842,16 +7848,16 @@
      "packPrice": 83.9
     },
     "parsley": {
-     "price": 1153.33,
+     "price": 1223.33,
      "title": "Петрушка пучок 30г",
      "pack": "30 г",
-     "packPrice": 34.6
+     "packPrice": 36.7
     },
     "green_onion": {
-     "price": 838,
+     "price": 944,
      "title": "Цибуля зелена пучок 50г",
      "pack": "50 г",
-     "packPrice": 41.9
+     "packPrice": 47.2
     },
     "pear": {
      "price": 83.9,
@@ -7860,10 +7866,10 @@
      "packPrice": 83.9
     },
     "mandarin": {
-     "price": 94.4,
-     "title": "Мандарин Туреччина",
+     "price": 83.9,
+     "title": "Мандарин Клементин Греція",
      "pack": "на вагу",
-     "packPrice": 94.4
+     "packPrice": 83.9
     },
     "raisins": {
      "price": 280,
@@ -7871,17 +7877,17 @@
      "pack": "80 г",
      "packPrice": 22.4
     },
-    "oat_cookies": {
-     "price": 139.67,
-     "title": "Печиво вівсяне Toniya Фірмове 300г",
-     "pack": "300 г",
-     "packPrice": 41.9
-    },
     "frozen_berries": {
      "price": 340.29,
      "title": "Суміш ягідна Spela Актив для фіолетового смузі заморожена 350г",
      "pack": "350 г",
      "packPrice": 119.1
+    },
+    "oat_cookies": {
+     "price": 139.67,
+     "title": "Печиво вівсяне Toniya Фірмове 300г",
+     "pack": "300 г",
+     "packPrice": 41.9
     },
     "syrnyky_frozen": {
      "price": 315,
@@ -7919,17 +7925,17 @@
      "pack": "400 г",
      "packPrice": 125
     },
-    "hummus": {
-     "price": 276.79,
-     "title": "Хумус квасолевий 100 Років зі спеціями 280г",
-     "pack": "280 г",
-     "packPrice": 77.5
-    },
     "canned_tuna": {
      "price": 414.12,
      "title": "Тунець Tropic Life подрібнений у власному соку 170г",
      "pack": "170 г",
      "packPrice": 70.4
+    },
+    "hummus": {
+     "price": 276.79,
+     "title": "Хумус квасолевий 100 Років зі спеціями 280г",
+     "pack": "280 г",
+     "packPrice": 77.5
     },
     "granola": {
      "price": 223.68,
@@ -8042,10 +8048,10 @@
      "packPrice": 36.9
     },
     "cottage": {
-     "price": 194.5,
-     "title": "Сир кисломолочний Auchan 5% 200г",
+     "price": 186,
+     "title": "Сир кисломолочний Вільняночка 5% 200г",
      "pack": "200 г",
-     "packPrice": 38.9
+     "packPrice": 37.2
     },
     "sour_cream": {
      "price": 122.25,
@@ -8083,17 +8089,17 @@
      "pack": "на вагу",
      "packPrice": 28.1
     },
-    "onion": {
-     "price": 29.3,
-     "title": "Цибуля ріпчаста",
-     "pack": "на вагу",
-     "packPrice": 29.3
-    },
     "cabbage": {
      "price": 22,
      "title": "Капуста білокачанна",
      "pack": "на вагу",
      "packPrice": 22
+    },
+    "onion": {
+     "price": 29.3,
+     "title": "Цибуля ріпчаста",
+     "pack": "на вагу",
+     "packPrice": 29.3
     },
     "beet": {
      "price": 12.4,
@@ -8161,29 +8167,29 @@
      "pack": "на вагу",
      "packPrice": 24
     },
-    "lemon": {
-     "price": 82.9,
-     "title": "Лимон",
-     "pack": "на вагу",
-     "packPrice": 82.9
-    },
     "orange": {
      "price": 78.9,
      "title": "Апельсин",
      "pack": "на вагу",
      "packPrice": 78.9
     },
-    "sugar": {
-     "price": 34.49,
-     "title": "Цукор Auchan білий кристалічний 10кг",
-     "pack": "10000 г",
-     "packPrice": 344.9
+    "lemon": {
+     "price": 82.9,
+     "title": "Лимон",
+     "pack": "на вагу",
+     "packPrice": 82.9
     },
     "sunflower_oil": {
      "price": 89.24,
      "title": "Олія соняшникова Auchan рафінована 5л",
      "pack": "5000 мл",
      "packPrice": 446.2
+    },
+    "sugar": {
+     "price": 34.49,
+     "title": "Цукор Auchan білий кристалічний 10кг",
+     "pack": "10000 г",
+     "packPrice": 344.9
     },
     "salt": {
      "price": 17.9,
@@ -8215,17 +8221,17 @@
      "pack": "на вагу",
      "packPrice": 453.2
     },
-    "sausages": {
-     "price": 147.25,
-     "title": "Сосиски Auchan Хрюкерс перший сорт 400г",
-     "pack": "400 г",
-     "packPrice": 58.9
-    },
     "chicken_drumstick": {
      "price": 109.9,
      "title": "Гомілка куряча охолоджена",
      "pack": "на вагу",
      "packPrice": 109.9
+    },
+    "sausages": {
+     "price": 147.25,
+     "title": "Сосиски Auchan Хрюкерс перший сорт 400г",
+     "pack": "400 г",
+     "packPrice": 58.9
     },
     "boiled_sausage": {
      "price": 127.25,
@@ -8257,17 +8263,17 @@
      "pack": "900 г",
      "packPrice": 99.9
     },
-    "pelmeni": {
-     "price": 156.5,
-     "title": "Пельмені Levada Козак Мамай 600г",
-     "pack": "600 г",
-     "packPrice": 93.9
-    },
     "barley": {
      "price": 26.9,
      "title": "Крупа Auchan ячмінна перлова 1кг",
      "pack": "1000 г",
      "packPrice": 26.9
+    },
+    "pelmeni": {
+     "price": 156.5,
+     "title": "Пельмені Levada Козак Мамай 600г",
+     "pack": "600 г",
+     "packPrice": 93.9
     },
     "semolina": {
      "price": 28.8,
@@ -8305,29 +8311,29 @@
      "pack": "475 г",
      "packPrice": 36
     },
-    "lavash": {
-     "price": 127.5,
-     "title": "Лаваш Дарницький хлібний цех №2 Висівковий 2шт 200г",
-     "pack": "200 г",
-     "packPrice": 25.5
-    },
     "ryazhenka": {
      "price": 69.41,
      "title": "Ряжанка Селянська 4% 850г",
      "pack": "850 г",
      "packPrice": 59
     },
-    "pickles": {
-     "price": 123.19,
-     "title": "Огірки Marinado мариновані 720мл",
-     "pack": "720 г",
-     "packPrice": 88.7
+    "lavash": {
+     "price": 127.5,
+     "title": "Лаваш Дарницький хлібний цех №2 Висівковий 2шт 200г",
+     "pack": "200 г",
+     "packPrice": 25.5
     },
     "mayonnaise": {
      "price": 141.07,
      "title": "Майонез Auchan Провансаль 67% 375г",
      "pack": "375 г",
      "packPrice": 52.9
+    },
+    "pickles": {
+     "price": 123.19,
+     "title": "Огірки Marinado мариновані 720мл",
+     "pack": "720 г",
+     "packPrice": 88.7
     },
     "cauliflower": {
      "price": 119,
@@ -8371,17 +8377,17 @@
      "pack": "75 г",
      "packPrice": 46.9
     },
-    "pear": {
-     "price": 68.7,
-     "title": "Груша",
-     "pack": "на вагу",
-     "packPrice": 68.7
-    },
     "mandarin": {
      "price": 43.3,
      "title": "Мандарин Клементин",
      "pack": "на вагу",
      "packPrice": 43.3
+    },
+    "pear": {
+     "price": 68.7,
+     "title": "Груша",
+     "pack": "на вагу",
+     "packPrice": 68.7
     },
     "raisins": {
      "price": 229,
@@ -8389,29 +8395,29 @@
      "pack": "на вагу",
      "packPrice": 229
     },
-    "oat_cookies": {
-     "price": 129.9,
-     "title": "Печиво Auchan вівсяне",
-     "pack": "на вагу",
-     "packPrice": 129.9
-    },
     "frozen_berries": {
      "price": 337,
      "title": "Полуниця Здоровий Продукт заморожена 300г",
      "pack": "300 г",
      "packPrice": 101.1
     },
-    "crepes_meat": {
-     "price": 217.03,
-     "title": "Млинці Хуторок Французькі з куркою 370г",
-     "pack": "370 г",
-     "packPrice": 80.3
+    "oat_cookies": {
+     "price": 129.9,
+     "title": "Печиво Auchan вівсяне",
+     "pack": "на вагу",
+     "packPrice": 129.9
     },
     "syrnyky_frozen": {
      "price": 339.71,
      "title": "Сирники Бабусині Лакітки заморожені 350г",
      "pack": "350 г",
      "packPrice": 118.9
+    },
+    "crepes_meat": {
+     "price": 217.03,
+     "title": "Млинці Хуторок Французькі з куркою 370г",
+     "pack": "370 г",
+     "packPrice": 80.3
     },
     "vareniki_cottage": {
      "price": 170.86,
@@ -8437,17 +8443,17 @@
      "pack": "500 г",
      "packPrice": 83.4
     },
-    "hummus": {
-     "price": 193,
-     "title": "Хумус Fimtad консервований 400г",
-     "pack": "400 г",
-     "packPrice": 77.2
-    },
     "canned_tuna": {
      "price": 291.25,
      "title": "Тунець Auchan натуральний 240г",
      "pack": "240 г",
      "packPrice": 69.9
+    },
+    "hummus": {
+     "price": 193,
+     "title": "Хумус Fimtad консервований 400г",
+     "pack": "400 г",
+     "packPrice": 77.2
     },
     "tortilla": {
      "price": 88.61,
@@ -8478,17 +8484,17 @@
      "pack": "1000 г",
      "packPrice": 54.9
     },
-    "oats": {
-     "price": 90.63,
-     "title": "Пластівці вівсяні San Grano Геркулес швидкого приготування 1кг",
-     "pack": "1000 г",
-     "packPrice": 90.63
-    },
     "millet": {
      "price": 51,
      "title": "Крупа пшоняна ARO шліфована 1кг",
      "pack": "1000 г",
      "packPrice": 51
+    },
+    "oats": {
+     "price": 90.63,
+     "title": "Пластівці вівсяні San Grano Геркулес швидкого приготування 1кг",
+     "pack": "1000 г",
+     "packPrice": 90.63
     },
     "pasta": {
      "price": 33,
@@ -8587,10 +8593,10 @@
      "packPrice": 639
     },
     "sour_cream": {
-     "price": 165.84,
-     "title": "Сметана Галичанська 15% 370г",
-     "pack": "370 г",
-     "packPrice": 61.36
+     "price": 155.67,
+     "title": "Сметана Ферма 15% 300г",
+     "pack": "300 г",
+     "packPrice": 46.7
     },
     "cheese": {
      "price": 478.4,
@@ -8628,17 +8634,17 @@
      "pack": "на вагу",
      "packPrice": 16.54
     },
-    "cabbage": {
-     "price": 20.5,
-     "title": "Капуста",
-     "pack": "на вагу",
-     "packPrice": 20.5
-    },
     "beet": {
      "price": 14.8,
      "title": "Буряк",
      "pack": "на вагу",
      "packPrice": 14.8
+    },
+    "cabbage": {
+     "price": 20.5,
+     "title": "Капуста",
+     "pack": "на вагу",
+     "packPrice": 20.5
     },
     "tomato": {
      "price": 101.52,
@@ -8671,10 +8677,10 @@
      "packPrice": 165.36
     },
     "mushrooms": {
-     "price": 64.44,
-     "title": "Печериці Metro Chef свіжі дрібні 450г",
-     "pack": "450 г",
-     "packPrice": 29
+     "price": 169,
+     "title": "Печериці",
+     "pack": "на вагу",
+     "packPrice": 169
     },
     "banana": {
      "price": 79.9,
@@ -8683,10 +8689,10 @@
      "packPrice": 79.9
     },
     "apple": {
-     "price": 24,
-     "title": "Яблуко українське",
-     "pack": "на вагу",
-     "packPrice": 24
+     "price": 33.97,
+     "title": "Яблуко Гала 1,5кг",
+     "pack": "1500 г",
+     "packPrice": 50.96
     },
     "orange": {
      "price": 79,
@@ -8742,17 +8748,17 @@
      "pack": "185 г",
      "packPrice": 102.96
     },
-    "sausages": {
-     "price": 125,
-     "title": "Сосиски Aro Пікантні перший сорт ~1,5кг",
-     "pack": "на вагу",
-     "packPrice": 125
-    },
     "chicken_drumstick": {
      "price": 101.92,
      "title": "Гомілка куряча Чебатурочка охолоджена 4кг",
      "pack": "на вагу",
      "packPrice": 101.92
+    },
+    "sausages": {
+     "price": 126.14,
+     "title": "Сосиски Ятрань Апетитні варені перший сорт",
+     "pack": "на вагу",
+     "packPrice": 126.14
     },
     "boiled_sausage": {
      "price": 234.36,
@@ -8814,17 +8820,17 @@
      "pack": "1000 г",
      "packPrice": 59.5
     },
-    "split_peas": {
-     "price": 27.5,
-     "title": "Горох Aro колотий шліфований 1кг",
-     "pack": "1000 г",
-     "packPrice": 27.5
-    },
     "chickpeas": {
      "price": 131.11,
      "title": "Нут Metro Chef 900г",
      "pack": "900 г",
      "packPrice": 118
+    },
+    "split_peas": {
+     "price": 27.5,
+     "title": "Горох Aro колотий шліфований 1кг",
+     "pack": "1000 г",
+     "packPrice": 27.5
     },
     "canned_beans": {
      "price": 112.96,
@@ -8838,17 +8844,17 @@
      "pack": "950 г",
      "packPrice": 45.9
     },
-    "ryazhenka": {
-     "price": 90.54,
-     "title": "Ряжанка Селянська 4% 850г",
-     "pack": "850 г",
-     "packPrice": 76.96
-    },
     "lavash": {
      "price": 129.09,
      "title": "Лаваш Metro Chef Вірменський 1,1кг",
      "pack": "1100 г",
      "packPrice": 142
+    },
+    "ryazhenka": {
+     "price": 90.54,
+     "title": "Ряжанка Селянська 4% 850г",
+     "pack": "850 г",
+     "packPrice": 76.96
     },
     "mayonnaise": {
      "price": 121.06,
@@ -8905,10 +8911,10 @@
      "packPrice": 165.36
     },
     "pear": {
-     "price": 82.16,
+     "price": 76.96,
      "title": "Груша",
      "pack": "на вагу",
-     "packPrice": 82.16
+     "packPrice": 76.96
     },
     "mandarin": {
      "price": 68.99,
@@ -8959,10 +8965,10 @@
      "packPrice": 379
     },
     "nuggets": {
-     "price": 339,
-     "title": "Нагетси курячі Metro Chef заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 339
+     "price": 239.5,
+     "title": "ARO НАГЕТСИ КУРЯЧІ 2КГ",
+     "pack": "2000 г",
+     "packPrice": 479
     },
     "canned_tuna": {
      "price": 286.49,
@@ -9002,17 +9008,17 @@
      "pack": "1000 г",
      "packPrice": 56.9
     },
-    "oats": {
-     "price": 48.5,
-     "title": "Пластівці вівсяні Auchan Екстра 400г",
-     "pack": "400 г",
-     "packPrice": 19.4
-    },
     "millet": {
      "price": 50.9,
      "title": "Крупа Auchan Пшоно шліфоване вищий сорт 1кг",
      "pack": "1000 г",
      "packPrice": 50.9
+    },
+    "oats": {
+     "price": 48.5,
+     "title": "Пластівці вівсяні Auchan Екстра 400г",
+     "pack": "400 г",
+     "packPrice": 19.4
     },
     "pasta": {
      "price": 38,
@@ -9026,17 +9032,17 @@
      "pack": "5000 г",
      "packPrice": 97.6
     },
+    "bread": {
+     "price": 67.89,
+     "title": "Батон Київхліб Золотистий нарізаний 380г",
+     "pack": "380 г",
+     "packPrice": 25.8
+    },
     "lentils": {
      "price": 88.8,
      "title": "Сочевиця червона",
      "pack": "на вагу",
      "packPrice": 88.8
-    },
-    "bread": {
-     "price": 57.78,
-     "title": "Батон Катеринославхліб Гірчичний нарізний 450г",
-     "pack": "450 г",
-     "packPrice": 26
     },
     "beans": {
      "price": 92.41,
@@ -9170,6 +9176,12 @@
      "pack": "3000 г",
      "packPrice": 290.9
     },
+    "garlic": {
+     "price": 144.8,
+     "title": "Часник",
+     "pack": "на вагу",
+     "packPrice": 144.8
+    },
     "pepper": {
      "price": 224.5,
      "title": "Перець солодкий Auchan різаний швидкозаморожений 400г",
@@ -9182,29 +9194,23 @@
      "pack": "на вагу",
      "packPrice": 199
     },
-    "garlic": {
-     "price": 144.8,
-     "title": "Часник",
-     "pack": "на вагу",
-     "packPrice": 144.8
-    },
     "dill": {
      "price": 738,
      "title": "Кріп Auchan пучок 50г",
      "pack": "50 г",
      "packPrice": 36.9
     },
+    "sauerkraut": {
+     "price": 132.22,
+     "title": "Капуста Vegas квашена з морквою 900г",
+     "pack": "900 г",
+     "packPrice": 119
+    },
     "mushrooms": {
      "price": 122.5,
      "title": "Печериці Auchan 400г",
      "pack": "400 г",
      "packPrice": 49
-    },
-    "sauerkraut": {
-     "price": 121.11,
-     "title": "Капуста квашена Грінвіль з морквою 900г",
-     "pack": "900 г",
-     "packPrice": 109
     },
     "banana": {
      "price": 79.9,
@@ -9350,17 +9356,17 @@
      "pack": "1000 г",
      "packPrice": 59.9
     },
-    "split_peas": {
-     "price": 27.5,
-     "title": "Горох Auchan колотий першого гатунку 1кг",
-     "pack": "1000 г",
-     "packPrice": 27.5
-    },
     "chickpeas": {
      "price": 212.75,
      "title": "Нут La Fiammante 400г",
      "pack": "400 г",
      "packPrice": 85.1
+    },
+    "split_peas": {
+     "price": 27.5,
+     "title": "Горох Auchan колотий першого гатунку 1кг",
+     "pack": "1000 г",
+     "packPrice": 27.5
     },
     "rye_bread": {
      "price": 75.79,
@@ -9423,10 +9429,10 @@
      "packPrice": 99.9
     },
     "green_onion": {
-     "price": 625.33,
+     "price": 386.67,
      "title": "Цибуля зелена Auchan пучок 75г",
      "pack": "75 г",
-     "packPrice": 46.9
+     "packPrice": 29
     },
     "pear": {
      "price": 86.8,
@@ -9459,22 +9465,22 @@
      "packPrice": 80.8
     },
     "syrnyky_frozen": {
-     "price": 358,
-     "title": "Сирники Хуторок селянський заморожені 500г",
-     "pack": "500 г",
-     "packPrice": 179
-    },
-    "crepes_meat": {
-     "price": 240.32,
-     "title": "Млинці Левада з курячим м'ясом 310г",
-     "pack": "310 г",
-     "packPrice": 74.5
+     "price": 379.77,
+     "title": "Сирники Levada солодкі 440г",
+     "pack": "440 г",
+     "packPrice": 167.1
     },
     "vareniki_cottage": {
      "price": 170.86,
      "title": "Вареники Auchan з сиром 350г",
      "pack": "350 г",
      "packPrice": 59.8
+    },
+    "crepes_meat": {
+     "price": 240.32,
+     "title": "Млинці Левада з курячим м'ясом 310г",
+     "pack": "310 г",
+     "packPrice": 74.5
     },
     "fish_fingers": {
      "price": 510.89,
@@ -9488,17 +9494,17 @@
      "pack": "400 г",
      "packPrice": 129.9
     },
-    "canned_tuna": {
-     "price": 291.25,
-     "title": "Тунець Auchan натуральний 240г",
-     "pack": "240 г",
-     "packPrice": 69.9
-    },
     "hummus": {
      "price": 192,
      "title": "Хумус Fimtad консервований 400г",
      "pack": "400 г",
      "packPrice": 76.8
+    },
+    "canned_tuna": {
+     "price": 291.25,
+     "title": "Тунець Auchan натуральний 240г",
+     "pack": "240 г",
+     "packPrice": 69.9
     },
     "tortilla": {
      "price": 88.61,
@@ -9534,6 +9540,12 @@
      "pack": "500 г",
      "packPrice": 51.49
     },
+    "millet": {
+     "price": 123.74,
+     "title": "Крупа «Сквирянка» пшоно шліфоване",
+     "pack": "800 г",
+     "packPrice": 98.99
+    },
     "pasta": {
      "price": 47.13,
      "title": "Вироби макаронні «Повна Чаша»® вермішель спагеті довга",
@@ -9547,16 +9559,22 @@
      "packPrice": 57.99
     },
     "bread": {
-     "price": 69.69,
-     "title": "Батон Рома Вершковий нарізаний",
-     "pack": "350 г",
-     "packPrice": 24.39
+     "price": 74.4,
+     "title": "Батон «Кулиничі» «Слобожанський» в/ґ нарізаний",
+     "pack": "450 г",
+     "packPrice": 33.48
     },
     "lentils": {
      "price": 282.86,
      "title": "Сочевиця червона сушена",
      "pack": "350 г",
      "packPrice": 99
+    },
+    "beans": {
+     "price": 166.32,
+     "title": "Квасоля сушена біла",
+     "pack": "500 г",
+     "packPrice": 83.16
     },
     "chicken_fillet": {
      "price": 189,
@@ -9588,11 +9606,11 @@
      "pack": "100 г",
      "packPrice": 36.4
     },
-    "chicken_liver": {
-     "price": 154,
-     "title": "Печінка куряча охолоджена",
+    "hake": {
+     "price": 459,
+     "title": "Хек свіжоморожений, філе без глазурі",
      "pack": "100 г",
-     "packPrice": 15.4
+     "packPrice": 45.9
     },
     "herring": {
      "price": 219,
@@ -9607,10 +9625,10 @@
      "packPrice": 49.99
     },
     "milk": {
-     "price": 41,
-     "title": "Молоко «Галичина» «З чистих Карпат» 2,5%",
+     "price": 48.88,
+     "title": "Молоко «Селянське» питне ультрапастеризоване 2,5%",
      "pack": "900 мл",
-     "packPrice": 36.9
+     "packPrice": 43.99
     },
     "kefir": {
      "price": 42.21,
@@ -9733,10 +9751,10 @@
      "packPrice": 8.74
     },
     "apple": {
-     "price": 27,
-     "title": "Яблуко Голден",
+     "price": 21.6,
+     "title": "Яблуко Гала",
      "pack": "100 г",
-     "packPrice": 2.7
+     "packPrice": 2.16
     },
     "orange": {
      "price": 89,
@@ -9769,10 +9787,10 @@
      "packPrice": 16.99
     },
     "honey": {
-     "price": 359.96,
+     "price": 347.5,
      "title": "Мед натуральний «Премія»® квітковий різнотрав'я",
-     "pack": "250 г",
-     "packPrice": 89.99
+     "pack": "400 г",
+     "packPrice": 139
     },
     "peas_canned": {
      "price": 93.46,
@@ -9781,10 +9799,10 @@
      "packPrice": 42.99
     },
     "corn_canned": {
-     "price": 124.98,
-     "title": "Кукурудза Heinz цукрова",
-     "pack": "400 г",
-     "packPrice": 49.99
+     "price": 126.44,
+     "title": "Кукурудза Сільпо цукрова консервована вакуумована",
+     "pack": "340 г",
+     "packPrice": 42.99
     },
     "walnuts": {
      "price": 593.27,
@@ -9797,6 +9815,12 @@
      "title": "Індиче філе",
      "pack": "100 г",
      "packPrice": 35.9
+    },
+    "chicken_drumstick": {
+     "price": 153.9,
+     "title": "Куряча гомілка в маринаді",
+     "pack": "100 г",
+     "packPrice": 15.39
     },
     "sausages": {
      "price": 179,
@@ -9817,10 +9841,10 @@
      "packPrice": 25.9
     },
     "pollock": {
-     "price": 414,
-     "title": "Минтай Філе с/м  в глазурі",
+     "price": 314,
+     "title": "Минтай північноамериканський свіжоморожений",
      "pack": "100 г",
-     "packPrice": 41.4
+     "packPrice": 31.4
     },
     "canned_sardines": {
      "price": 430.39,
@@ -9871,10 +9895,10 @@
      "packPrice": 66.49
     },
     "rye_bread": {
-     "price": 46.65,
-     "title": "Хліб Добрий Традиційний житній нарізаний ОХК",
-     "pack": "600 г",
-     "packPrice": 27.99
+     "price": 55.3,
+     "title": "Хліб Добрий Традиційний житній половина нарізаний ОХК",
+     "pack": "300 г",
+     "packPrice": 16.59
     },
     "lavash": {
      "price": 94.57,
@@ -9920,7 +9944,7 @@
     },
     "frozen_veg_mix": {
      "price": 137.48,
-     "title": "Суміш овочева Kwidzyn Мексиканська",
+     "title": "Суміш овочева Kwidzyn Американська",
      "pack": "400 г",
      "packPrice": 54.99
     },
@@ -9967,10 +9991,10 @@
      "packPrice": 139
     },
     "oat_cookies": {
-     "price": 154,
-     "title": "Печиво «Богуславна» здобне вівсяне класичне",
-     "pack": "100 г",
-     "packPrice": 15.4
+     "price": 173.3,
+     "title": "Печиво вівсяне «Повна Чаша»® з кунжутом",
+     "pack": "300 г",
+     "packPrice": 51.99
     },
     "syrnyky_frozen": {
      "price": 199,
@@ -9985,10 +10009,10 @@
      "packPrice": 78.9
     },
     "chicken_cutlets_frozen": {
-     "price": 511.2,
-     "title": "Курячі котлети",
+     "price": 669,
+     "title": "Курячі котлети з зеленню в упаковці",
      "pack": "100 г",
-     "packPrice": 51.12
+     "packPrice": 66.9
     },
     "nuggets": {
      "price": 345.45,
@@ -10058,17 +10082,17 @@
      "pack": "5000 г",
      "packPrice": 101
     },
-    "lentils": {
-     "price": 126,
-     "title": "Сочевиця Metro Chef червона 500г",
-     "pack": "500 г",
-     "packPrice": 63
-    },
     "bread": {
      "price": 56.32,
      "title": "Батон Київхліб Золотистий нарізаний 380г",
      "pack": "380 г",
      "packPrice": 21.4
+    },
+    "lentils": {
+     "price": 126,
+     "title": "Сочевиця Metro Chef червона 500г",
+     "pack": "500 г",
+     "packPrice": 63
     },
     "beans": {
      "price": 161.25,
@@ -10077,10 +10101,10 @@
      "packPrice": 64.5
     },
     "chicken_fillet": {
-     "price": 279.76,
-     "title": "Філе мале куряче Наша Ряба Міньйон охолоджене ~600г",
+     "price": 199,
+     "title": "Філе куряче Наша Ряба охолоджене ~1кг",
      "pack": "на вагу",
-     "packPrice": 279.76
+     "packPrice": 199
     },
     "mince": {
      "price": 369,
@@ -10214,17 +10238,17 @@
      "pack": "2500 г",
      "packPrice": 579
     },
-    "zucchini": {
-     "price": 59,
-     "title": "Кабачок",
-     "pack": "на вагу",
-     "packPrice": 59
-    },
     "garlic": {
      "price": 206.96,
      "title": "Часник",
      "pack": "на вагу",
      "packPrice": 206.96
+    },
+    "zucchini": {
+     "price": 59,
+     "title": "Кабачок",
+     "pack": "на вагу",
+     "packPrice": 59
     },
     "dill": {
      "price": 640,
@@ -10251,10 +10275,10 @@
      "packPrice": 79.9
     },
     "apple": {
-     "price": 24,
+     "price": 26,
      "title": "Яблуко українське",
      "pack": "на вагу",
-     "packPrice": 24
+     "packPrice": 26
     },
     "orange": {
      "price": 84.9,
@@ -10310,17 +10334,17 @@
      "pack": "185 г",
      "packPrice": 102.96
     },
+    "sausages": {
+     "price": 128.26,
+     "title": "Сосиски Ятрань Апетитні варені перший сорт",
+     "pack": "на вагу",
+     "packPrice": 128.26
+    },
     "chicken_drumstick": {
      "price": 75,
      "title": "Гомілка курчат-бройлерів Metro Chef охолоджена ~1кг",
      "pack": "на вагу",
      "packPrice": 75
-    },
-    "sausages": {
-     "price": 183.38,
-     "title": "Сосиски Ятрань зі смачною скоринкою перший сорт ~600г",
-     "pack": "на вагу",
-     "packPrice": 183.38
     },
     "boiled_sausage": {
      "price": 234.36,
@@ -10382,17 +10406,17 @@
      "pack": "1000 г",
      "packPrice": 59.5
     },
-    "chickpeas": {
-     "price": 131.11,
-     "title": "Нут Metro Chef 900г",
-     "pack": "900 г",
-     "packPrice": 118
-    },
     "split_peas": {
      "price": 27.5,
      "title": "Горох Aro колотий шліфований 1кг",
      "pack": "1000 г",
      "packPrice": 27.5
+    },
+    "chickpeas": {
+     "price": 131.11,
+     "title": "Нут Metro Chef 900г",
+     "pack": "900 г",
+     "packPrice": 118
     },
     "canned_beans": {
      "price": 227.5,
@@ -10436,17 +10460,17 @@
      "pack": "на вагу",
      "packPrice": 165.36
     },
-    "broccoli": {
-     "price": 237.78,
-     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
-     "pack": "2250 г",
-     "packPrice": 535
-    },
     "frozen_veg_mix": {
      "price": 263.6,
      "title": "Суміш овочева Metro Chef Euro Mix заморожена 2,5кг",
      "pack": "2500 г",
      "packPrice": 659
+    },
+    "broccoli": {
+     "price": 237.78,
+     "title": "Капуста броколі Aro заморожена 30-60 2,25кг",
+     "pack": "2250 г",
+     "packPrice": 535
     },
     "pumpkin": {
      "price": 20.7,
@@ -10460,35 +10484,35 @@
      "pack": "на вагу",
      "packPrice": 71.76
     },
-    "green_onion": {
-     "price": 640,
-     "title": "Цибуля зелена пучок 100г",
-     "pack": "100 г",
-     "packPrice": 64
-    },
     "parsley": {
      "price": 665.6,
      "title": "Петрушка пучок 100г",
      "pack": "100 г",
      "packPrice": 66.56
     },
+    "green_onion": {
+     "price": 640,
+     "title": "Цибуля зелена пучок 100г",
+     "pack": "100 г",
+     "packPrice": 64
+    },
     "pear": {
-     "price": 82.16,
+     "price": 76.96,
      "title": "Груша",
      "pack": "на вагу",
-     "packPrice": 82.16
-    },
-    "raisins": {
-     "price": 509,
-     "title": "Родзинки Metro Chef 1кг",
-     "pack": "1000 г",
-     "packPrice": 509
+     "packPrice": 76.96
     },
     "mandarin": {
      "price": 66.33,
      "title": "Мандарин ящик 3кг",
      "pack": "3000 г",
      "packPrice": 199
+    },
+    "raisins": {
+     "price": 509,
+     "title": "Родзинки Metro Chef 1кг",
+     "pack": "1000 г",
+     "packPrice": 509
     },
     "oat_cookies": {
      "price": 145,
@@ -10502,17 +10526,17 @@
      "pack": "1000 г",
      "packPrice": 299
     },
-    "syrnyky_frozen": {
-     "price": 299,
-     "title": "Сирники Aro солодкі заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 299
-    },
     "crepes_meat": {
      "price": 179,
      "title": "Млинці Aro з курячим м’ясом заморожені 1кг",
      "pack": "1000 г",
      "packPrice": 179
+    },
+    "syrnyky_frozen": {
+     "price": 299,
+     "title": "Сирники Aro солодкі заморожені 1кг",
+     "pack": "1000 г",
+     "packPrice": 299
     },
     "vareniki_cottage": {
      "price": 159,
@@ -10527,10 +10551,10 @@
      "packPrice": 379
     },
     "nuggets": {
-     "price": 339,
-     "title": "Нагетси курячі Metro Chef заморожені 1кг",
-     "pack": "1000 г",
-     "packPrice": 339
+     "price": 239.5,
+     "title": "ARO НАГЕТСИ КУРЯЧІ 2КГ",
+     "pack": "2000 г",
+     "packPrice": 479
     },
     "hummus": {
      "price": 298.08,
@@ -10601,10 +10625,10 @@
      "packPrice": 50.1
     },
     "bread": {
-     "price": 78.75,
-     "title": "Батон Слобожанський 400г",
+     "price": 72.5,
+     "title": "Батон Рома Гірчичний нарізаний 400г",
      "pack": "400 г",
-     "packPrice": 31.5
+     "packPrice": 29
     },
     "beans": {
      "price": 85.37,
@@ -10642,29 +10666,29 @@
      "pack": "на вагу",
      "packPrice": 285.7
     },
-    "eggs": {
-     "price": 5.73,
-     "title": "Яйця курячі 7 С2 10шт",
-     "pack": "10 шт",
-     "packPrice": 57.3
-    },
     "herring": {
      "price": 262.5,
      "title": "Оселедець Українська Зірка слабосолоний 350+",
      "pack": "на вагу",
      "packPrice": 262.5
     },
+    "eggs": {
+     "price": 5.73,
+     "title": "Яйця курячі 7 С2 10шт",
+     "pack": "10 шт",
+     "packPrice": 57.3
+    },
     "milk": {
-     "price": 49.56,
-     "title": "Молоко Весела Бурьонка ультрапастеризоване 2,5% 900г",
-     "pack": "900 мл",
-     "packPrice": 44.6
+     "price": 52.38,
+     "title": "Молоко Субота ультрапастеризоване 2,5% 800г",
+     "pack": "800 мл",
+     "packPrice": 41.9
     },
     "kefir": {
-     "price": 55.44,
+     "price": 60.56,
      "title": "Кефір Селянський 2,5% 900г",
      "pack": "900 мл",
-     "packPrice": 49.9
+     "packPrice": 54.5
     },
     "cottage": {
      "price": 242.86,
@@ -10703,16 +10727,16 @@
      "packPrice": 19.9
     },
     "carrot": {
-     "price": 20.9,
-     "title": "Морква молода Україна",
+     "price": 27.2,
+     "title": "Морква Україна",
      "pack": "на вагу",
-     "packPrice": 20.9
+     "packPrice": 27.2
     },
     "onion": {
-     "price": 30.4,
+     "price": 28.3,
      "title": "Цибуля",
      "pack": "на вагу",
-     "packPrice": 30.4
+     "packPrice": 28.3
     },
     "cabbage": {
      "price": 47.2,
@@ -10744,12 +10768,6 @@
      "pack": "435 г",
      "packPrice": 101.7
     },
-    "garlic": {
-     "price": 341,
-     "title": "Часник зубчиками Україна 200г",
-     "pack": "200 г",
-     "packPrice": 68.2
-    },
     "zucchini": {
      "price": 52.4,
      "title": "Кабачок Україна",
@@ -10757,10 +10775,10 @@
      "packPrice": 52.4
     },
     "mushrooms": {
-     "price": 183.9,
-     "title": "Печериці",
-     "pack": "на вагу",
-     "packPrice": 183.9
+     "price": 183.76,
+     "title": "Конс Гриби LORADO 314 мл Печериці різані И039 (Китай)",
+     "pack": "314 г",
+     "packPrice": 57.7
     },
     "sauerkraut": {
      "price": 146,
@@ -10768,17 +10786,17 @@
      "pack": "на вагу",
      "packPrice": 146
     },
+    "apple": {
+     "price": 20.9,
+     "title": "Яблуко Шкільне",
+     "pack": "на вагу",
+     "packPrice": 20.9
+    },
     "banana": {
      "price": 83.9,
      "title": "Банан Кавендіш",
      "pack": "на вагу",
      "packPrice": 83.9
-    },
-    "apple": {
-     "price": 23,
-     "title": "Яблуко Шкільне",
-     "pack": "на вагу",
-     "packPrice": 23
     },
     "orange": {
      "price": 91.9,
@@ -10787,10 +10805,10 @@
      "packPrice": 91.9
     },
     "lemon": {
-     "price": 87.1,
+     "price": 88.1,
      "title": "Лимон Туреччина",
      "pack": "на вагу",
-     "packPrice": 87.1
+     "packPrice": 88.1
     },
     "sunflower_oil": {
      "price": 97.16,
@@ -10823,10 +10841,10 @@
      "packPrice": 40.9
     },
     "corn_canned": {
-     "price": 111.06,
-     "title": "Кукурудза Natur Bravo цукрова 425мл",
+     "price": 98.59,
+     "title": "Конс Кукурудза цукрова Eurogroup 425 г з/б /755",
      "pack": "425 г",
-     "packPrice": 47.2
+     "packPrice": 41.9
     },
     "walnuts": {
      "price": 303.4,
@@ -10912,29 +10930,29 @@
      "pack": "500 г",
      "packPrice": 31.4
     },
-    "chickpeas": {
-     "price": 73.4,
-     "title": "Нут Українська Зірка 500г",
-     "pack": "500 г",
-     "packPrice": 36.7
-    },
     "split_peas": {
      "price": 41.5,
      "title": "Горох Комірка колотий 1кг",
      "pack": "1000 г",
      "packPrice": 41.5
     },
-    "rye_bread": {
-     "price": 65.75,
-     "title": "Хліб Наш Хліб житній 400г",
-     "pack": "400 г",
-     "packPrice": 26.3
+    "chickpeas": {
+     "price": 73.4,
+     "title": "Нут Українська Зірка 500г",
+     "pack": "500 г",
+     "packPrice": 36.7
     },
     "canned_beans": {
      "price": 91.8,
      "title": "Квасоля делікатесна біла 500г",
      "pack": "500 г",
      "packPrice": 45.9
+    },
+    "rye_bread": {
+     "price": 65.75,
+     "title": "Хліб Наш Хліб житній 400г",
+     "pack": "400 г",
+     "packPrice": 26.3
     },
     "lavash": {
      "price": 141,
@@ -10997,10 +11015,10 @@
      "packPrice": 73.4
     },
     "green_onion": {
-     "price": 1022,
+     "price": 1134,
      "title": "Цибуля зелена пучок 50г",
      "pack": "50 г",
-     "packPrice": 51.1
+     "packPrice": 56.7
     },
     "pear": {
      "price": 83.9,
@@ -11020,17 +11038,17 @@
      "pack": "80 г",
      "packPrice": 22.4
     },
-    "frozen_berries": {
-     "price": 340.29,
-     "title": "Суміш ягідна Spela Актив для фіолетового смузі заморожена 350г",
-     "pack": "350 г",
-     "packPrice": 119.1
-    },
     "oat_cookies": {
      "price": 139.67,
      "title": "Печиво вівсяне Toniya Фірмове 300г",
      "pack": "300 г",
      "packPrice": 41.9
+    },
+    "frozen_berries": {
+     "price": 340.29,
+     "title": "Суміш ягідна Spela Актив для фіолетового смузі заморожена 350г",
+     "pack": "350 г",
+     "packPrice": 119.1
     },
     "syrnyky_frozen": {
      "price": 310,
@@ -11068,17 +11086,17 @@
      "pack": "400 г",
      "packPrice": 125
     },
-    "canned_tuna": {
-     "price": 414.12,
-     "title": "Тунець Tropic Life подрібнений у власному соку 170г",
-     "pack": "170 г",
-     "packPrice": 70.4
-    },
     "hummus": {
      "price": 352.27,
      "title": "Хумус Kochubey's Oaks Класичний 220г",
      "pack": "220 г",
      "packPrice": 77.5
+    },
+    "canned_tuna": {
+     "price": 414.12,
+     "title": "Тунець Tropic Life подрібнений у власному соку 170г",
+     "pack": "170 г",
+     "packPrice": 70.4
     },
     "granola": {
      "price": 275.15,
@@ -11094,12 +11112,6 @@
      "pack": "1000 г",
      "packPrice": 109
     },
-    "oats": {
-     "price": 80,
-     "title": "Пластівці вівсяні Козуб Продукт 400г",
-     "pack": "400 г",
-     "packPrice": 32
-    },
     "rice": {
      "price": 98.1,
      "title": "Рис Сто Пудів круглозернистый шліфований 1кг",
@@ -11112,17 +11124,23 @@
      "pack": "800 г",
      "packPrice": 86
     },
-    "pasta": {
-     "price": 67,
-     "title": "Макаронні вироби Київ Мікс Спіральки 1кг",
-     "pack": "1000 г",
-     "packPrice": 67
+    "oats": {
+     "price": 80,
+     "title": "Пластівці вівсяні Козуб Продукт 400г",
+     "pack": "400 г",
+     "packPrice": 32
     },
     "flour": {
      "price": 27.95,
      "title": "Борошно Хуторок пшеничне вищий сорт 2кг",
      "pack": "2000 г",
      "packPrice": 55.9
+    },
+    "pasta": {
+     "price": 67,
+     "title": "Макаронні вироби Київ Мікс Екстра Ріжки 1кг",
+     "pack": "1000 г",
+     "packPrice": 67
     },
     "lentils": {
      "price": 144,
@@ -11136,17 +11154,17 @@
      "pack": "450 г",
      "packPrice": 32.5
     },
-    "chicken_fillet": {
-     "price": 246.5,
-     "title": "Філе куряче охолоджене",
-     "pack": "на вагу",
-     "packPrice": 246.5
-    },
     "beans": {
      "price": 189,
      "title": "Квасоля біла",
      "pack": "на вагу",
      "packPrice": 189
+    },
+    "chicken_fillet": {
+     "price": 246.5,
+     "title": "Філе куряче охолоджене",
+     "pack": "на вагу",
+     "packPrice": 246.5
     },
     "pork": {
      "price": 255,
@@ -11172,17 +11190,17 @@
      "pack": "на вагу",
      "packPrice": 229
     },
-    "milk": {
-     "price": 47.3,
-     "title": "Молоко Агромол пастеризоване 2,5% 870г",
-     "pack": "870 мл",
-     "packPrice": 41.15
-    },
     "eggs": {
      "price": 6.8,
      "title": "Яйця курячі Квочка Домашні С0 10шт",
      "pack": "10 шт",
      "packPrice": 68
+    },
+    "milk": {
+     "price": 47.3,
+     "title": "Молоко Агромол пастеризоване 2,5% 870г",
+     "pack": "870 мл",
+     "packPrice": 41.15
     },
     "kefir": {
      "price": 50,
@@ -11196,17 +11214,17 @@
      "pack": "350 г",
      "packPrice": 80
     },
-    "cheese": {
-     "price": 559,
-     "title": "Сир Sierpc Королівський твердий 45%",
-     "pack": "на вагу",
-     "packPrice": 559
-    },
     "sour_cream": {
      "price": 132.89,
      "title": "Сметана Агромол 15% 380г",
      "pack": "380 г",
      "packPrice": 50.5
+    },
+    "cheese": {
+     "price": 559,
+     "title": "Сир Sierpc Королівський твердий 45%",
+     "pack": "на вагу",
+     "packPrice": 559
     },
     "yogurt": {
      "price": 212.5,
@@ -11244,17 +11262,17 @@
      "pack": "на вагу",
      "packPrice": 37
     },
-    "tomato": {
-     "price": 156.52,
-     "title": "Помідори Ніжин в томатному соку 920г",
-     "pack": "920 г",
-     "packPrice": 144
-    },
     "beet": {
      "price": 16,
      "title": "Буряк молодий",
      "pack": "на вагу",
      "packPrice": 16
+    },
+    "tomato": {
+     "price": 156.52,
+     "title": "Помідори Ніжин в томатному соку 920г",
+     "pack": "920 г",
+     "packPrice": 144
     },
     "cucumber": {
      "price": 70,
@@ -11328,29 +11346,29 @@
      "pack": "460 г",
      "packPrice": 83
     },
-    "peas_canned": {
-     "price": 98,
-     "title": "Горошок зелений З бабусиної грядки 500г",
-     "pack": "500 г",
-     "packPrice": 49
-    },
     "corn_canned": {
      "price": 178.57,
      "title": "Кукурудза Хуторок цукрова 420г",
      "pack": "420 г",
      "packPrice": 75
     },
-    "walnuts": {
-     "price": 560,
-     "title": "Горіх волоський очищений Україна",
-     "pack": "на вагу",
-     "packPrice": 560
+    "peas_canned": {
+     "price": 98,
+     "title": "Горошок зелений З бабусиної грядки 500г",
+     "pack": "500 г",
+     "packPrice": 49
     },
     "turkey_fillet": {
      "price": 417.9,
      "title": "Філе індички охолоджене",
      "pack": "на вагу",
      "packPrice": 417.9
+    },
+    "walnuts": {
+     "price": 560,
+     "title": "Горіх волоський очищений Україна",
+     "pack": "на вагу",
+     "packPrice": 560
     },
     "sausages": {
      "price": 202.53,
@@ -11394,29 +11412,29 @@
      "pack": "220 г",
      "packPrice": 96
     },
-    "barley": {
-     "price": 30.92,
-     "title": "Крупа перлова Сто Пудів ячмінна 800г",
-     "pack": "800 г",
-     "packPrice": 24.74
-    },
     "pelmeni": {
      "price": 198,
      "title": "Пельмені Хладик по-українськи 500г",
      "pack": "500 г",
      "packPrice": 99
     },
-    "corn_grits": {
-     "price": 71.25,
-     "title": "Крупа кукурудзяна Сквирянка дрібна Екстра 800г",
+    "barley": {
+     "price": 30.92,
+     "title": "Крупа перлова Сто Пудів ячмінна 800г",
      "pack": "800 г",
-     "packPrice": 57
+     "packPrice": 24.74
     },
     "semolina": {
      "price": 67.5,
      "title": "Крупа манна Терра марка М 800г",
      "pack": "800 г",
      "packPrice": 54
+    },
+    "corn_grits": {
+     "price": 71.25,
+     "title": "Крупа кукурудзяна Сквирянка дрібна Екстра 800г",
+     "pack": "800 г",
+     "packPrice": 57
     },
     "bulgur": {
      "price": 114.29,
@@ -11466,17 +11484,17 @@
      "pack": "на вагу",
      "packPrice": 325
     },
-    "mayonnaise": {
-     "price": 147.06,
-     "title": "Майонез Гуляй-поле Традиційний 67% 340г",
-     "pack": "340 г",
-     "packPrice": 50
-    },
     "pickles": {
      "price": 150,
      "title": "Огірки Наш продукт і К мариновані 1кг",
      "pack": "1000 г",
      "packPrice": 150
+    },
+    "mayonnaise": {
+     "price": 147.06,
+     "title": "Майонез Гуляй-поле Традиційний 67% 340г",
+     "pack": "340 г",
+     "packPrice": 50
     },
     "cauliflower": {
      "price": 99,
@@ -11580,17 +11598,17 @@
      "pack": "185 г",
      "packPrice": 94
     },
-    "tortilla": {
-     "price": 378.57,
-     "title": "Тортилья Bisan пшенична 280г",
-     "pack": "280 г",
-     "packPrice": 106
-    },
     "granola": {
      "price": 339.39,
      "title": "Гранола AXA хрустка з шоколадом та горіхами 330г",
      "pack": "330 г",
      "packPrice": 112
+    },
+    "tortilla": {
+     "price": 378.57,
+     "title": "Тортилья Bisan пшенична 280г",
+     "pack": "280 г",
+     "packPrice": 106
     }
    },
    "chudomarket": {
@@ -11606,29 +11624,29 @@
      "pack": "800 г",
      "packPrice": 55.77
     },
-    "oats": {
-     "price": 48.25,
-     "title": "Пластівці вівсяні Форум 400г",
-     "pack": "400 г",
-     "packPrice": 19.3
-    },
     "millet": {
      "price": 56.25,
      "title": "Пшоно Форум 800г",
      "pack": "800 г",
      "packPrice": 45
     },
-    "pasta": {
-     "price": 76.5,
-     "title": "Макаронні вироби Vivarelli Пір'я 400г",
+    "oats": {
+     "price": 48.25,
+     "title": "Пластівці вівсяні Форум 400г",
      "pack": "400 г",
-     "packPrice": 30.6
+     "packPrice": 19.3
     },
     "flour": {
      "price": 19.4,
      "title": "Борошно пшеничне Вигідно щодня вищий сорт 2кг",
      "pack": "2000 г",
      "packPrice": 38.8
+    },
+    "pasta": {
+     "price": 76.5,
+     "title": "Макаронні вироби Vivarelli Пір'я 400г",
+     "pack": "400 г",
+     "packPrice": 30.6
     },
     "lentils": {
      "price": 158.86,
@@ -11702,17 +11720,17 @@
      "pack": "450 г",
      "packPrice": 59.6
     },
+    "potato": {
+     "price": 15.9,
+     "title": "Картопля перший сорт",
+     "pack": "на вагу",
+     "packPrice": 15.9
+    },
     "carrot": {
      "price": 12.9,
      "title": "Морква перший сорт",
      "pack": "на вагу",
      "packPrice": 12.9
-    },
-    "potato": {
-     "price": 20.9,
-     "title": "Картопля",
-     "pack": "на вагу",
-     "packPrice": 20.9
     },
     "onion": {
      "price": 12.9,
@@ -11750,17 +11768,17 @@
      "pack": "680 г",
      "packPrice": 88.7
     },
-    "zucchini": {
-     "price": 144.9,
-     "title": "Кабачок",
-     "pack": "на вагу",
-     "packPrice": 144.9
-    },
     "garlic": {
      "price": 169.9,
      "title": "Часник",
      "pack": "на вагу",
      "packPrice": 169.9
+    },
+    "zucchini": {
+     "price": 144.9,
+     "title": "Кабачок",
+     "pack": "на вагу",
+     "packPrice": 144.9
     },
     "dill": {
      "price": 698.9,
@@ -11769,10 +11787,10 @@
      "packPrice": 698.9
     },
     "mushrooms": {
-     "price": 236.9,
+     "price": 213.9,
      "title": "Печериці",
      "pack": "на вагу",
-     "packPrice": 236.9
+     "packPrice": 213.9
     },
     "sauerkraut": {
      "price": 179,
@@ -11846,17 +11864,17 @@
      "pack": "185 г",
      "packPrice": 129.9
     },
-    "sausages": {
-     "price": 172.9,
-     "title": "Сосиски Український М'ясокомбінат Баликові з м'яса птиці перший сорт",
-     "pack": "на вагу",
-     "packPrice": 172.9
-    },
     "chicken_drumstick": {
      "price": 99.9,
      "title": "Гомілка курчати-бройлера охолоджена",
      "pack": "на вагу",
      "packPrice": 99.9
+    },
+    "sausages": {
+     "price": 172.9,
+     "title": "Сосиски Український М'ясокомбінат Баликові з м'яса птиці перший сорт",
+     "pack": "на вагу",
+     "packPrice": 172.9
     },
     "boiled_sausage": {
      "price": 94.9,
@@ -11864,17 +11882,17 @@
      "pack": "на вагу",
      "packPrice": 94.9
     },
-    "pollock": {
-     "price": 219.9,
-     "title": "Минтай тушка заморожений",
-     "pack": "на вагу",
-     "packPrice": 219.9
-    },
     "mackerel": {
      "price": 369.9,
      "title": "Скумбрія свіжоморожена",
      "pack": "на вагу",
      "packPrice": 369.9
+    },
+    "pollock": {
+     "price": 219.9,
+     "title": "Минтай тушка заморожений",
+     "pack": "на вагу",
+     "packPrice": 219.9
     },
     "canned_sardines": {
      "price": 260.43,
@@ -11924,17 +11942,17 @@
      "pack": "1000 г",
      "packPrice": 69.3
     },
-    "split_peas": {
-     "price": 27.5,
-     "title": "Горох Колос колотий 1кг",
-     "pack": "1000 г",
-     "packPrice": 27.5
-    },
     "chickpeas": {
      "price": 117,
      "title": "Нут Сто Пудів турецький горох 400г",
      "pack": "400 г",
      "packPrice": 46.8
+    },
+    "split_peas": {
+     "price": 27.5,
+     "title": "Горох Колос колотий 1кг",
+     "pack": "1000 г",
+     "packPrice": 27.5
     },
     "rye_bread": {
      "price": 69.2,
@@ -11960,17 +11978,17 @@
      "pack": "600 г",
      "packPrice": 69.9
     },
-    "cauliflower": {
-     "price": 189.9,
-     "title": "Капуста цвітна",
-     "pack": "на вагу",
-     "packPrice": 189.9
-    },
     "pickles": {
      "price": 84.59,
      "title": "Огірки Жирнов мариновані 9-12см 1850г",
      "pack": "1850 г",
      "packPrice": 156.5
+    },
+    "cauliflower": {
+     "price": 189.9,
+     "title": "Капуста цвітна",
+     "pack": "на вагу",
+     "packPrice": 189.9
     },
     "pumpkin": {
      "price": 19.9,
@@ -11996,17 +12014,17 @@
      "pack": "на вагу",
      "packPrice": 698.9
     },
-    "pear": {
-     "price": 68.9,
-     "title": "Груша",
-     "pack": "на вагу",
-     "packPrice": 68.9
-    },
     "mandarin": {
      "price": 79.9,
      "title": "Мандарин Нова",
      "pack": "на вагу",
      "packPrice": 79.9
+    },
+    "pear": {
+     "price": 68.9,
+     "title": "Груша",
+     "pack": "на вагу",
+     "packPrice": 68.9
     },
     "raisins": {
      "price": 189,
@@ -12026,17 +12044,17 @@
      "pack": "300 г",
      "packPrice": 81.9
     },
-    "crepes_meat": {
-     "price": 249,
-     "title": "Млинці з м'ясом заморожені",
-     "pack": "на вагу",
-     "packPrice": 249
-    },
     "vareniki_cottage": {
      "price": 199,
      "title": "Вареники з солодким сиром",
      "pack": "на вагу",
      "packPrice": 199
+    },
+    "crepes_meat": {
+     "price": 249,
+     "title": "Млинці з м'ясом заморожені",
+     "pack": "на вагу",
+     "packPrice": 249
     },
     "fish_fingers": {
      "price": 219.71,
@@ -12051,10 +12069,10 @@
      "packPrice": 90.2
     },
     "hummus": {
-     "price": 325,
-     "title": "Хумус Kochubey's Oaks Класичний 220г",
-     "pack": "220 г",
-     "packPrice": 71.5
+     "price": 334.8,
+     "title": "Хумус Yofi! Класичний 250г",
+     "pack": "250 г",
+     "packPrice": 83.7
     },
     "canned_tuna": {
      "price": 297.08,
